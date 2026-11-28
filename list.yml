@@ -598,6 +598,10 @@ sections:
       description: Shows omp agent activity, usage and pending questions in the MacBook notch, which opens on hover into a prompt box for messages, slash commands and model and effort changes; macOS 14 or later.
   - title: Themes and appearance
     entries:
+    - name: minimal-tabbar
+      url: https://github.com/ASGPIPO/minimal-tabbar
+      kind: plugin
+      description: Reduces the top bar to a kitty-style tab strip: tabs grow to 220 px, stay left-aligned, then split and shrink, while the window controls, per-tab close buttons and active pill are hidden.
     - name: Mods (Emirfs)
       url: https://github.com/Emirfs/tern-plugins/tree/HEAD/mods
       kind: plugin
