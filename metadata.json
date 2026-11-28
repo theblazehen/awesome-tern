@@ -4,6 +4,11 @@
     "stars": 0,
     "status": "archived"
   },
+  "ASGPIPO/kitty-next-layout": {
+    "pushed": "2026-11-28",
+    "stars": 0,
+    "status": null
+  },
   "Aft1n/switchboard": {
     "pushed": "2026-11-24",
     "stars": 1,
@@ -523,7 +528,7 @@
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 40059,
+    "stars": 40078,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -979,7 +984,7 @@
     "screenshots": {
       "": "https://github.com/mmnavarr/overseer/raw/main/docs/images/tour.png"
     },
-    "stars": 117,
+    "stars": 118,
     "status": null
   },
   "mreishus/tern-plugins": {
@@ -1211,7 +1216,7 @@
   },
   "stencil-hq/tern-sdk": {
     "pushed": "2026-11-27",
-    "stars": 143,
+    "stars": 144,
     "status": null
   },
   "taooceros/tern-csv": {
