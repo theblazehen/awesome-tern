@@ -457,6 +457,10 @@ sections:
       description: Saves the window's sessions with their tabs, splits, open files and blocks to JSON and rebuilds the missing ones later, resuming omp agents in their conversations; Windows only, with an Italian interface.
   - title: Navigation, layout and input
     entries:
+    - name: kitty-next-layout
+      url: https://github.com/ASGPIPO/kitty-next-layout
+      kind: plugin
+      description: Cycles the focused tab through kitty's fat, grid, horizontal and vertical layouts, and keeps the layout when splitting.
     - name: tern-ide layout
       url: https://github.com/plumj-am/nixos/blob/master/packages/tern-plugins/layout.nix
       kind: plugin
