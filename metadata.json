@@ -62,7 +62,7 @@
     "status": null
   },
   "Dangerboi/tern-kata": {
-    "pushed": "2026-11-26",
+    "pushed": "2026-11-29",
     "screenshots": {
       "": "https://github.com/Dangerboi/tern-kata/raw/main/docs/images/tern-kata.png"
     },
@@ -240,7 +240,7 @@
     "status": null
   },
   "MicroProofs/tern-difftastic": {
-    "pushed": "2026-11-23",
+    "pushed": "2026-11-28",
     "screenshots": {
       "": "https://github.com/MicroProofs/tern-difftastic/raw/main/docs/screenshot.png"
     },
@@ -267,7 +267,7 @@
     "status": null
   },
   "MrsKugla/custom-script-buttons": {
-    "pushed": "2026-11-27",
+    "pushed": "2026-11-28",
     "screenshots": {
       "": "https://github.com/MrsKugla/custom-script-buttons/raw/main/docs/overview.png"
     },
@@ -495,7 +495,7 @@
   "blastworksai/tools": {
     "pushed": "2026-11-28",
     "screenshots": {
-      "plugins/tern/TODO": "https://github.com/blastworksai/tools/raw/main/plugins/tern/TODO/assets/screenshots/todo-blurred.png",
+      "plugins/tern/TODO": "https://github.com/blastworksai/tools/raw/main/plugins/tern/TODO/assets/screenshots/fictional-plan-execution.png",
       "plugins/tern/USAGE": "https://github.com/blastworksai/tools/raw/main/plugins/tern/USAGE/assets/screenshots/usage-views.png",
       "plugins/tern/WORK": "https://github.com/blastworksai/tools/raw/main/plugins/tern/WORK/assets/screenshots/work-on-split.png"
     },
@@ -529,11 +529,11 @@
     "status": null
   },
   "can1357/oh-my-pi": {
-    "pushed": "2026-11-28",
+    "pushed": "2026-11-29",
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 40078,
+    "stars": 40119,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -766,7 +766,7 @@
     "status": null
   },
   "jinhyeok694/omp-tern-korean": {
-    "pushed": "2026-11-28",
+    "pushed": "2026-11-29",
     "stars": 2,
     "status": null
   },
@@ -894,7 +894,7 @@
     "screenshots": {
       "": "https://github.com/maicent/tern-zh-cn/raw/main/docs/screenshot.png"
     },
-    "stars": 16,
+    "stars": 17,
     "status": null
   },
   "maosasagawa/tern-chinese-plugin": {
@@ -914,11 +914,11 @@
     "status": null
   },
   "materemias/omp-stretch": {
-    "pushed": "2026-11-26",
+    "pushed": "2026-11-29",
     "screenshots": {
       "": "https://github.com/materemias/omp-stretch/raw/master/docs/stretch.gif"
     },
-    "stars": 14,
+    "stars": 15,
     "status": null
   },
   "materemias/tern-awui": {
@@ -1220,8 +1220,8 @@
     "status": null
   },
   "stencil-hq/tern-sdk": {
-    "pushed": "2026-11-27",
-    "stars": 144,
+    "pushed": "2026-11-28",
+    "stars": 145,
     "status": null
   },
   "taooceros/tern-csv": {
@@ -1249,7 +1249,7 @@
     "status": null
   },
   "tdortman/dotfiles": {
-    "pushed": "2026-11-25",
+    "pushed": "2026-11-29",
     "stars": 1,
     "status": null
   },
@@ -1383,7 +1383,7 @@
     "status": null
   },
   "yourconscience/tackroom": {
-    "pushed": "2026-11-28",
+    "pushed": "2026-11-29",
     "stars": 10,
     "status": null
   },
