@@ -132,10 +132,6 @@ sections:
       url: https://github.com/zerx-lab/tern-claude-usage
       kind: plugin
       description: Shows Claude Pro and Max usage limits in a panel and a status-line segment, with 5-hour and 7-day windows, per-model limits, pace tracking and reset countdowns.
-    - name: CodexBar AgentView
-      url: https://github.com/materemias/codexbar-agentview
-      kind: plugin
-      description: Shows Claude, Codex and other AI provider usage from the CodexBar CLI in the status line, with a dashboard that lists live and ended Claude Code, Codex, omp and pi sessions and focuses or resumes them in Tern tabs.
     - name: tern-omp-usage
       url: https://github.com/joaodutra88/tern-omp-usage
       kind: plugin
@@ -294,6 +290,10 @@ sections:
       url: https://github.com/ninthcj/tern-wingman
       kind: plugin
       description: Lets a coding agent hand work to omp or other Tern agents in side panes or picture-in-picture through a skill and CLI, with editable queues, callbacks to the lead agent and a live panel of the agent tree.
+    - name: CodexBar AgentView
+      url: https://github.com/materemias/codexbar-agentview
+      kind: plugin
+      description: Sets a session aside with a sentence about what it waits for (a pull request, a release, CI, a command passing, a time or a schedule), watches the wait without spending tokens and sends the follow-up prompt when it fires, with a `/wait` omp extension, a dashboard of Claude Code, Codex, OpenCode, pi and omp sessions, a history with Restore all, and provider usage in the status line.
   - title: Worktrees
     entries:
     - name: tern-worktrees
