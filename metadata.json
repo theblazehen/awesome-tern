@@ -117,7 +117,7 @@
     "status": null
   },
   "EternityX/tern-notch": {
-    "pushed": "2026-11-10",
+    "pushed": "2026-11-29",
     "screenshots": {
       "": "https://github.com/EternityX/tern-notch/raw/main/docs/screenshot.png"
     },
@@ -157,7 +157,7 @@
   },
   "Ghost-9/pi-tern": {
     "pushed": "2026-10-31",
-    "stars": 14,
+    "stars": 15,
     "status": null
   },
   "H4vC/tern-CDP-tidal": {
@@ -533,7 +533,7 @@
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 40119,
+    "stars": 40135,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -1199,7 +1199,7 @@
   },
   "skaft-software/octet": {
     "pushed": "2026-11-28",
-    "stars": 251,
+    "stars": 253,
     "status": null
   },
   "sneaky-bulgarian/tern-plugins": {
@@ -1221,7 +1221,7 @@
   },
   "stencil-hq/tern-sdk": {
     "pushed": "2026-11-28",
-    "stars": 145,
+    "stars": 146,
     "status": null
   },
   "taooceros/tern-csv": {
