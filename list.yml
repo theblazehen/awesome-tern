@@ -179,6 +179,10 @@ sections:
       description: Widget-bar meter of how many free-model requests your OpenRouter key has left today, with the key kept in the system keychain.
   - title: Status and dashboards
     entries:
+    - name: tern-yuri-plugins
+      url: https://github.com/yurifrl/tern-yuri-plugins
+      kind: plugin
+      description: Bundle that shows what each Claude Code pane is doing, adds tab status dots and a chirp when an agent finishes, resumes Claude Code after a restart, and opens tclaude and tcodex chats from the palette.
     - name: tern-t3
       url: https://github.com/rcnsh/tern-t3
       kind: plugin
@@ -360,6 +364,10 @@ sections:
   sections:
   - title: Sessions and sidebars
     entries:
+    - name: tern-workspaces
+      url: https://github.com/breathi3552/tern-workspaces
+      kind: plugin
+      description: Keeps project folders in a sidebar after their tabs close, with live tabs and omp session history under each, a menu to launch an agent, terminal or other block in the project, and new tabs and splits that always start in its root.
     - name: workspaces-sidebar
       url: https://github.com/rezhajulio/workspaces-sidebar
       kind: plugin
@@ -457,6 +465,10 @@ sections:
       description: Saves the window's sessions with their tabs, splits, open files and blocks to JSON and rebuilds the missing ones later, resuming omp agents in their conversations; Windows only, with an Italian interface.
   - title: Navigation, layout and input
     entries:
+    - name: tern-intellij-layout
+      url: https://github.com/andreiverdes/tern-intellij-layout
+      kind: plugin
+      description: Lays Tern out like IntelliJ IDEA, with a full-width toolbar and status bar, tool-window stripes on both edges, docked Files and tab list, a bottom Terminal and Git panel and Changes down the right.
     - name: kitty-next-layout
       url: https://github.com/ASGPIPO/kitty-next-layout
       kind: plugin
@@ -598,6 +610,14 @@ sections:
       description: Shows omp agent activity, usage and pending questions in the MacBook notch, which opens on hover into a prompt box for messages, slash commands and model and effort changes; macOS 14 or later.
   - title: Themes and appearance
     entries:
+    - name: tern-wallpaper
+      url: https://github.com/duwanqiebi/tern-wallpaper
+      kind: plugin
+      description: Sets an image of your choice as the wallpaper behind shell panes, with adjustable transparency, on macOS.
+    - name: tern-code-tint
+      url: https://github.com/AAAiee/tern-code-tint
+      kind: plugin
+      description: Recolors Markdown fenced code blocks and tool panels with a hue, saturation, lightness and opacity you pick on a wheel, leaving the terminal itself alone.
     - name: minimal-tabbar
       url: https://github.com/ASGPIPO/minimal-tabbar
       kind: plugin
@@ -670,6 +690,14 @@ sections:
       description: Folds runs of finished tool calls and thoughts in Tern's agent chat into one line that names the work and sums its time, leaving running and approval-pending items open.
   - title: Localization
     entries:
+    - name: tern-zh-cn (nzdtam0010)
+      url: https://github.com/nzdtam0010/tern-zh-cn
+      kind: plugin
+      description: Extended fork of maicent's tern-zh-cn that translates all 14 Settings pages, the command palette, tooltips and context menus into Simplified Chinese.
+    - name: tern-zh
+      url: https://github.com/zhhpan/tern-zh
+      kind: plugin
+      description: Simplified Chinese translation of the 14 Settings categories with a bilingual command palette that searches in Chinese or English, plus a command for copy-on-select; tested on Windows.
     - name: tern-chinese-plugin
       url: https://github.com/maosasagawa/tern-chinese-plugin
       kind: plugin
@@ -740,6 +768,10 @@ sections:
       repo: alt-glitch/tern-plugins
   - title: Issues and tasks
     entries:
+    - name: tern-linear-sidebar
+      url: https://github.com/petermiles/tern-linear-sidebar
+      kind: plugin
+      description: Opens a clicked Linear issue link in a read-only sidebar beside the pane, showing its state, priority, assignee, description, attachments and latest comments.
     - name: tern-tracker
       url: https://github.com/foxzool/tern-tracker
       kind: plugin
@@ -859,6 +891,10 @@ sections:
       description: Renders output from the tenantctl Microsoft 365 admin CLI as native reports with ranked findings, tables whose rows open into details, and a panel that runs lookups and changes on a record.
   - title: System and developer tools
     entries:
+    - name: tern-plugins (shoucandanghehe)
+      url: https://github.com/shoucandanghehe/tern-plugins
+      kind: plugin
+      description: Collection of three Windows-oriented plugins that forward Tern's pane variables into WSL, launch PowerShell 7 instead of Windows PowerShell, and keep an omp fork's workspace panes evenly split; the README is in Chinese.
     - name: tern-clock
       url: https://github.com/ajaxdude/tern-clock
       kind: plugin
@@ -1070,6 +1106,10 @@ sections:
       url: https://github.com/Explorer-cc/tern-doc-zh
       kind: docs
       description: Unofficial Simplified Chinese translation of the Tern plugin SDK and Surface Protocol documentation, published as a website.
+    - name: tern docs mirror
+      url: https://github.com/gitUser0215/tern
+      kind: docs
+      description: Unofficial mirror of the Tern plugin SDK documentation in English and Simplified Chinese, built with VitePress and published to GitHub Pages.
   - title: SDKs and protocol libraries
     sort: manual
     entries:
