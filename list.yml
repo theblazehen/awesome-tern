@@ -614,6 +614,10 @@ sections:
       description: Shows omp agent activity, usage and pending questions in the MacBook notch, which opens on hover into a prompt box for messages, slash commands and model and effort changes; macOS 14 or later.
   - title: Themes and appearance
     entries:
+    - name: 2026 Dark
+      url: https://github.com/trespassmk/2026-dark-Tern
+      kind: config
+      description: Dark theme porting VS Code's palette to Tern, with a flat steel-blue accent, matching ANSI colors, and styled omp chat, diff and status colors.
     - name: tern-wallpaper
       url: https://github.com/duwanqiebi/tern-wallpaper
       kind: plugin
