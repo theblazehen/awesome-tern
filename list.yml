@@ -770,6 +770,10 @@ sections:
       kind: plugin
       description: Lists your open pull requests and the ones waiting on your review through the GitHub CLI, and opens one's conversation, checks and diffs in a block with merge, close, approve and review actions.
       repo: alt-glitch/tern-plugins
+    - name: tern-github
+      url: https://github.com/semihalev/tern-github
+      kind: plugin
+      description: Shows a GitHub repository the way github.com does, with its code and README, issues, pull requests, Actions runs, releases and notifications, and lets you review, merge, comment, re-run jobs and publish releases in place through the GitHub CLI.
   - title: Issues and tasks
     entries:
     - name: tern-linear-sidebar
