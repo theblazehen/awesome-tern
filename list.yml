@@ -241,6 +241,10 @@ sections:
       url: https://github.com/lederniermagicien/omp-tabs
       kind: plugin
       description: Grows vertical tabs to up to three lines with each omp agent's state, todo progress, current task or pending question, and its directory.
+    - name: tern-sidebar
+      url: https://github.com/s4ff0x/tern-sidebar
+      kind: plugin
+      description: Replaces each side tab's program icon with one status dot, blue for working, amber for waiting on you and red for failed, plus a green dot for work that finished while you were elsewhere, which clears when you open the tab.
   - title: Orchestration
     entries:
     - name: tern-dsh-web
