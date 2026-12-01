@@ -443,9 +443,9 @@
     "status": null
   },
   "andreiverdes/omp-cache-meter": {
-    "pushed": "2026-11-10",
+    "pushed": "2026-12-01",
     "screenshots": {
-      "": "https://raw.githubusercontent.com/andreiverdes/agent-cache-meter/main/docs/screenshots/omp-meter-warm.png"
+      "": "https://raw.githubusercontent.com/horizon-loop/agent-cache-meter/main/docs/screenshots/omp-meter-warm.png"
     },
     "stars": 4,
     "status": null
@@ -554,7 +554,7 @@
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 40259,
+    "stars": 40277,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -1244,6 +1244,14 @@
     "stars": 2,
     "status": null
   },
+  "semihalev/tern-github": {
+    "pushed": "2026-12-01",
+    "screenshots": {
+      "": "https://github.com/semihalev/tern-github/raw/main/docs/screenshots/code-light.png#gh-light-mode-only"
+    },
+    "stars": 1,
+    "status": null
+  },
   "sgammon/bazel-tern": {
     "pushed": "2026-11-14",
     "screenshots": {
@@ -1259,7 +1267,7 @@
   },
   "skaft-software/octet": {
     "pushed": "2026-11-30",
-    "stars": 256,
+    "stars": 257,
     "status": null
   },
   "sneaky-bulgarian/tern-plugins": {
@@ -1281,7 +1289,7 @@
   },
   "stencil-hq/tern-sdk": {
     "pushed": "2026-11-30",
-    "stars": 148,
+    "stars": 149,
     "status": null
   },
   "taooceros/tern-csv": {
