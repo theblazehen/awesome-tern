@@ -245,6 +245,10 @@ sections:
       url: https://github.com/s4ff0x/tern-sidebar
       kind: plugin
       description: Replaces each side tab's program icon with one status dot, blue for working, amber for waiting on you and red for failed, plus a green dot for work that finished while you were elsewhere, which clears when you open the tab.
+    - name: tern-omp-todo
+      url: https://github.com/joaodutra88/tern-omp-todo
+      kind: plugin
+      description: Docks omp's todo list above its status line as a short list, a segmented progress bar or a card, so the current task stays visible without opening the pill.
   - title: Orchestration
     entries:
     - name: tern-dsh-web
