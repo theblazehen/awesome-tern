@@ -248,7 +248,7 @@ sections:
     - name: tern-omp-todo
       url: https://github.com/joaodutra88/tern-omp-todo
       kind: plugin
-      description: Docks omp's todo list above its status line as a short list, a segmented progress bar or a card, so the current task stays visible without opening the pill.
+      description: Docks omp's todo list above its status line as a short list, a segmented progress bar or a card, instead of keeping it in a popover behind the pill.
   - title: Orchestration
     entries:
     - name: tern-dsh-web
