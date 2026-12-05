@@ -302,10 +302,10 @@ sections:
       url: https://github.com/ninthcj/tern-wingman
       kind: plugin
       description: Lets a coding agent hand work to omp or other Tern agents in side panes or picture-in-picture through a skill and CLI, with editable queues, callbacks to the lead agent and a live panel of the agent tree.
-    - name: CodexBar AgentView
-      url: https://github.com/materemias/codexbar-agentview
+    - name: Sterna
+      url: https://github.com/materemias/sterna
       kind: plugin
-      description: Sets a session aside with a sentence about what it waits for (a pull request, a release, CI, a command passing, a time or a schedule), watches the wait without spending tokens and sends the follow-up prompt when it fires, with a `/wait` omp extension, a dashboard of Claude Code, Codex, OpenCode, pi and omp sessions, a history with Restore all, and provider usage in the status line.
+      description: Sets a session aside until its pull request, CI run, command or timer comes through, watches it without spending tokens and sends the follow-up prompt, with a searchable dashboard of every agent session and usage meters.
   - title: Worktrees
     entries:
     - name: tern-worktrees
