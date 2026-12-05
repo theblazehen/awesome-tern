@@ -782,6 +782,10 @@ sections:
       url: https://github.com/semihalev/tern-github
       kind: plugin
       description: Shows a GitHub repository the way github.com does, with its code and README, issues, pull requests, Actions runs, releases and notifications, and lets you review, merge, comment, re-run jobs and publish releases in place through the GitHub CLI.
+    - name: PR Viewer
+      url: https://github.com/davidlcarrascal/tern-pr-viewer
+      kind: plugin
+      description: Minimal pane on the right with the pull request of the branch you are on, following your terminal across branches and worktrees, with its checks, description, conversation and review threads that you can reply to and resolve.
   - title: Issues and tasks
     entries:
     - name: tern-linear-sidebar
