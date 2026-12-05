@@ -121,7 +121,7 @@
       "mods": "https://github.com/Emirfs/tern-plugins/raw/feat/tern-eklentisi/mods/docs/screenshot.webp",
       "omp-usage": "https://github.com/Emirfs/tern-plugins/raw/feat/tern-eklentisi/omp-usage/docs/screenshot.webp"
     },
-    "stars": 0,
+    "stars": 1,
     "status": null
   },
   "EternityX/tern-notch": {
@@ -212,7 +212,7 @@
     "status": null
   },
   "Justar96/tern-agent-resume": {
-    "pushed": "2026-11-12",
+    "pushed": "2026-12-05",
     "stars": 1,
     "status": null
   },
@@ -270,7 +270,7 @@
     "status": null
   },
   "Mouriya-Emma/omp-thinking-translator": {
-    "pushed": "2026-12-04",
+    "pushed": "2026-12-05",
     "stars": 1,
     "status": null
   },
@@ -326,7 +326,7 @@
   },
   "Qualflare/qualflare-tern": {
     "pushed": "2026-11-17",
-    "stars": 1,
+    "stars": 2,
     "status": null
   },
   "Roflochinsky/beads-tern": {
@@ -455,7 +455,7 @@
     "screenshots": {
       "": "https://github.com/andreiverdes/tern-intellij-layout/raw/main/screenshots/layout.png"
     },
-    "stars": 0,
+    "stars": 1,
     "status": null
   },
   "arg3t/neotern": {
@@ -509,7 +509,7 @@
     "status": null
   },
   "blastworksai/tools": {
-    "pushed": "2026-12-04",
+    "pushed": "2026-12-05",
     "screenshots": {
       "plugins/tern/SPAWN": "https://github.com/blastworksai/tools/raw/main/plugins/tern/SPAWN/assets/screenshots/guided-setup.webp",
       "plugins/tern/TODO": "https://github.com/blastworksai/tools/raw/main/plugins/tern/TODO/assets/screenshots/todo.png",
@@ -551,11 +551,11 @@
     "status": null
   },
   "can1357/oh-my-pi": {
-    "pushed": "2026-12-04",
+    "pushed": "2026-12-05",
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 40515,
+    "stars": 40542,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -798,7 +798,7 @@
     "status": null
   },
   "jinhyeok694/omp-tern-korean": {
-    "pushed": "2026-12-04",
+    "pushed": "2026-12-05",
     "stars": 2,
     "status": null
   },
@@ -942,24 +942,24 @@
     "stars": 1,
     "status": null
   },
-  "materemias/codexbar-agentview": {
-    "pushed": "2026-11-26",
-    "screenshots": {
-      "": "https://github.com/materemias/codexbar-agentview/raw/master/docs/tern.gif"
-    },
-    "stars": 5,
-    "status": null
-  },
   "materemias/omp-stretch": {
-    "pushed": "2026-12-04",
+    "pushed": "2026-12-05",
     "screenshots": {
       "": "https://github.com/materemias/omp-stretch/raw/master/docs/stretch.gif"
     },
     "stars": 15,
     "status": null
   },
+  "materemias/sterna": {
+    "pushed": "2026-12-05",
+    "screenshots": {
+      "": "https://github.com/materemias/sterna/raw/master/docs/sterna.png"
+    },
+    "stars": 5,
+    "status": null
+  },
   "materemias/tern-awui": {
-    "pushed": "2026-12-04",
+    "pushed": "2026-12-05",
     "screenshots": {
       "": "https://github.com/materemias/tern-awui/raw/main/docs/tern-awui.png"
     },
@@ -1268,8 +1268,8 @@
     "status": null
   },
   "skaft-software/octet": {
-    "pushed": "2026-12-04",
-    "stars": 260,
+    "pushed": "2026-12-05",
+    "stars": 261,
     "status": null
   },
   "sneaky-bulgarian/tern-plugins": {
@@ -1319,7 +1319,7 @@
     "status": null
   },
   "tdortman/dotfiles": {
-    "pushed": "2026-12-04",
+    "pushed": "2026-12-05",
     "stars": 1,
     "status": null
   },
