@@ -555,7 +555,7 @@
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 40542,
+    "stars": 40549,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -611,6 +611,14 @@
   "d3d0n/terngram": {
     "pushed": "2026-10-05",
     "stars": 37,
+    "status": null
+  },
+  "davidlcarrascal/tern-pr-viewer": {
+    "pushed": "2026-12-05",
+    "screenshots": {
+      "": "https://github.com/davidlcarrascal/tern-pr-viewer/raw/main/docs/screenshot.png"
+    },
+    "stars": 0,
     "status": null
   },
   "dbydd/power-surge": {
@@ -963,7 +971,7 @@
     "screenshots": {
       "": "https://github.com/materemias/tern-awui/raw/main/docs/tern-awui.png"
     },
-    "stars": 13,
+    "stars": 14,
     "status": null
   },
   "matteoantoci/tern-agent-deck": {
