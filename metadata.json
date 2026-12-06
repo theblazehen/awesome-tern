@@ -70,7 +70,7 @@
     "status": null
   },
   "Dangerboi/tern-kata": {
-    "pushed": "2026-12-05",
+    "pushed": "2026-12-06",
     "screenshots": {
       "": "https://github.com/Dangerboi/tern-kata/raw/main/docs/images/tern-kata.png"
     },
@@ -212,7 +212,7 @@
     "status": null
   },
   "Justar96/tern-agent-resume": {
-    "pushed": "2026-12-05",
+    "pushed": "2026-12-06",
     "stars": 1,
     "status": null
   },
@@ -381,7 +381,7 @@
     "screenshots": {
       "": "https://github.com/XYZ1024-alt/tern-agy/raw/main/docs/preview.png"
     },
-    "stars": 0,
+    "stars": 1,
     "status": null
   },
   "Yupmoh/tern-plugins": {
@@ -563,7 +563,7 @@
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 40606,
+    "stars": 40610,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
