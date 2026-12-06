@@ -44,6 +44,10 @@ sections:
       url: https://github.com/saavy1/saavy_cloud
       kind: app
       description: Persistent coding agent on Cloudflare with a native TSP frontend in Tern and a `pi-tui` fallback elsewhere.
+    - name: tern-agy
+      url: https://github.com/XYZ1024-alt/tern-agy
+      kind: plugin
+      description: Unofficial Google Antigravity (`agy`) chat plugin and native TSP frontend that talks to `agy acp` with inline diffs, clipboard image paste, a 3-pane `/swarm board`, interview modals, and transparent fallback to the standard `agy` TUI outside Tern.
   - title: Agent extensions
     blurb: These run inside your coding agent rather than inside Tern.
     entries:
