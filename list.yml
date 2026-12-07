@@ -48,6 +48,10 @@ sections:
       url: https://github.com/XYZ1024-alt/tern-agy
       kind: plugin
       description: Unofficial Google Antigravity (`agy`) chat plugin and native TSP frontend that talks to `agy acp` with inline diffs, clipboard image paste, a 3-pane `/swarm board`, interview modals, and transparent fallback to the standard `agy` TUI outside Tern.
+    - name: agy-tern
+      url: https://github.com/GONOD/agy-tern
+      kind: app
+      description: Native TSP frontend for the Antigravity CLI that talks to `agy acp`, takes over new Agent blocks, and adds a model picker, session resume, a plan view, permission prompts and diffs.
   - title: Agent extensions
     blurb: These run inside your coding agent rather than inside Tern.
     entries:
@@ -99,6 +103,14 @@ sections:
       repo: Emirfs/tern-plugins
   - title: Usage and quotas
     entries:
+    - name: tern-ascengate-balance
+      url: https://github.com/ascengate/tern-ascengate-balance
+      kind: plugin
+      description: Widget showing your Ascengate API balance or remaining key limit, with a hover card of exact amounts and English and Russian interfaces.
+    - name: tern-agent-quota
+      url: https://github.com/ohmy-july/tern-agent-quota
+      kind: plugin
+      description: Widget-bar gauges for Claude, Codex, Copilot and Gemini subscription quotas and API credit, which reads nothing from a provider until you connect it.
     - name: tern-usage-rings
       url: https://github.com/WyrmKeep/tern-usage-rings
       kind: plugin
@@ -544,6 +556,10 @@ sections:
   - title: Integrations
     blurb: Plugins that make Tern fit a setup you already work in, such as a multiplexer, editor, window manager or browser.
     entries:
+    - name: tern-wsl
+      url: https://github.com/zhenyu-cpu/tern-wsl
+      kind: plugin
+      description: Opens real `wsl.exe` panes on Windows with a distro picker, carries the pane's context into WSL, converts paths between Linux and Windows, and adds a distro dashboard; the README is in Chinese.
     - name: herdr-tern-plugin
       url: https://github.com/gabrielmoreira/herdr-tern-plugin
       kind: plugin
@@ -643,6 +659,14 @@ sections:
       url: https://github.com/ASGPIPO/minimal-tabbar
       kind: plugin
       description: Reduces the top bar to a kitty-style tab strip whose tabs grow to 220 px, stay left-aligned, then split and shrink, while the window controls, per-tab close buttons and active pill are hidden.
+    - name: tern-hide-tabbar
+      url: https://github.com/hamayreh/tern-hide-tabbar
+      kind: plugin
+      description: Toggles the top tab bar to give its height back to the panes, and slides it back over them when the pointer reaches the top edge.
+    - name: tern-marathon
+      url: https://github.com/cr7hibiki/tern-marathon
+      kind: config
+      description: Marathon-style industrial skin with graphite chrome, numbered workspace tabs, a control deck for palettes and workspace jumps, and matching dark and light themes.
     - name: Mods (Emirfs)
       url: https://github.com/Emirfs/tern-plugins/tree/HEAD/mods
       kind: plugin
@@ -882,6 +906,10 @@ sections:
       description: Opens `package.json` as a dependency table with the newest minor and major versions your package manager's minimum release age allows, workspace catalogs resolved, and per-package or update-all buttons.
   - title: Cloud and data
     entries:
+    - name: tern-unikraft
+      url: https://github.com/jesi-rgb/tern-unikraft
+      kind: plugin
+      description: Renders `unikraft` CLI `ls` output as tables with state counts and `get` output as cards with meters and links.
     - name: tern-kube
       url: https://github.com/contrafy/tern-kube
       kind: plugin
@@ -1157,6 +1185,10 @@ sections:
       kind: library
       description: A Rust TSP client built into Octet with wire types, APC chunking, tty flow control, and scene builders.
       repo: skaft-software/octet
+    - name: swift-tern-sdk
+      url: https://github.com/robfeldmann/swift-tern-sdk
+      kind: library
+      description: Unofficial, unfinished Swift package implementing a program's half of the Tern Surface Protocol, with wire types, a reconciler and a session API.
   - title: Plugin templates and tooling
     entries:
     - name: tern-plugin-base
