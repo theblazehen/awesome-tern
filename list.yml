@@ -711,10 +711,6 @@ sections:
       description: Folds runs of finished tool calls and thoughts in Tern's agent chat into one line that names the work and sums its time, leaving running and approval-pending items open.
   - title: Localization
     entries:
-    - name: tern-zh-cn (nzdtam0010)
-      url: https://github.com/nzdtam0010/tern-zh-cn
-      kind: plugin
-      description: Extended fork of maicent's tern-zh-cn that translates all 14 Settings pages, the command palette, tooltips and context menus into Simplified Chinese.
     - name: tern-zh
       url: https://github.com/zhhpan/tern-zh
       kind: plugin
