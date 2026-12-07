@@ -24,7 +24,7 @@
   },
   "Aft1n/switchboard": {
     "pushed": "2026-12-02",
-    "stars": 3,
+    "stars": 4,
     "status": null
   },
   "Ahaxzh/tern-omp-trajectory": {
@@ -163,6 +163,11 @@
     "stars": 0,
     "status": null
   },
+  "GONOD/agy-tern": {
+    "pushed": "2026-12-07",
+    "stars": 0,
+    "status": null
+  },
   "Ghost-9/pi-tern": {
     "pushed": "2026-10-31",
     "stars": 20,
@@ -226,7 +231,7 @@
   },
   "LoneExile/tern-remote-open": {
     "pushed": "2026-11-09",
-    "stars": 4,
+    "stars": 5,
     "status": null
   },
   "Luqueee/flock": {
@@ -266,7 +271,7 @@
       "meetings": "https://github.com/Moti-Velz/tern-forge/raw/main/meetings/docs/screenshot.png",
       "projects": "https://github.com/Moti-Velz/tern-forge/raw/main/projects/docs/images/panel.png"
     },
-    "stars": 0,
+    "stars": 1,
     "status": null
   },
   "Mouriya-Emma/omp-thinking-translator": {
@@ -431,7 +436,7 @@
     "screenshots": {
       "": "https://github.com/alt-glitch/hermes-tern/raw/main/docs/images/transcript.png"
     },
-    "stars": 9,
+    "stars": 10,
     "status": null
   },
   "alt-glitch/tern-plugins": {
@@ -479,6 +484,11 @@
     "stars": 11,
     "status": null
   },
+  "ascengate/tern-ascengate-balance": {
+    "pushed": "2026-12-02",
+    "stars": 1,
+    "status": null
+  },
   "aurbano/tern-better-sessions": {
     "pushed": "2026-11-20",
     "screenshots": {
@@ -510,7 +520,7 @@
   },
   "betizzel/omaterm": {
     "pushed": "2026-10-06",
-    "stars": 6,
+    "stars": 7,
     "status": null
   },
   "betizzel/tern-rmd": {
@@ -568,7 +578,7 @@
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 40686,
+    "stars": 40688,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -614,6 +624,11 @@
       "": "https://github.com/contrafy/tern-netsuite/raw/master/docs/screenshots/lens-validate.png"
     },
     "stars": 4,
+    "status": null
+  },
+  "cr7hibiki/tern-marathon": {
+    "pushed": "2026-12-07",
+    "stars": 0,
     "status": null
   },
   "cxnmai/tern-pdf": {
@@ -774,6 +789,11 @@
     "stars": 0,
     "status": null
   },
+  "hamayreh/tern-hide-tabbar": {
+    "pushed": "2026-12-04",
+    "stars": 0,
+    "status": null
+  },
   "hanbong5938/jira-tern": {
     "pushed": "2026-10-13",
     "stars": 0,
@@ -816,6 +836,11 @@
   "ivansnow02/tern-acp-fold": {
     "pushed": "2026-11-11",
     "stars": 1,
+    "status": null
+  },
+  "jesi-rgb/tern-unikraft": {
+    "pushed": "2026-12-02",
+    "stars": 0,
     "status": null
   },
   "jinhyeok694/omp-tern-korean": {
@@ -1099,6 +1124,11 @@
     "stars": 0,
     "status": null
   },
+  "ohmy-july/tern-agent-quota": {
+    "pushed": "2026-12-06",
+    "stars": 0,
+    "status": null
+  },
   "olegpulatov/pane-highlight": {
     "pushed": "2026-11-29",
     "stars": 4,
@@ -1200,6 +1230,11 @@
     "stars": 3,
     "status": null
   },
+  "robfeldmann/swift-tern-sdk": {
+    "pushed": "2026-12-07",
+    "stars": 0,
+    "status": null
+  },
   "roverdude24/tern-pulse-skin": {
     "pushed": "2026-11-13",
     "screenshots": {
@@ -1252,7 +1287,7 @@
   },
   "safzanpirani/tern-herdr": {
     "pushed": "2026-10-06",
-    "stars": 9,
+    "stars": 10,
     "status": null
   },
   "segmentationf4u1t/Tern-Me-On": {
@@ -1543,6 +1578,11 @@
       "": "https://github.com/zerx-lab/tern-office-preview/raw/main/assets/xlsx.png"
     },
     "stars": 4,
+    "status": null
+  },
+  "zhenyu-cpu/tern-wsl": {
+    "pushed": "2026-12-06",
+    "stars": 0,
     "status": null
   },
   "zhhpan/tern-zh": {
