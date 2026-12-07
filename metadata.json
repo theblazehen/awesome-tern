@@ -568,7 +568,7 @@
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 40678,
+    "stars": 40686,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -972,7 +972,7 @@
     "status": null
   },
   "materemias/sterna": {
-    "pushed": "2026-12-05",
+    "pushed": "2026-12-07",
     "screenshots": {
       "": "https://github.com/materemias/sterna/raw/master/docs/sterna.png"
     },
@@ -980,7 +980,7 @@
     "status": null
   },
   "materemias/tern-awui": {
-    "pushed": "2026-12-06",
+    "pushed": "2026-12-07",
     "screenshots": {
       "": "https://github.com/materemias/tern-awui/raw/main/docs/tern-awui.png"
     },
@@ -1094,10 +1094,6 @@
     "stars": 2,
     "status": null
   },
-  "nzdtam0010/tern-zh-cn": {
-    "stars": 0,
-    "status": "unavailable"
-  },
   "ocasazza/tern-balatro": {
     "pushed": "2026-10-26",
     "stars": 0,
@@ -1151,7 +1147,7 @@
     "status": null
   },
   "plumj-am/nixos": {
-    "pushed": "2026-12-06",
+    "pushed": "2026-12-07",
     "stars": 6,
     "status": null
   },
@@ -1290,7 +1286,7 @@
   },
   "skaft-software/octet": {
     "pushed": "2026-12-07",
-    "stars": 261,
+    "stars": 262,
     "status": null
   },
   "sneaky-bulgarian/tern-plugins": {
