@@ -254,9 +254,10 @@ sections:
       kind: plugin
       description: Docks omp's todo list above its status line as a short list, a segmented progress bar or a card, instead of keeping it in a popover behind the pill.
     - name: omp-session-board
-      url: https://github.com/ParticleG/omp-session-board
+      url: https://github.com/ParticleG/omp-session-board/tree/main/tern-plugin
       kind: plugin
       description: Board block that groups every coding agent by need you, decide, to do, working and done, and opens tracked omp sessions to status cards whose columns a writer model, a shell command or the raw transcript fills.
+      repo: ParticleG/omp-session-board
   - title: Orchestration
     entries:
     - name: tern-dsh-web
