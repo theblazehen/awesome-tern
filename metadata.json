@@ -330,8 +330,8 @@
     "status": null
   },
   "ParticleG/omp-session-board": {
-    "pushed": "2026-12-07",
-    "stars": 0,
+    "pushed": "2026-12-08",
+    "stars": 1,
     "status": null
   },
   "Qualflare/qualflare-tern": {
@@ -448,7 +448,7 @@
     "status": null
   },
   "amuluze/provider-quota": {
-    "pushed": "2026-12-04",
+    "pushed": "2026-12-08",
     "screenshots": {
       "": "https://github.com/amuluze/provider-quota/raw/main/docs/screenshot.png"
     },
@@ -532,7 +532,7 @@
     "status": null
   },
   "blastworksai/tools": {
-    "pushed": "2026-12-07",
+    "pushed": "2026-12-08",
     "screenshots": {
       "plugins/tern/SPAWN": "https://github.com/blastworksai/tools/raw/main/plugins/tern/SPAWN/assets/screenshots/guided-setup.webp",
       "plugins/tern/TODO": "https://github.com/blastworksai/tools/raw/main/plugins/tern/TODO/assets/screenshots/todo.png",
@@ -574,11 +574,11 @@
     "status": null
   },
   "can1357/oh-my-pi": {
-    "pushed": "2026-12-07",
+    "pushed": "2026-12-08",
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 40688,
+    "stars": 40746,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -694,7 +694,7 @@
     "status": null
   },
   "duzui300/tern-plugins": {
-    "pushed": "2026-11-25",
+    "pushed": "2026-12-08",
     "stars": 2,
     "status": null
   },
@@ -844,7 +844,7 @@
     "status": null
   },
   "jinhyeok694/omp-tern-korean": {
-    "pushed": "2026-12-07",
+    "pushed": "2026-12-08",
     "stars": 2,
     "status": null
   },
@@ -1063,7 +1063,7 @@
     "status": null
   },
   "mk-wang/tern-workspaces": {
-    "pushed": "2026-12-05",
+    "pushed": "2026-12-08",
     "stars": 1,
     "status": null
   },
@@ -1226,17 +1226,17 @@
     "status": null
   },
   "riicodespretty/tern-worktrees": {
-    "pushed": "2026-12-01",
+    "pushed": "2026-12-08",
     "stars": 3,
     "status": null
   },
   "robfeldmann/swift-tern-sdk": {
-    "pushed": "2026-12-07",
+    "pushed": "2026-12-08",
     "stars": 0,
     "status": null
   },
   "roverdude24/tern-pulse-skin": {
-    "pushed": "2026-11-13",
+    "pushed": "2026-12-08",
     "screenshots": {
       "": "https://github.com/roverdude24/tern-pulse-skin/raw/main/docs/neon.png"
     },
@@ -1321,7 +1321,7 @@
   },
   "skaft-software/octet": {
     "pushed": "2026-12-07",
-    "stars": 262,
+    "stars": 264,
     "status": null
   },
   "sneaky-bulgarian/tern-plugins": {
@@ -1343,7 +1343,7 @@
   },
   "stencil-hq/tern-sdk": {
     "pushed": "2026-12-02",
-    "stars": 155,
+    "stars": 157,
     "status": null
   },
   "taooceros/tern-csv": {
@@ -1371,7 +1371,7 @@
     "status": null
   },
   "tdortman/dotfiles": {
-    "pushed": "2026-12-07",
+    "pushed": "2026-12-08",
     "stars": 1,
     "status": null
   },
