@@ -768,6 +768,10 @@ sections:
       url: https://github.com/AlessioBolpagni98/tern-git-graph
       kind: plugin
       description: Draws every branch as colored lanes beside the commit table, in a quick look or a left sidebar, with the selected commit's files and diffs beside it.
+    - name: pinentry-tern
+      url: https://github.com/etnperlong/pinentry-tern
+      kind: plugin
+      description: GnuPG pinentry that opens a native Tern pane to ask for the passphrase when gpg-agent needs one, showing the key being unlocked and how long it stays cached, and falls back to the previous pinentry without Tern.
   - title: Review and feedback
     entries:
     - name: Tern Reviewr
