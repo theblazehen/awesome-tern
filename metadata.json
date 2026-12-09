@@ -70,7 +70,7 @@
     "status": null
   },
   "Dangerboi/tern-kata": {
-    "pushed": "2026-12-07",
+    "pushed": "2026-12-09",
     "screenshots": {
       "": "https://github.com/Dangerboi/tern-kata/raw/main/docs/images/tern-kata.png"
     },
@@ -280,7 +280,7 @@
     "status": null
   },
   "MrsKugla/custom-script-buttons": {
-    "pushed": "2026-11-28",
+    "pushed": "2026-12-09",
     "screenshots": {
       "": "https://github.com/MrsKugla/custom-script-buttons/raw/main/docs/overview.png"
     },
@@ -335,7 +335,7 @@
     "status": null
   },
   "Qualflare/qualflare-tern": {
-    "pushed": "2026-11-17",
+    "pushed": "2026-12-08",
     "stars": 2,
     "status": null
   },
@@ -344,7 +344,7 @@
     "screenshots": {
       "": "https://github.com/Roflochinsky/beads-tern/raw/main/docs/images/tern-board.png"
     },
-    "stars": 0,
+    "stars": 1,
     "status": null
   },
   "SamuelFontess/tern-pencil-preview": {
@@ -432,7 +432,7 @@
     "status": null
   },
   "alt-glitch/hermes-tern": {
-    "pushed": "2026-12-02",
+    "pushed": "2026-12-09",
     "screenshots": {
       "": "https://github.com/alt-glitch/hermes-tern/raw/main/docs/images/transcript.png"
     },
@@ -574,11 +574,11 @@
     "status": null
   },
   "can1357/oh-my-pi": {
-    "pushed": "2026-12-08",
+    "pushed": "2026-12-09",
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 40746,
+    "stars": 40821,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -627,9 +627,8 @@
     "status": null
   },
   "cr7hibiki/tern-marathon": {
-    "pushed": "2026-12-07",
     "stars": 0,
-    "status": null
+    "status": "unavailable"
   },
   "cxnmai/tern-pdf": {
     "pushed": "2026-10-28",
@@ -646,7 +645,7 @@
     "screenshots": {
       "": "https://github.com/davidlcarrascal/tern-pr-viewer/raw/main/docs/screenshot.png"
     },
-    "stars": 0,
+    "stars": 1,
     "status": null
   },
   "dbydd/power-surge": {
@@ -844,7 +843,7 @@
     "status": null
   },
   "jinhyeok694/omp-tern-korean": {
-    "pushed": "2026-12-08",
+    "pushed": "2026-12-09",
     "stars": 2,
     "status": null
   },
@@ -1005,7 +1004,7 @@
     "status": null
   },
   "materemias/tern-awui": {
-    "pushed": "2026-12-07",
+    "pushed": "2026-12-09",
     "screenshots": {
       "": "https://github.com/materemias/tern-awui/raw/main/docs/tern-awui.png"
     },
@@ -1089,7 +1088,7 @@
     "status": null
   },
   "nahwan-kim/tern-herdr-keys": {
-    "pushed": "2026-12-02",
+    "pushed": "2026-12-09",
     "stars": 0,
     "status": null
   },
@@ -1231,7 +1230,10 @@
     "status": null
   },
   "robfeldmann/swift-tern-sdk": {
-    "pushed": "2026-12-08",
+    "pushed": "2026-12-09",
+    "screenshots": {
+      "": "https://github.com/robfeldmann/swift-tern-sdk/raw/main/Sources/TernSDK/TernSDK.docc/Resources/landing@2x.png#gh-light-mode-only"
+    },
     "stars": 0,
     "status": null
   },
@@ -1287,7 +1289,7 @@
   },
   "safzanpirani/tern-herdr": {
     "pushed": "2026-10-06",
-    "stars": 10,
+    "stars": 11,
     "status": null
   },
   "segmentationf4u1t/Tern-Me-On": {
@@ -1320,7 +1322,7 @@
     "status": null
   },
   "skaft-software/octet": {
-    "pushed": "2026-12-07",
+    "pushed": "2026-12-09",
     "stars": 264,
     "status": null
   },
@@ -1371,7 +1373,7 @@
     "status": null
   },
   "tdortman/dotfiles": {
-    "pushed": "2026-12-08",
+    "pushed": "2026-12-09",
     "stars": 1,
     "status": null
   },
@@ -1402,7 +1404,7 @@
     "status": null
   },
   "thegeneralist01/tern-projects": {
-    "pushed": "2026-12-02",
+    "pushed": "2026-12-08",
     "screenshots": {
       "": "https://github.com/thegeneralist01/tern-projects/raw/main/docs/screenshots/showcase-overview.png"
     },
@@ -1516,7 +1518,7 @@
     "status": null
   },
   "yourconscience/tackroom": {
-    "pushed": "2026-12-03",
+    "pushed": "2026-12-09",
     "stars": 9,
     "status": null
   },
@@ -1526,7 +1528,7 @@
     "status": null
   },
   "yoyooyooo/tern-tab-status": {
-    "pushed": "2026-10-17",
+    "pushed": "2026-12-09",
     "screenshots": {
       "": "https://github.com/yoyooyooo/tern-tab-status/raw/main/docs/images/tab-status-sidebar.png"
     },
