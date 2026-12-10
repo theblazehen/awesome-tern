@@ -275,12 +275,12 @@
     "status": null
   },
   "Mouriya-Emma/omp-thinking-translator": {
-    "pushed": "2026-12-05",
+    "pushed": "2026-12-10",
     "stars": 1,
     "status": null
   },
   "MrsKugla/custom-script-buttons": {
-    "pushed": "2026-12-09",
+    "pushed": "2026-12-10",
     "screenshots": {
       "": "https://github.com/MrsKugla/custom-script-buttons/raw/main/docs/overview.png"
     },
@@ -330,7 +330,7 @@
     "status": null
   },
   "ParticleG/omp-session-board": {
-    "pushed": "2026-12-08",
+    "pushed": "2026-12-10",
     "stars": 1,
     "status": null
   },
@@ -432,7 +432,7 @@
     "status": null
   },
   "alt-glitch/hermes-tern": {
-    "pushed": "2026-12-09",
+    "pushed": "2026-12-10",
     "screenshots": {
       "": "https://github.com/alt-glitch/hermes-tern/raw/main/docs/images/transcript.png"
     },
@@ -539,7 +539,7 @@
       "plugins/tern/USAGE": "https://github.com/blastworksai/tools/raw/main/plugins/tern/USAGE/assets/screenshots/accounts.png",
       "plugins/tern/WORK": "https://github.com/blastworksai/tools/raw/main/plugins/tern/WORK/assets/screenshots/workspace-list.png"
     },
-    "stars": 1,
+    "stars": 2,
     "status": null
   },
   "bmanturner/tern-agent-scheduler": {
@@ -574,11 +574,11 @@
     "status": null
   },
   "can1357/oh-my-pi": {
-    "pushed": "2026-12-09",
+    "pushed": "2026-12-10",
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 40821,
+    "stars": 40917,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -843,12 +843,12 @@
     "status": null
   },
   "jinhyeok694/omp-tern-korean": {
-    "pushed": "2026-12-09",
+    "pushed": "2026-12-10",
     "stars": 2,
     "status": null
   },
   "jmazzola/tern-plugin-omp-usage": {
-    "pushed": "2026-12-06",
+    "pushed": "2026-12-09",
     "stars": 15,
     "status": null
   },
@@ -988,7 +988,7 @@
     "status": null
   },
   "materemias/omp-stretch": {
-    "pushed": "2026-12-05",
+    "pushed": "2026-12-10",
     "screenshots": {
       "": "https://github.com/materemias/omp-stretch/raw/master/docs/stretch.gif"
     },
@@ -996,7 +996,7 @@
     "status": null
   },
   "materemias/sterna": {
-    "pushed": "2026-12-07",
+    "pushed": "2026-12-10",
     "screenshots": {
       "": "https://github.com/materemias/sterna/raw/master/docs/sterna.png"
     },
@@ -1004,7 +1004,7 @@
     "status": null
   },
   "materemias/tern-awui": {
-    "pushed": "2026-12-09",
+    "pushed": "2026-12-10",
     "screenshots": {
       "": "https://github.com/materemias/tern-awui/raw/main/docs/tern-awui.png"
     },
@@ -1071,7 +1071,7 @@
     "screenshots": {
       "": "https://github.com/mmnavarr/overseer/raw/main/docs/images/tour.png"
     },
-    "stars": 123,
+    "stars": 124,
     "status": null
   },
   "mreishus/tern-plugins": {
@@ -1124,7 +1124,7 @@
     "status": null
   },
   "ohmy-july/tern-agent-quota": {
-    "pushed": "2026-12-06",
+    "pushed": "2026-12-10",
     "stars": 0,
     "status": null
   },
@@ -1176,7 +1176,7 @@
     "status": null
   },
   "plumj-am/nixos": {
-    "pushed": "2026-12-07",
+    "pushed": "2026-12-09",
     "stars": 6,
     "status": null
   },
@@ -1230,7 +1230,7 @@
     "status": null
   },
   "robfeldmann/swift-tern-sdk": {
-    "pushed": "2026-12-09",
+    "pushed": "2026-12-10",
     "screenshots": {
       "": "https://github.com/robfeldmann/swift-tern-sdk/raw/main/Sources/TernSDK/TernSDK.docc/Resources/landing@2x.png#gh-light-mode-only"
     },
@@ -1345,7 +1345,7 @@
   },
   "stencil-hq/tern-sdk": {
     "pushed": "2026-12-02",
-    "stars": 157,
+    "stars": 159,
     "status": null
   },
   "taooceros/tern-csv": {
@@ -1373,7 +1373,7 @@
     "status": null
   },
   "tdortman/dotfiles": {
-    "pushed": "2026-12-09",
+    "pushed": "2026-12-10",
     "stars": 1,
     "status": null
   },
@@ -1396,7 +1396,7 @@
     "status": null
   },
   "thefullctx/hermes-for-tern": {
-    "pushed": "2026-11-19",
+    "pushed": "2026-12-10",
     "screenshots": {
       "": "https://github.com/thefullctx/hermes-for-tern/raw/main/assets/screenshot.png"
     },
@@ -1408,7 +1408,7 @@
     "screenshots": {
       "": "https://github.com/thegeneralist01/tern-projects/raw/main/docs/screenshots/showcase-overview.png"
     },
-    "stars": 31,
+    "stars": 32,
     "status": null
   },
   "theoparis/nix-tern": {
@@ -1518,7 +1518,7 @@
     "status": null
   },
   "yourconscience/tackroom": {
-    "pushed": "2026-12-09",
+    "pushed": "2026-12-10",
     "stars": 9,
     "status": null
   },
