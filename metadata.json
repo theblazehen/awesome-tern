@@ -24,7 +24,7 @@
   },
   "Aft1n/switchboard": {
     "pushed": "2026-12-02",
-    "stars": 5,
+    "stars": 6,
     "status": null
   },
   "Ahaxzh/tern-omp-trajectory": {
@@ -70,7 +70,7 @@
     "status": null
   },
   "Dangerboi/tern-kata": {
-    "pushed": "2026-12-10",
+    "pushed": "2026-12-11",
     "screenshots": {
       "": "https://github.com/Dangerboi/tern-kata/raw/main/docs/images/tern-kata.png"
     },
@@ -248,7 +248,7 @@
     "status": null
   },
   "MaxYuan-max/oh-my-tern": {
-    "pushed": "2026-11-26",
+    "pushed": "2026-12-11",
     "stars": 0,
     "status": null
   },
@@ -578,7 +578,7 @@
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 40969,
+    "stars": 40993,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -603,7 +603,7 @@
     "status": null
   },
   "contrafy/tern-grafana": {
-    "pushed": "2026-12-03",
+    "pushed": "2026-12-11",
     "screenshots": {
       "": "https://github.com/contrafy/tern-grafana/raw/master/docs/screenshots/dashboard.png"
     },
@@ -843,7 +843,7 @@
     "status": null
   },
   "jinhyeok694/omp-tern-korean": {
-    "pushed": "2026-12-10",
+    "pushed": "2026-12-11",
     "stars": 2,
     "status": null
   },
@@ -996,7 +996,7 @@
     "status": null
   },
   "materemias/sterna": {
-    "pushed": "2026-12-10",
+    "pushed": "2026-12-11",
     "screenshots": {
       "": "https://github.com/materemias/sterna/raw/master/docs/sterna.png"
     },
@@ -1067,7 +1067,7 @@
     "status": null
   },
   "mmnavarr/overseer": {
-    "pushed": "2026-12-02",
+    "pushed": "2026-12-11",
     "screenshots": {
       "": "https://github.com/mmnavarr/overseer/raw/main/docs/images/tour.png"
     },
@@ -1125,6 +1125,9 @@
   },
   "ohmy-july/tern-agent-quota": {
     "pushed": "2026-12-11",
+    "screenshots": {
+      "": "https://github.com/ohmy-july/tern-agent-quota/raw/main/docs/screenshot.png"
+    },
     "stars": 0,
     "status": null
   },
@@ -1323,7 +1326,7 @@
   },
   "skaft-software/octet": {
     "pushed": "2026-12-11",
-    "stars": 264,
+    "stars": 266,
     "status": null
   },
   "sneaky-bulgarian/tern-plugins": {
@@ -1344,7 +1347,7 @@
     "status": "archived"
   },
   "stencil-hq/tern-sdk": {
-    "pushed": "2026-12-02",
+    "pushed": "2026-12-11",
     "stars": 160,
     "status": null
   },
