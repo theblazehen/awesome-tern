@@ -110,7 +110,7 @@ sections:
     - name: tern-agent-quota
       url: https://github.com/ohmy-july/tern-agent-quota
       kind: plugin
-      description: Widget-bar gauges for Claude, Codex, Copilot and Gemini subscription quotas and API credit, which reads nothing from a provider until you connect it.
+      description: Widget-bar gauges for Claude, Codex, Copilot and Gemini subscription quotas and API credit, shown in a provider order you set by arrows or drag, which reads nothing from a provider until you connect it.
     - name: tern-usage-rings
       url: https://github.com/WyrmKeep/tern-usage-rings
       kind: plugin
