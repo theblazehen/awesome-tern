@@ -817,6 +817,17 @@ sections:
       description: Minimal pane on the right with the pull request of the branch you are on, following your terminal across branches and worktrees, with its checks, description, conversation and review threads that you can reply to and resolve.
   - title: Issues and tasks
     entries:
+    - name: Flow Board
+      url: https://github.com/duzui300/tern-plugins/tree/main/plugins/flowboard
+      kind: plugin
+      description: Responsive native board for Markdown task files with lossless round-trip editing, drag-and-drop, card inspector, live external sync, a progress widget and Carly integration.
+      repo: duzui300/tern-plugins
+    - name: Todo Canvas
+      url: https://github.com/duzui300/tern-plugins/tree/main/plugins/TodoCanvas
+      kind: plugin
+      description: Interactive uranographic constellation atlas in a Tern browser pane for Markdown TODO files, with two-way lossless sync, drag-to-group, custom sectors and quick capture.
+      repo: duzui300/tern-plugins
+      screenshot: https://raw.githubusercontent.com/duzui300/tern-plugins/main/plugins/TodoCanvas/docs/atlas-overview.png
     - name: tern-linear-sidebar
       url: https://github.com/petermiles/tern-linear-sidebar
       kind: plugin
