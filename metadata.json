@@ -24,7 +24,7 @@
   },
   "Aft1n/switchboard": {
     "pushed": "2026-12-02",
-    "stars": 4,
+    "stars": 5,
     "status": null
   },
   "Ahaxzh/tern-omp-trajectory": {
@@ -70,7 +70,7 @@
     "status": null
   },
   "Dangerboi/tern-kata": {
-    "pushed": "2026-12-09",
+    "pushed": "2026-12-10",
     "screenshots": {
       "": "https://github.com/Dangerboi/tern-kata/raw/main/docs/images/tern-kata.png"
     },
@@ -330,7 +330,7 @@
     "status": null
   },
   "ParticleG/omp-session-board": {
-    "pushed": "2026-12-10",
+    "pushed": "2026-12-11",
     "stars": 1,
     "status": null
   },
@@ -532,7 +532,7 @@
     "status": null
   },
   "blastworksai/tools": {
-    "pushed": "2026-12-08",
+    "pushed": "2026-12-11",
     "screenshots": {
       "plugins/tern/SPAWN": "https://github.com/blastworksai/tools/raw/main/plugins/tern/SPAWN/assets/screenshots/guided-setup.webp",
       "plugins/tern/TODO": "https://github.com/blastworksai/tools/raw/main/plugins/tern/TODO/assets/screenshots/todo.png",
@@ -574,11 +574,11 @@
     "status": null
   },
   "can1357/oh-my-pi": {
-    "pushed": "2026-12-10",
+    "pushed": "2026-12-11",
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 40917,
+    "stars": 40969,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -871,7 +871,7 @@
     "status": null
   },
   "joaodutra88/tern-omp-usage": {
-    "pushed": "2026-12-06",
+    "pushed": "2026-12-10",
     "screenshots": {
       "": "https://github.com/joaodutra88/tern-omp-usage/raw/main/assets/readme/demo.gif"
     },
@@ -1071,7 +1071,7 @@
     "screenshots": {
       "": "https://github.com/mmnavarr/overseer/raw/main/docs/images/tour.png"
     },
-    "stars": 124,
+    "stars": 125,
     "status": null
   },
   "mreishus/tern-plugins": {
@@ -1124,7 +1124,7 @@
     "status": null
   },
   "ohmy-july/tern-agent-quota": {
-    "pushed": "2026-12-10",
+    "pushed": "2026-12-11",
     "stars": 0,
     "status": null
   },
@@ -1176,7 +1176,7 @@
     "status": null
   },
   "plumj-am/nixos": {
-    "pushed": "2026-12-09",
+    "pushed": "2026-12-11",
     "stars": 6,
     "status": null
   },
@@ -1322,7 +1322,7 @@
     "status": null
   },
   "skaft-software/octet": {
-    "pushed": "2026-12-09",
+    "pushed": "2026-12-11",
     "stars": 264,
     "status": null
   },
@@ -1345,7 +1345,7 @@
   },
   "stencil-hq/tern-sdk": {
     "pushed": "2026-12-02",
-    "stars": 159,
+    "stars": 160,
     "status": null
   },
   "taooceros/tern-csv": {
@@ -1373,7 +1373,7 @@
     "status": null
   },
   "tdortman/dotfiles": {
-    "pushed": "2026-12-10",
+    "pushed": "2026-12-11",
     "stars": 1,
     "status": null
   },
@@ -1519,7 +1519,7 @@
   },
   "yourconscience/tackroom": {
     "pushed": "2026-12-10",
-    "stars": 9,
+    "stars": 10,
     "status": null
   },
   "yoyooyooo/tern-grid-layout": {
