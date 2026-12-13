@@ -955,6 +955,10 @@ sections:
       description: Renders output from the tenantctl Microsoft 365 admin CLI as native reports with ranked findings, tables whose rows open into details, and a panel that runs lookups and changes on a record.
   - title: System and developer tools
     entries:
+    - name: tern-sysstat
+      url: https://github.com/PyroFlareX/tern-sysstat
+      kind: plugin
+      description: Shows Linux CPU, memory, disk, GPU and network usage in a floating or docked panel with a calendar and optional LLM quota gauges.
     - name: tern-plugins (shoucandanghehe)
       url: https://github.com/shoucandanghehe/tern-plugins
       kind: plugin
