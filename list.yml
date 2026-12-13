@@ -875,6 +875,10 @@ sections:
       description: Your Linear issues as a board or table with search, filters and a drawer for the description, relations and comments, plus keys to assign, move, comment on and create issues.
   - title: File viewers and notebooks
     entries:
+    - name: KiCad PCB Viewer
+      url: https://github.com/PyroFlareX/kicad-pcb-viewer-tern
+      kind: plugin
+      description: Watches saved KiCad boards in a native pane with copper layer toggles and zoom using the KiCad 10 Flatpak on Linux.
     - name: tern-video-block
       url: https://github.com/verticalrectangle/tern-video-block
       kind: plugin
