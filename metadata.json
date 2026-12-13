@@ -334,6 +334,14 @@
     "stars": 1,
     "status": null
   },
+  "PyroFlareX/kicad-pcb-viewer-tern": {
+    "pushed": "2026-12-13",
+    "screenshots": {
+      "": "https://github.com/PyroFlareX/kicad-pcb-viewer-tern/raw/main/assets/routing.webp"
+    },
+    "stars": 0,
+    "status": null
+  },
   "PyroFlareX/tern-sysstat": {
     "pushed": "2026-12-13",
     "screenshots": {
