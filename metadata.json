@@ -70,7 +70,7 @@
     "status": null
   },
   "Dangerboi/tern-kata": {
-    "pushed": "2026-12-12",
+    "pushed": "2026-12-13",
     "screenshots": {
       "": "https://github.com/Dangerboi/tern-kata/raw/main/docs/images/tern-kata.png"
     },
@@ -275,7 +275,7 @@
     "status": null
   },
   "Mouriya-Emma/omp-thinking-translator": {
-    "pushed": "2026-12-12",
+    "pushed": "2026-12-13",
     "stars": 1,
     "status": null
   },
@@ -594,7 +594,7 @@
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 41064,
+    "stars": 41087,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -739,7 +739,7 @@
     "screenshots": {
       "": "https://github.com/edheltzel/GitButler-for-Tern/raw/main/docs/images/demo.gif"
     },
-    "stars": 1,
+    "stars": 2,
     "status": null
   },
   "eggpeat/tern-jobs": {
@@ -859,7 +859,7 @@
     "status": null
   },
   "jinhyeok694/omp-tern-korean": {
-    "pushed": "2026-12-12",
+    "pushed": "2026-12-13",
     "stars": 2,
     "status": null
   },
@@ -1040,7 +1040,7 @@
     "screenshots": {
       "": "https://github.com/matteoantoci/tern-night-drive/raw/master/assets/overview.png"
     },
-    "stars": 0,
+    "stars": 1,
     "status": null
   },
   "maxtuzz/tern-agents": {
@@ -1195,7 +1195,7 @@
     "status": null
   },
   "plumj-am/nixos": {
-    "pushed": "2026-12-12",
+    "pushed": "2026-12-13",
     "stars": 6,
     "status": null
   },
@@ -1367,7 +1367,7 @@
   },
   "stencil-hq/tern-sdk": {
     "pushed": "2026-12-12",
-    "stars": 162,
+    "stars": 163,
     "status": null
   },
   "taooceros/tern-csv": {
