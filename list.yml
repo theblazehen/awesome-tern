@@ -815,6 +815,14 @@ sections:
       url: https://github.com/davidlcarrascal/tern-pr-viewer
       kind: plugin
       description: Minimal pane on the right with the pull request of the branch you are on, following your terminal across branches and worktrees, with its checks, description, conversation and review threads that you can reply to and resolve.
+    - name: tern-glab-tui
+      url: https://github.com/Seljuke/tern-glab-tui
+      kind: plugin
+      description: Browses, reviews, and manages GitLab merge requests, CI pipelines, and issues in a native pane over the host daemon's network using `glab` auth, with split diffs, inline comments, streaming job logs, and clickable GitLab link routing.
+    - name: tern-forgejo-tui
+      url: https://github.com/Seljuke/tern-forgejo-tui
+      kind: plugin
+      description: Browses, reviews, and manages Forgejo pull requests, Actions runs, and issues across self-hosted instances and Codeberg in a native pane over the host daemon's network, with split diffs, inline reviews, streaming job logs, and host-gated link routing.
   - title: Issues and tasks
     entries:
     - name: Flow Board
