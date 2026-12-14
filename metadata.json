@@ -170,7 +170,7 @@
   },
   "Ghost-9/pi-tern": {
     "pushed": "2026-10-31",
-    "stars": 20,
+    "stars": 19,
     "status": null
   },
   "H4vC/tern-CDP-tidal": {
@@ -195,7 +195,7 @@
   },
   "ITSyndicate25/tern-pokemon": {
     "pushed": "2026-10-08",
-    "stars": 3,
+    "stars": 2,
     "status": null
   },
   "ITSyndicate25/tern-vscode-dark": {
@@ -310,7 +310,7 @@
     "screenshots": {
       "": "https://github.com/NaC-L/tern-spotify/raw/main/docs/tern-spotify-demo.gif"
     },
-    "stars": 4,
+    "stars": 3,
     "status": null
   },
   "Noctivoro/tern-chirp": {
@@ -397,7 +397,7 @@
   },
   "TazeDiB/Toons-Tern": {
     "pushed": "2026-10-08",
-    "stars": 5,
+    "stars": 4,
     "status": null
   },
   "ThomasLewis1028/tern-navi": {
@@ -579,7 +579,7 @@
     "screenshots": {
       "": "https://github.com/bmanturner/tern-agent-scheduler/raw/main/docs/screenshots/manager-light.png"
     },
-    "stars": 23,
+    "stars": 22,
     "status": null
   },
   "bmanturner/tern-rss": {
@@ -610,7 +610,7 @@
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 41143,
+    "stars": 41148,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -631,7 +631,7 @@
     "screenshots": {
       "": "https://github.com/contrafy/tern-cat/raw/master/docs/images/overlay-cat.png"
     },
-    "stars": 8,
+    "stars": 7,
     "status": null
   },
   "contrafy/tern-grafana": {
@@ -657,10 +657,6 @@
     },
     "stars": 4,
     "status": null
-  },
-  "cr7hibiki/tern-marathon": {
-    "stars": 0,
-    "status": "unavailable"
   },
   "cxnmai/tern-pdf": {
     "pushed": "2026-10-28",
@@ -977,7 +973,7 @@
   },
   "kyle-elliott/tern-spotify": {
     "pushed": "2026-10-09",
-    "stars": 2,
+    "stars": 1,
     "status": null
   },
   "larkinwc/tern-pushover": {
@@ -1102,7 +1098,7 @@
     "status": null
   },
   "mmnavarr/overseer": {
-    "pushed": "2026-12-11",
+    "pushed": "2026-12-14",
     "screenshots": {
       "": "https://github.com/mmnavarr/overseer/raw/main/docs/images/tour.png"
     },
@@ -1225,7 +1221,7 @@
   },
   "qiaoqinyu/tern-bell": {
     "pushed": "2026-11-12",
-    "stars": 1,
+    "stars": 0,
     "status": null
   },
   "rcnsh/tern-t3": {
@@ -1254,7 +1250,7 @@
     "screenshots": {
       "": "https://github.com/rico-vz/tern-spotify/raw/main/assets/preview-pip.png"
     },
-    "stars": 4,
+    "stars": 3,
     "status": null
   },
   "rico-vz/tern-usage-monitor": {
@@ -1386,7 +1382,7 @@
   },
   "stencil-hq/tern-sdk": {
     "pushed": "2026-12-14",
-    "stars": 164,
+    "stars": 163,
     "status": null
   },
   "taooceros/tern-csv": {
@@ -1404,10 +1400,6 @@
     },
     "stars": 0,
     "status": null
-  },
-  "tcstacks/tern-pomodoro": {
-    "stars": 0,
-    "status": "unavailable"
   },
   "tdortman/dotfiles": {
     "pushed": "2026-12-12",
@@ -1509,7 +1501,7 @@
   },
   "wolfiesch/omp-side": {
     "pushed": "2026-10-22",
-    "stars": 13,
+    "stars": 12,
     "status": null
   },
   "wolfiesch/tern-control": {
@@ -1616,7 +1608,7 @@
     "screenshots": {
       "": "https://github.com/zerx-lab/tern-office-preview/raw/main/assets/xlsx.png"
     },
-    "stars": 4,
+    "stars": 3,
     "status": null
   },
   "zhenyu-cpu/tern-wsl": {
