@@ -23,7 +23,7 @@
     "status": null
   },
   "Aft1n/switchboard": {
-    "pushed": "2026-12-12",
+    "pushed": "2026-12-14",
     "stars": 6,
     "status": null
   },
@@ -209,7 +209,7 @@
     "status": null
   },
   "JakobMusik/tern-objectives": {
-    "pushed": "2026-11-22",
+    "pushed": "2026-12-14",
     "screenshots": {
       "": "https://github.com/JakobMusik/tern-objectives/raw/main/docs/graph.png"
     },
@@ -371,6 +371,22 @@
     "stars": 8,
     "status": null
   },
+  "Seljuke/tern-forgejo-tui": {
+    "pushed": "2026-12-14",
+    "screenshots": {
+      "": "https://github.com/Seljuke/tern-forgejo-tui/raw/main/screenshots/pull-request-diff.png"
+    },
+    "stars": 1,
+    "status": null
+  },
+  "Seljuke/tern-glab-tui": {
+    "pushed": "2026-12-14",
+    "screenshots": {
+      "": "https://github.com/Seljuke/tern-glab-tui/raw/main/screenshots/merge-request-diff.png"
+    },
+    "stars": 1,
+    "status": null
+  },
   "Sipty/tern-agent-progress": {
     "pushed": "2026-10-11",
     "screenshots": {
@@ -481,7 +497,7 @@
     "screenshots": {
       "": "https://github.com/andreiverdes/omp-cache-meter/raw/main/docs/brand/agent-cache-meter-card.png"
     },
-    "stars": 4,
+    "stars": 5,
     "status": null
   },
   "andreiverdes/tern-intellij-layout": {
@@ -548,7 +564,7 @@
     "status": null
   },
   "blastworksai/tools": {
-    "pushed": "2026-12-12",
+    "pushed": "2026-12-14",
     "screenshots": {
       "plugins/tern/SPAWN": "https://github.com/blastworksai/tools/raw/main/plugins/tern/SPAWN/assets/screenshots/guided-setup.webp",
       "plugins/tern/TODO": "https://github.com/blastworksai/tools/raw/main/plugins/tern/TODO/assets/screenshots/todo.png",
@@ -585,7 +601,7 @@
     "status": null
   },
   "breathi3552/tern-workspaces": {
-    "pushed": "2026-11-26",
+    "pushed": "2026-12-14",
     "stars": 0,
     "status": null
   },
@@ -594,7 +610,7 @@
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 41099,
+    "stars": 41143,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -859,7 +875,7 @@
     "status": null
   },
   "jinhyeok694/omp-tern-korean": {
-    "pushed": "2026-12-13",
+    "pushed": "2026-12-14",
     "stars": 2,
     "status": null
   },
@@ -1031,7 +1047,7 @@
     "status": null
   },
   "matteoantoci/tern-agent-deck": {
-    "pushed": "2026-12-04",
+    "pushed": "2026-12-14",
     "screenshots": {
       "": "https://github.com/matteoantoci/tern-agent-deck/raw/master/docs/demo.gif"
     },
@@ -1347,7 +1363,7 @@
     "status": null
   },
   "skaft-software/octet": {
-    "pushed": "2026-12-11",
+    "pushed": "2026-12-14",
     "stars": 267,
     "status": null
   },
@@ -1369,8 +1385,8 @@
     "status": "archived"
   },
   "stencil-hq/tern-sdk": {
-    "pushed": "2026-12-12",
-    "stars": 163,
+    "pushed": "2026-12-14",
+    "stars": 164,
     "status": null
   },
   "taooceros/tern-csv": {
