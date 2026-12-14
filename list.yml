@@ -663,10 +663,6 @@ sections:
       url: https://github.com/hamayreh/tern-hide-tabbar
       kind: plugin
       description: Toggles the top tab bar to give its height back to the panes, and slides it back over them when the pointer reaches the top edge.
-    - name: tern-marathon
-      url: https://github.com/cr7hibiki/tern-marathon
-      kind: config
-      description: Marathon-style industrial skin with graphite chrome, numbered workspace tabs, a control deck for palettes and workspace jumps, and matching dark and light themes.
     - name: Mods (Emirfs)
       url: https://github.com/Emirfs/tern-plugins/tree/HEAD/mods
       kind: plugin
@@ -1135,10 +1131,6 @@ sections:
       url: https://github.com/wolfiesch/tern-hue
       kind: plugin
       description: Controls Philips Hue rooms, zones, scenes and lights through the local bridge in a native pane, with palette commands and a status-line count of lit and offline lights.
-    - name: tern-pomodoro
-      url: https://github.com/tcstacks/tern-pomodoro
-      kind: plugin
-      description: Minimal timer block with 25-minute focus and 5-minute break defaults, adjustable durations and a quiet progress line, using no network or subprocesses.
     - name: Forge Meetings
       url: https://github.com/Moti-Velz/tern-forge/tree/main/meetings
       kind: plugin
