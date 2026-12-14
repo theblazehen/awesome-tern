@@ -865,6 +865,9 @@
   },
   "jmazzola/tern-plugin-omp-usage": {
     "pushed": "2026-12-14",
+    "screenshots": {
+      "": "https://github.com/jmazzola/tern-plugin-omp-usage/raw/main/docs/images/line-overview.png"
+    },
     "stars": 16,
     "status": null
   },
