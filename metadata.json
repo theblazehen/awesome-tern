@@ -563,7 +563,7 @@
     "screenshots": {
       "": "https://github.com/bmanturner/tern-agent-scheduler/raw/main/docs/screenshots/manager-light.png"
     },
-    "stars": 24,
+    "stars": 23,
     "status": null
   },
   "bmanturner/tern-rss": {
@@ -590,11 +590,11 @@
     "status": null
   },
   "can1357/oh-my-pi": {
-    "pushed": "2026-12-13",
+    "pushed": "2026-12-14",
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 41087,
+    "stars": 41099,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -864,7 +864,7 @@
     "status": null
   },
   "jmazzola/tern-plugin-omp-usage": {
-    "pushed": "2026-12-09",
+    "pushed": "2026-12-14",
     "stars": 16,
     "status": null
   },
@@ -1131,7 +1131,7 @@
   },
   "ninthcj/tern-wingman": {
     "pushed": "2026-11-25",
-    "stars": 2,
+    "stars": 3,
     "status": null
   },
   "ocasazza/tern-balatro": {
@@ -1252,7 +1252,7 @@
     "status": null
   },
   "robfeldmann/swift-tern-sdk": {
-    "pushed": "2026-12-10",
+    "pushed": "2026-12-13",
     "screenshots": {
       "": "https://github.com/robfeldmann/swift-tern-sdk/raw/main/Sources/TernSDK/TernSDK.docc/Resources/landing@2x.png#gh-light-mode-only"
     },
@@ -1536,7 +1536,7 @@
     "status": null
   },
   "yourconscience/tackroom": {
-    "pushed": "2026-12-10",
+    "pushed": "2026-12-13",
     "stars": 11,
     "status": null
   },
