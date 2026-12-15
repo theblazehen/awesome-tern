@@ -107,6 +107,10 @@ sections:
       url: https://github.com/ascengate/tern-ascengate-balance
       kind: plugin
       description: Widget showing your Ascengate API balance or remaining key limit, with a hover card of exact amounts and English and Russian interfaces.
+    - name: tern-sail
+      url: https://github.com/PanosJee/tern-sail
+      kind: plugin
+      description: Shows Sail Research credit balance, spend, and inference tokens in the widget bar, a hover card, and a details canvas.
     - name: tern-agent-quota
       url: https://github.com/ohmy-july/tern-agent-quota
       kind: plugin
