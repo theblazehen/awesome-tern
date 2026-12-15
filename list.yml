@@ -270,6 +270,14 @@ sections:
       kind: plugin
       description: Board block that groups every coding agent by need you, decide, to do, working and done, and opens tracked omp sessions to status cards whose columns a writer model, a shell command or the raw transcript fills.
       repo: ParticleG/omp-session-board
+    - name: tern-loglens
+      url: https://github.com/dbydd/tern-loglens
+      kind: plugin
+      description: Plots live training metrics from local or remote `.log` files as curves and stats in a pane, picture-in-picture or Glimpse window.
+    - name: tern-trajectory
+      url: https://github.com/nanyuantingfeng/tern-trajectory
+      kind: plugin
+      description: Read-only live view of agent trajectories as an interactive DAG with the execution plan, key decision points and files changed.
   - title: Orchestration
     entries:
     - name: tern-dsh-web
@@ -327,6 +335,10 @@ sections:
       url: https://github.com/materemias/sterna
       kind: plugin
       description: Sets a session aside until its pull request, CI run, command or timer comes through, watches it without spending tokens and sends the follow-up prompt, with a searchable dashboard of every agent session and usage meters.
+    - name: tern-orchestration
+      url: https://github.com/spiwar/tern-orchestration
+      kind: plugin
+      description: Runs native multi-agent orchestration and hands sessions off between omp and ACP agents such as Codex, Claude, Copilot and Antigravity.
   - title: Worktrees
     entries:
     - name: tern-worktrees
@@ -388,6 +400,10 @@ sections:
       url: https://github.com/alphastorm/tern-sidepulse
       kind: plugin
       description: Forwards the working, waiting, done and failed state of omp sessions to the SidePulse LED and menu-bar agent monitor on macOS.
+    - name: tern-github-assignments
+      url: https://github.com/Luchinkin/tern-github-assignments
+      kind: plugin
+      description: Raises a Notification Center alert when a new GitHub issue is assigned to you, for the repositories you choose to watch.
 - title: Workspace
   blurb: Sessions, navigation and layout, remote hosts, and how Tern looks.
   sections:
@@ -595,6 +611,15 @@ sections:
       kind: plugin
       description: Connects Carly, Hermes and omp so they can hand off tasks, open agent tabs and jump to live per-device Hermes conversations.
       repo: Emirfs/tern-plugins
+    - name: tern-open-in-nvim
+      url: https://github.com/torquemad/tern-open-in-nvim
+      kind: plugin
+      description: Opens file links clicked in terminal output in Neovim or Vim at the clicked line and column, in a new tab.
+    - name: rex-omp
+      url: https://github.com/brunoti/tern-plugins/tree/main/plugins/rex-omp
+      kind: plugin
+      description: Watches an omp session running in a Rex pane live from Tern, or continues it in a Tern tab.
+      repo: brunoti/tern-plugins
   - title: Remote hosts
     blurb: 'Working across machines: connecting to hosts, and moving files, clipboard images and links between local and remote panes.'
     entries:
@@ -729,6 +754,14 @@ sections:
       url: https://github.com/ivansnow02/tern-acp-fold
       kind: plugin
       description: Folds runs of finished tool calls and thoughts in Tern's agent chat into one line that names the work and sums its time, leaving running and approval-pending items open.
+    - name: AI Event Rings
+      url: https://github.com/shammy-1984/ai-event-rings
+      kind: plugin
+      description: Adds live rings that show what each Claude Code and Codex agent is doing, with an optional glass and cut-corner frame look applied from a setup page that lists every change before making it.
+    - name: tern-my-style
+      url: https://github.com/Weldon0/tern-my-style
+      kind: plugin
+      description: Flat pastel cards for the sidebar and Overseer, real agent brand logos and 16x16 pixel-art working animations.
   - title: Localization
     entries:
     - name: tern-zh
@@ -877,6 +910,10 @@ sections:
       url: https://github.com/peterrauscher/tern-linear
       kind: plugin
       description: Your Linear issues as a board or table with search, filters and a drawer for the description, relations and comments, plus keys to assign, move, comment on and create issues.
+    - name: tern-roadmap-widget
+      url: https://github.com/MrsKugla/tern-roadmap-widget
+      kind: plugin
+      description: Windows widget that shows every open board as a roadmap with work in progress, to-dos and deadlines.
   - title: File viewers and notebooks
     entries:
     - name: KiCad PCB Viewer
@@ -961,6 +998,11 @@ sections:
       url: https://github.com/willstarnet/tern-tenantctl
       kind: plugin
       description: Renders output from the tenantctl Microsoft 365 admin CLI as native reports with ranked findings, tables whose rows open into details, and a panel that runs lookups and changes on a record.
+    - name: tern-db
+      url: https://github.com/ThomasLewis1028/tern-tools/tree/main/tern-db
+      kind: app
+      description: Native database client for PostgreSQL, SQL Server and Azure SQL with consoles, result tabs and row editing, opened by a companion plugin.
+      repo: ThomasLewis1028/tern-tools
   - title: System and developer tools
     entries:
     - name: tern-sysstat
@@ -1046,6 +1088,19 @@ sections:
       url: https://github.com/gabrielmoreira/mise-tern-plugin
       kind: plugin
       description: Native panel for the focused folder's mise tools and tasks, with merged, global and local views, installs, upgrades, a task editor and a review step that shows the exact command or TOML change first.
+    - name: Run configurations (tern-tools)
+      url: https://github.com/ThomasLewis1028/tern-tools/tree/main/plugins/run
+      kind: plugin
+      description: JetBrains-style run configurations defined in `.tern/run.json`, with an editor block, a picker and a reused run pane.
+      repo: ThomasLewis1028/tern-tools
+    - name: pinentry-tern
+      url: https://github.com/etnperlong/pinentry-tern
+      kind: app
+      description: GnuPG pinentry that asks for your passphrase in a pane beside the one that needed it, and falls back to your previous pinentry outside Tern.
+    - name: tern-adb
+      url: https://github.com/andreiverdes/tern-adb
+      kind: plugin
+      description: Uninstalls, kills, starts, restarts and clears the data of your Android app with ADB from the palette or a popup, in the style of ADB Idea.
 - title: Media and fun
   blurb: Music, games, toys, and whatever doesn't fit anywhere else.
   sections:
