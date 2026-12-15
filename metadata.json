@@ -70,7 +70,7 @@
     "status": null
   },
   "Dangerboi/tern-kata": {
-    "pushed": "2026-12-13",
+    "pushed": "2026-12-15",
     "screenshots": {
       "": "https://github.com/Dangerboi/tern-kata/raw/main/docs/images/tern-kata.png"
     },
@@ -234,6 +234,11 @@
     "stars": 5,
     "status": null
   },
+  "Luchinkin/tern-github-assignments": {
+    "pushed": "2026-12-14",
+    "stars": 1,
+    "status": null
+  },
   "Luqueee/flock": {
     "pushed": "2026-10-27",
     "screenshots": {
@@ -290,6 +295,11 @@
   "MrsKugla/omp-tiles-plugin": {
     "pushed": "2026-10-13",
     "stars": 1,
+    "status": null
+  },
+  "MrsKugla/tern-roadmap-widget": {
+    "pushed": "2026-12-10",
+    "stars": 0,
     "status": null
   },
   "MrsKugla/tern-snapshot-plugin": {
@@ -405,9 +415,19 @@
     "stars": 0,
     "status": null
   },
+  "ThomasLewis1028/tern-tools": {
+    "pushed": "2026-12-14",
+    "stars": 1,
+    "status": null
+  },
   "Unravl/tern-plugins": {
     "pushed": "2026-10-22",
     "stars": 2,
+    "status": null
+  },
+  "Weldon0/tern-my-style": {
+    "pushed": "2026-12-10",
+    "stars": 0,
     "status": null
   },
   "WyrmKeep/tern-usage-rings": {
@@ -498,6 +518,11 @@
       "": "https://github.com/andreiverdes/omp-cache-meter/raw/main/docs/brand/agent-cache-meter-card.png"
     },
     "stars": 5,
+    "status": null
+  },
+  "andreiverdes/tern-adb": {
+    "pushed": "2026-12-10",
+    "stars": 0,
     "status": null
   },
   "andreiverdes/tern-intellij-layout": {
@@ -605,12 +630,17 @@
     "stars": 0,
     "status": null
   },
+  "brunoti/tern-plugins": {
+    "pushed": "2026-12-11",
+    "stars": 0,
+    "status": null
+  },
   "can1357/oh-my-pi": {
-    "pushed": "2026-12-14",
+    "pushed": "2026-12-15",
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 41148,
+    "stars": 41154,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -697,6 +727,14 @@
     "stars": 1,
     "status": null
   },
+  "dbydd/tern-loglens": {
+    "pushed": "2026-12-14",
+    "screenshots": {
+      "": "https://github.com/dbydd/tern-loglens/raw/main/docs/screenshots/pane.png"
+    },
+    "stars": 0,
+    "status": null
+  },
   "dbydd/tern-obsidian": {
     "pushed": "2026-10-30",
     "stars": 5,
@@ -763,6 +801,14 @@
     "pushed": "2026-11-02",
     "screenshots": {
       "": "https://github.com/emerycp/tern-notion-kanban/raw/main/docs/board.png"
+    },
+    "stars": 0,
+    "status": null
+  },
+  "etnperlong/pinentry-tern": {
+    "pushed": "2026-12-09",
+    "screenshots": {
+      "": "https://github.com/etnperlong/pinentry-tern/raw/main/docs/dialog-light.png"
     },
     "stars": 0,
     "status": null
@@ -1123,6 +1169,11 @@
     "stars": 0,
     "status": null
   },
+  "nanyuantingfeng/tern-trajectory": {
+    "pushed": "2026-12-12",
+    "stars": 0,
+    "status": null
+  },
   "naraaalt/tern-custom-background": {
     "pushed": "2026-10-13",
     "stars": 0,
@@ -1353,6 +1404,14 @@
     "stars": 3,
     "status": null
   },
+  "shammy-1984/ai-event-rings": {
+    "pushed": "2026-12-11",
+    "screenshots": {
+      "": "https://github.com/shammy-1984/ai-event-rings/raw/main/docs/desk.webp"
+    },
+    "stars": 3,
+    "status": null
+  },
   "shoucandanghehe/tern-plugins": {
     "pushed": "2026-11-29",
     "stars": 1,
@@ -1372,6 +1431,11 @@
     "stars": 0,
     "status": null
   },
+  "spiwar/tern-orchestration": {
+    "pushed": "2026-12-10",
+    "stars": 2,
+    "status": null
+  },
   "starkedev/jumpr": {
     "pushed": "2026-11-25",
     "screenshots": {
@@ -1382,7 +1446,7 @@
   },
   "stencil-hq/tern-sdk": {
     "pushed": "2026-12-14",
-    "stars": 163,
+    "stars": 164,
     "status": null
   },
   "taooceros/tern-csv": {
@@ -1447,6 +1511,11 @@
   },
   "tobiasesquivel/tern-workspaces-sidebar": {
     "pushed": "2026-10-14",
+    "stars": 0,
+    "status": null
+  },
+  "torquemad/tern-open-in-nvim": {
+    "pushed": "2026-12-14",
     "stars": 0,
     "status": null
   },
