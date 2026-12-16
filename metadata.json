@@ -23,7 +23,7 @@
     "status": null
   },
   "Aft1n/switchboard": {
-    "pushed": "2026-12-15",
+    "pushed": "2026-12-16",
     "stars": 6,
     "status": null
   },
@@ -70,7 +70,7 @@
     "status": null
   },
   "Dangerboi/tern-kata": {
-    "pushed": "2026-12-15",
+    "pushed": "2026-12-16",
     "screenshots": {
       "": "https://github.com/Dangerboi/tern-kata/raw/main/docs/images/tern-kata.png"
     },
@@ -398,7 +398,7 @@
     "status": null
   },
   "Seljuke/tern-glab-tui": {
-    "pushed": "2026-12-14",
+    "pushed": "2026-12-16",
     "screenshots": {
       "": "https://github.com/Seljuke/tern-glab-tui/raw/main/screenshots/merge-request-diff.png"
     },
@@ -634,7 +634,7 @@
     "status": null
   },
   "breathi3552/tern-workspaces": {
-    "pushed": "2026-12-14",
+    "pushed": "2026-12-16",
     "stars": 0,
     "status": null
   },
@@ -644,11 +644,11 @@
     "status": null
   },
   "can1357/oh-my-pi": {
-    "pushed": "2026-12-15",
+    "pushed": "2026-12-16",
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 41211,
+    "stars": 41252,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -772,7 +772,7 @@
     "status": null
   },
   "eboyko/stencil-highlighter": {
-    "pushed": "2026-12-12",
+    "pushed": "2026-12-16",
     "stars": 1,
     "status": null
   },
@@ -925,7 +925,7 @@
     "status": null
   },
   "jinhyeok694/omp-tern-korean": {
-    "pushed": "2026-12-14",
+    "pushed": "2026-12-16",
     "stars": 2,
     "status": null
   },
@@ -1105,7 +1105,7 @@
     "status": null
   },
   "matteoantoci/tern-night-drive": {
-    "pushed": "2026-12-15",
+    "pushed": "2026-12-16",
     "screenshots": {
       "": "https://github.com/matteoantoci/tern-night-drive/raw/master/assets/overview.png"
     },
@@ -1345,7 +1345,7 @@
     "status": null
   },
   "roverdude24/tern-roost": {
-    "pushed": "2026-12-07",
+    "pushed": "2026-12-16",
     "screenshots": {
       "": "https://github.com/roverdude24/tern-roost/raw/main/docs/panel-0.5.0.png"
     },
@@ -1457,7 +1457,7 @@
   },
   "stencil-hq/tern-sdk": {
     "pushed": "2026-12-15",
-    "stars": 165,
+    "stars": 166,
     "status": null
   },
   "taooceros/tern-csv": {
@@ -1477,7 +1477,7 @@
     "status": null
   },
   "tdortman/dotfiles": {
-    "pushed": "2026-12-12",
+    "pushed": "2026-12-16",
     "stars": 1,
     "status": null
   },
@@ -1496,7 +1496,7 @@
   },
   "theblazehen/tern-omp-bridge": {
     "pushed": "2026-10-24",
-    "stars": 8,
+    "stars": 9,
     "status": null
   },
   "thefullctx/hermes-for-tern": {
@@ -1627,7 +1627,7 @@
     "status": null
   },
   "yourconscience/tackroom": {
-    "pushed": "2026-12-15",
+    "pushed": "2026-12-16",
     "stars": 12,
     "status": null
   },
