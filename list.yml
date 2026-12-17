@@ -55,7 +55,7 @@ sections:
     - name: agy-omp
       url: https://github.com/LinhDangDev/agy-omp
       kind: app
-      description: OMP-style Tern Surface Protocol frontend and transparent ACP stdio proxy for Google Antigravity (gy acp), adding Orchestrator Planner/Worker config controls, skill deduplication with flag hints, clipboard image paste, and a Luau launcher plugin.
+      description: OMP-style TSP frontend and transparent ACP stdio proxy for Google Antigravity (`agy acp`), with Orchestrator planner and worker controls, skill deduplication, clipboard image paste and a Luau launcher plugin.
   - title: Agent extensions
     blurb: These run inside your coding agent rather than inside Tern.
     entries:
