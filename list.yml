@@ -52,6 +52,10 @@ sections:
       url: https://github.com/GONOD/agy-tern
       kind: app
       description: Native TSP frontend for the Antigravity CLI that talks to `agy acp`, takes over new Agent blocks, and adds a model picker, session resume, a plan view, permission prompts and diffs.
+    - name: agy-omp
+      url: https://github.com/LinhDangDev/agy-omp
+      kind: app
+      description: OMP-style TSP frontend and transparent ACP stdio proxy for Google Antigravity (`agy acp`), with Orchestrator planner and worker controls, skill deduplication, clipboard image paste and a Luau launcher plugin.
   - title: Agent extensions
     blurb: These run inside your coding agent rather than inside Tern.
     entries:
