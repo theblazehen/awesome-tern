@@ -79,7 +79,7 @@
   },
   "DarkoKuzmanovic/tern-herd": {
     "pushed": "2026-11-05",
-    "stars": 2,
+    "stars": 3,
     "status": null
   },
   "DeprecatedLuke/tern-simple-agent-sidebar": {
@@ -231,7 +231,7 @@
   },
   "LinhDangDev/agy-omp": {
     "pushed": "2026-12-17",
-    "stars": 0,
+    "stars": 1,
     "status": null
   },
   "LoneExile/tern-remote-open": {
@@ -653,7 +653,7 @@
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 41301,
+    "stars": 41334,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -827,7 +827,7 @@
     "status": null
   },
   "f81/tern-remote-ports": {
-    "pushed": "2026-11-14",
+    "pushed": "2026-12-17",
     "stars": 0,
     "status": null
   },
@@ -894,7 +894,7 @@
     "status": null
   },
   "hyper-stition/tern-annotate": {
-    "pushed": "2026-10-13",
+    "pushed": "2026-12-17",
     "stars": 6,
     "status": null
   },
@@ -1342,7 +1342,7 @@
     "status": null
   },
   "roverdude24/tern-pulse-skin": {
-    "pushed": "2026-12-08",
+    "pushed": "2026-12-17",
     "screenshots": {
       "": "https://github.com/roverdude24/tern-pulse-skin/raw/main/docs/neon.png"
     },
@@ -1350,7 +1350,7 @@
     "status": null
   },
   "roverdude24/tern-roost": {
-    "pushed": "2026-12-16",
+    "pushed": "2026-12-17",
     "screenshots": {
       "": "https://github.com/roverdude24/tern-roost/raw/main/docs/panel-0.5.0.png"
     },
@@ -1358,7 +1358,7 @@
     "status": null
   },
   "ryankish/tern-worktree-sessions": {
-    "pushed": "2026-12-04",
+    "pushed": "2026-12-17",
     "screenshots": {
       "": "https://github.com/ryankish/tern-worktree-sessions/raw/main/docs/panel.png"
     },
@@ -1434,7 +1434,7 @@
     "status": null
   },
   "skaft-software/octet": {
-    "pushed": "2026-12-14",
+    "pushed": "2026-12-17",
     "stars": 267,
     "status": null
   },
@@ -1448,7 +1448,7 @@
     "status": null
   },
   "spiwar/tern-orchestration": {
-    "pushed": "2026-12-15",
+    "pushed": "2026-12-17",
     "stars": 2,
     "status": null
   },
@@ -1482,7 +1482,7 @@
     "status": null
   },
   "tdortman/dotfiles": {
-    "pushed": "2026-12-16",
+    "pushed": "2026-12-17",
     "stars": 1,
     "status": null
   },
@@ -1505,7 +1505,7 @@
     "status": null
   },
   "thefullctx/hermes-for-tern": {
-    "pushed": "2026-12-16",
+    "pushed": "2026-12-17",
     "screenshots": {
       "": "https://github.com/thefullctx/hermes-for-tern/raw/main/assets/screenshot.png"
     },
@@ -1632,7 +1632,7 @@
     "status": null
   },
   "yourconscience/tackroom": {
-    "pushed": "2026-12-16",
+    "pushed": "2026-12-17",
     "stars": 12,
     "status": null
   },
