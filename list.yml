@@ -172,6 +172,10 @@ sections:
       url: https://github.com/ak4duy/tern-usage-sidebar
       kind: plugin
       description: Shows each provider's 5-hour and weekly usage as a two-line bar in the status bar from `ai-usagebar`, with reset times on hover.
+    - name: tern-usage-meters
+      url: https://github.com/jorgoose/tern-usage-meters
+      kind: plugin
+      description: Shows how much quota each AI subscription has left as one meter per subscription at the end of the widget bar, read from `omp usage` for Claude, Codex, OpenCode Go and SuperGrok, turning amber and red as it runs low, with a card of every window and its reset countdown.
     - name: USAGE
       url: https://github.com/blastworksai/tools/tree/main/plugins/tern/USAGE
       kind: plugin
