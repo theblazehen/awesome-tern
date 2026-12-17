@@ -740,7 +740,7 @@ sections:
     - name: tern-tab-spinner
       url: https://github.com/jorgoose/tern-tab-spinner
       kind: plugin
-      description: Sends a moving accent highlight around the icon of each working tab in the native vertical sidebar, with no extra panes or polling.
+      description: Sends a moving highlight around the icon of each working tab in the native vertical sidebar and puts a steady outline on tabs waiting for input, in theme colors you can override, with no extra panes or polling.
     - name: Night Drive
       url: https://github.com/matteoantoci/tern-night-drive
       kind: config
