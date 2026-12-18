@@ -115,7 +115,7 @@
     "status": null
   },
   "Emirfs/tern-plugins": {
-    "pushed": "2026-11-20",
+    "pushed": "2026-12-18",
     "screenshots": {
       "hermes-bridge": "https://github.com/Emirfs/tern-plugins/raw/feat/tern-eklentisi/hermes-bridge/docs/screenshot.webp",
       "mods": "https://github.com/Emirfs/tern-plugins/raw/feat/tern-eklentisi/mods/docs/screenshot.webp",
@@ -653,7 +653,7 @@
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 41341,
+    "stars": 41367,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -831,7 +831,7 @@
     "screenshots": {
       "": "https://i.ibb.co/YTRLsNcz/port-stream-topology.png"
     },
-    "stars": 0,
+    "stars": 4,
     "status": null
   },
   "foxzool/tern-tracker": {
@@ -897,7 +897,7 @@
     "status": null
   },
   "hyper-stition/tern-annotate": {
-    "pushed": "2026-12-17",
+    "pushed": "2026-12-18",
     "stars": 6,
     "status": null
   },
@@ -1093,7 +1093,7 @@
     "screenshots": {
       "": "https://github.com/materemias/omp-stretch/raw/master/docs/stretch.gif"
     },
-    "stars": 15,
+    "stars": 16,
     "status": null
   },
   "materemias/sterna": {
@@ -1101,7 +1101,7 @@
     "screenshots": {
       "": "https://github.com/materemias/sterna/raw/master/docs/sterna.png"
     },
-    "stars": 5,
+    "stars": 6,
     "status": null
   },
   "materemias/tern-awui": {
@@ -1109,7 +1109,7 @@
     "screenshots": {
       "": "https://github.com/materemias/tern-awui/raw/main/docs/tern-awui.png"
     },
-    "stars": 15,
+    "stars": 16,
     "status": null
   },
   "matteoantoci/tern-agent-deck": {
