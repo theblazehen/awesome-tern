@@ -649,11 +649,11 @@
     "status": null
   },
   "can1357/oh-my-pi": {
-    "pushed": "2026-12-17",
+    "pushed": "2026-12-18",
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 41334,
+    "stars": 41341,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -827,7 +827,10 @@
     "status": null
   },
   "f81/tern-remote-ports": {
-    "pushed": "2026-12-17",
+    "pushed": "2026-12-18",
+    "screenshots": {
+      "": "https://i.ibb.co/YTRLsNcz/port-stream-topology.png"
+    },
     "stars": 0,
     "status": null
   },
@@ -930,7 +933,7 @@
     "status": null
   },
   "jinhyeok694/omp-tern-korean": {
-    "pushed": "2026-12-17",
+    "pushed": "2026-12-18",
     "stars": 2,
     "status": null
   },
@@ -977,7 +980,7 @@
     "status": null
   },
   "jorgoose/tern-usage-meters": {
-    "pushed": "2026-12-17",
+    "pushed": "2026-12-18",
     "screenshots": {
       "": "https://github.com/jorgoose/tern-usage-meters/raw/main/docs/preview.png"
     },
@@ -1230,7 +1233,7 @@
     "status": null
   },
   "ohmy-july/tern-agent-quota": {
-    "pushed": "2026-12-13",
+    "pushed": "2026-12-18",
     "screenshots": {
       "": "https://github.com/ohmy-july/tern-agent-quota/raw/main/docs/screenshot.png"
     },
@@ -1456,7 +1459,7 @@
     "status": null
   },
   "spiwar/tern-orchestration": {
-    "pushed": "2026-12-17",
+    "pushed": "2026-12-18",
     "stars": 2,
     "status": null
   },
@@ -1470,7 +1473,7 @@
   },
   "stencil-hq/tern-sdk": {
     "pushed": "2026-12-15",
-    "stars": 168,
+    "stars": 169,
     "status": null
   },
   "taooceros/tern-csv": {
