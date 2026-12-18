@@ -520,6 +520,10 @@ sections:
       url: https://github.com/MrsKugla/tern-snapshot-plugin
       kind: plugin
       description: Saves the window's sessions with their tabs, splits, open files and blocks to JSON and rebuilds the missing ones later, resuming omp agents in their conversations; Windows only, with an Italian interface.
+    - name: omp Desk
+      url: https://github.com/Error2148/omp-desktop-plugin
+      kind: plugin
+      description: Adds a project home tab for searching and resuming omp chats on desktop and mobile, with tabs grouped by color and an optional extension for asking side questions or branching from a reply.
   - title: Navigation, layout and input
     entries:
     - name: tern-intellij-layout
