@@ -932,6 +932,12 @@ sections:
       description: Windows widget that shows every open board as a roadmap with work in progress, to-dos and deadlines.
   - title: File viewers and notebooks
     entries:
+    - name: Bosquejo
+      url: https://github.com/duzui300/tern-plugins/tree/main/plugins/Bosquejo
+      kind: plugin
+      description: Spatial drill-down directory explorer with nested module cards, file-type composition bars, Git priority sorting, sibling-jump breadcrumbs, native inline previews, fuzzy folder jump, rename and two-step delete.
+      repo: duzui300/tern-plugins
+      screenshot: https://raw.githubusercontent.com/duzui300/tern-plugins/main/plugins/Bosquejo/docs/bosquejo.png
     - name: KiCad PCB Viewer
       url: https://github.com/PyroFlareX/kicad-pcb-viewer-tern
       kind: plugin
