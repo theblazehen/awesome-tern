@@ -154,7 +154,7 @@
     "status": null
   },
   "Explorer-cc/tern-doc-zh": {
-    "pushed": "2026-12-07",
+    "pushed": "2026-12-20",
     "stars": 0,
     "status": null
   },
@@ -178,7 +178,7 @@
   },
   "Ghost-9/pi-tern": {
     "pushed": "2026-10-31",
-    "stars": 19,
+    "stars": 18,
     "status": null
   },
   "H4vC/tern-CDP-tidal": {
@@ -661,7 +661,7 @@
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 41517,
+    "stars": 41535,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -780,7 +780,7 @@
     "status": null
   },
   "duzui300/tern-plugins": {
-    "pushed": "2026-12-15",
+    "pushed": "2026-12-20",
     "stars": 2,
     "status": null
   },
@@ -1481,7 +1481,7 @@
   },
   "stencil-hq/tern-sdk": {
     "pushed": "2026-12-19",
-    "stars": 174,
+    "stars": 175,
     "status": null
   },
   "taooceros/tern-csv": {
@@ -1524,7 +1524,7 @@
     "status": null
   },
   "thefullctx/hermes-for-tern": {
-    "pushed": "2026-12-17",
+    "pushed": "2026-12-20",
     "screenshots": {
       "": "https://github.com/thefullctx/hermes-for-tern/raw/main/assets/screenshot.png"
     },
