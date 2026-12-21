@@ -668,6 +668,10 @@ sections:
       url: https://github.com/jmilldotdev/tern-remote-paste
       kind: plugin
       description: Makes Ctrl+V in an ssh pane upload a Mac clipboard image to the remote host and paste its path for agents such as omp and Claude Code.
+    - name: SSH Manager for Tern
+      url: https://github.com/stabey/tern-ssh-manager
+      kind: plugin
+      description: Manages SSH profiles, jump hosts and port forwards in a sidebar, opens multi-host workspaces, and browses and transfers files in an SFTP pane.
     - name: tern-remote-ports
       url: https://github.com/f81/tern-remote-ports
       kind: plugin
