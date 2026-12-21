@@ -17,7 +17,7 @@ Each entry shows what kind of project it is, its GitHub stars and how long ago i
 - **[Agents](#agents)** 93 — [Coding agents](#coding-agents) · [Agent extensions](#agent-extensions) · [Usage and quotas](#usage-and-quotas) · [Status and dashboards](#status-and-dashboards) · [Orchestration](#orchestration) · [Worktrees](#worktrees) · [Notifications and alerts](#notifications-and-alerts)
 - **[Workspace](#workspace)** 86 — [Sessions and sidebars](#sessions-and-sidebars) · [Navigation, layout and input](#navigation-layout-and-input) · [Integrations](#integrations) · [Remote hosts](#remote-hosts) · [Companion apps](#companion-apps) · [Themes and appearance](#themes-and-appearance) · [Localization](#localization)
 - **[Development](#development)** 75 — [Git](#git) · [Review and feedback](#review-and-feedback) · [Issues and tasks](#issues-and-tasks) · [File viewers and notebooks](#file-viewers-and-notebooks) · [Cloud and data](#cloud-and-data) · [System and developer tools](#system-and-developer-tools)
-- **[Media and fun](#media-and-fun)** 21 — [Music and media](#music-and-media) · [Fun](#fun) · [Other](#other)
+- **[Media and fun](#media-and-fun)** 22 — [Music and media](#music-and-media) · [Fun](#fun) · [Other](#other)
 - **[Building for Tern](#building-for-tern)** 14 — [Documentation](#documentation) · [SDKs and protocol libraries](#sdks-and-protocol-libraries) · [Plugin templates and tooling](#plugin-templates-and-tooling)
 - **[Packaging and dotfiles](#packaging-and-dotfiles)** 4
 
@@ -436,6 +436,7 @@ Each entry shows what kind of project it is, its GitHub stars and how long ago i
 | **[Forge Meetings](https://github.com/Moti-Velz/tern-forge/tree/main/meetings)**<br><a href="#legend"><img src="assets/kinds/plugin.svg" alt="plugin" align="absmiddle"></a><br>`★ 2` `2mo` | Lists Granola and Fireflies meetings, email threads over IMAP and local transcript exports in one keyboard-driven block, and pastes the ones you pick into the agent's composer as a summary or full transcript.<details><summary>Screenshot</summary><img src="https://github.com/Moti-Velz/tern-forge/raw/main/meetings/docs/screenshot.png" width="520" alt="Forge Meetings screenshot"></details> |
 | **[Carly Switch](https://github.com/zyzhou-s-lab/carly-switch)**<br><a href="#legend"><img src="assets/kinds/plugin.svg" alt="plugin" align="absmiddle"></a><br>`★ 1` `2mo` | Switches Carly's native realtime voice between Doubao and OpenAI from a compact panel, including a connection test that does not start the microphone. |
 | **[tern-hue](https://github.com/wolfiesch/tern-hue)**<br><a href="#legend"><img src="assets/kinds/plugin.svg" alt="plugin" align="absmiddle"></a><br>`★ 1` `6w` | Controls Philips Hue rooms, zones, scenes and lights through the local bridge in a native pane, with palette commands and a status-line count of lit and offline lights.<details><summary>Screenshot</summary><img src="https://github.com/wolfiesch/tern-hue/raw/main/docs/screenshot.png" width="520" alt="tern-hue screenshot"></details> |
+| **[Maternix](https://github.com/cronfox/maternix)**<br><a href="#legend"><img src="assets/kinds/app.svg" alt="app" align="absmiddle"></a> | Native Matrix client for Tern built with matrix-rust-sdk. |
 
 ## Building for Tern
 
