@@ -661,7 +661,7 @@
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 41630,
+    "stars": 41634,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -1139,7 +1139,7 @@
     "status": null
   },
   "matteoantoci/tern-night-drive": {
-    "pushed": "2026-12-18",
+    "pushed": "2026-12-21",
     "screenshots": {
       "": "https://github.com/matteoantoci/tern-night-drive/raw/master/assets/overview.png"
     },
@@ -1321,7 +1321,7 @@
     "status": null
   },
   "rcnsh/tern-t3": {
-    "pushed": "2026-11-12",
+    "pushed": "2026-12-21",
     "screenshots": {
       "": "https://github.com/rcnsh/tern-t3/raw/main/docs/agent.png"
     },
@@ -1438,7 +1438,7 @@
     "screenshots": {
       "": "https://github.com/semihalev/tern-github/raw/main/docs/screenshots/code-light.png"
     },
-    "stars": 2,
+    "stars": 3,
     "status": null
   },
   "sgammon/bazel-tern": {
@@ -1482,6 +1482,14 @@
       "": "https://github.com/spiwar/tern-orchestration/raw/main/docs/screenshots/orchestration-tray.png"
     },
     "stars": 3,
+    "status": null
+  },
+  "stabey/tern-ssh-manager": {
+    "pushed": "2026-12-21",
+    "screenshots": {
+      "": "https://github.com/stabey/tern-ssh-manager/raw/main/docs/images/manager-en.png"
+    },
+    "stars": 0,
     "status": null
   },
   "starkedev/jumpr": {
