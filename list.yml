@@ -205,6 +205,10 @@ sections:
       url: https://github.com/anagnorisis2peripeteia/tern-openrouter-free-requests
       kind: plugin
       description: Widget-bar meter of how many free-model requests your OpenRouter key has left today, with the key kept in the system keychain.
+    - name: tern-opencode-usage
+      url: https://github.com/linuxmobile/tern-opencode-usage
+      kind: plugin
+      description: Shows prompt-cache state for every native OpenCode pane, OpenCode Go usage windows and a local usage report.
   - title: Status and dashboards
     entries:
     - name: tern-yuri-plugins
@@ -378,6 +382,15 @@ sections:
       url: https://github.com/gabrielmoreira/dev-tern-plugin
       kind: plugin
       description: Sidebar and status-bar widget for the `dev` multi-repository workspace CLI, with a workspace switcher that focuses already-open tabs and forms for creating workspaces, checking remotes and reviewing pull requests.
+    - name: Worktrees (KevinBonnoron)
+      url: https://github.com/KevinBonnoron/tern/tree/main/plugins/worktree
+      kind: plugin
+      description: Browses and drives the worktrees of a git repository, or of several repositories grouped as one environment, with your own actions and badges.
+      repo: KevinBonnoron/tern
+    - name: tern-jj (manusajith)
+      url: https://github.com/manusajith/tern-jj
+      kind: plugin
+      description: Switches between local Jujutsu workspaces from the command palette or the status-line segment, focusing a matching pane or opening a new tab.
   - title: Notifications and alerts
     entries:
     - name: tern-pushover
@@ -524,6 +537,10 @@ sections:
       url: https://github.com/Error2148/omp-desktop-plugin
       kind: plugin
       description: Adds a project home tab for searching and resuming omp chats on desktop and mobile, with tabs grouped by color and an optional extension for asking side questions or branching from a reply.
+    - name: Tern Agent Panel
+      url: https://github.com/charlielin/tern-agent-panel
+      kind: plugin
+      description: Resizable sidebar panel with one row per coding-agent pane across every session in the window, kept in session and tab order, written entirely in Luau.
   - title: Navigation, layout and input
     entries:
     - name: tern-focus-widen
@@ -590,6 +607,10 @@ sections:
       kind: plugin
       description: Lists the paths, links and agent resume commands on the focused pane's screen, newest first, and copies the one you pick; the interface is in Chinese.
       repo: MaxYuan-max/oh-my-tern
+    - name: tern-plugins (charlielin)
+      url: https://github.com/charlielin/tern-plugins
+      kind: plugin
+      description: Collection of three plugins, Tab Enhancer for numbered sidebar tabs with program icons, Markdown Colors, and Space Shortcuts.
   - title: Integrations
     blurb: Plugins that make Tern fit a setup you already work in, such as a multiplexer, editor, window manager or browser.
     entries:
@@ -641,6 +662,10 @@ sections:
       kind: plugin
       description: Watches an omp session running in a Rex pane live from Tern, or continues it in a Tern tab.
       repo: brunoti/tern-plugins
+    - name: tern-close-empty-window
+      url: https://github.com/vulturetone/tern-close-empty-window
+      kind: plugin
+      description: Closes a window when its last tab closes by asking Hyprland to close it, leaving programs running in the session daemon.
   - title: Remote hosts
     blurb: 'Working across machines: connecting to hosts, and moving files, clipboard images and links between local and remote panes.'
     entries:
@@ -787,6 +812,10 @@ sections:
       url: https://github.com/Weldon0/tern-my-style
       kind: plugin
       description: Flat pastel cards for the sidebar and Overseer, real agent brand logos and 16x16 pixel-art working animations.
+    - name: tern-omarchy
+      url: https://github.com/acrogenesis/tern-omarchy
+      kind: plugin
+      description: Follows Omarchy's colors and light or dark appearance, including tabs, sidebar, cursor, selection and all 16 ANSI colors, while Tern keeps control of transparency.
   - title: Localization
     entries:
     - name: tern-zh
@@ -939,6 +968,10 @@ sections:
       url: https://github.com/MrsKugla/tern-roadmap-widget
       kind: plugin
       description: Windows widget that shows every open board as a roadmap with work in progress, to-dos and deadlines.
+    - name: mneme
+      url: https://github.com/solforged/mneme
+      kind: app
+      description: Spaced-repetition review with FSRS-4.5 and an org-style Markdown task manager for a wiki vault, with a native TSP interface and a Tern plugin.
   - title: File viewers and notebooks
     entries:
     - name: Bosquejo
@@ -1132,6 +1165,10 @@ sections:
       url: https://github.com/andreiverdes/tern-adb
       kind: plugin
       description: Uninstalls, kills, starts, restarts and clears the data of your Android app with ADB from the palette or a popup, in the style of ADB Idea.
+    - name: tom
+      url: https://github.com/boot-industries/tom
+      kind: plugin
+      description: Disk-space explorer with a Finder-style file browser, a space map and cleanup plans that delete nothing until you approve each group, backed by a CLI and an MCP server for agents.
 - title: Media and fun
   blurb: Music, games, toys, and whatever doesn't fit anywhere else.
   sections:
@@ -1167,6 +1204,11 @@ sections:
       description: Player block for the NetEase Cloud Music desktop app on Windows with cover art, playback, per-app volume and a picture-in-picture mode, driven through the app's own global hotkeys.
       repo: duzui300/tern-plugins
       screenshot: https://raw.githubusercontent.com/duzui300/tern-plugins/main/plugins/netease/docs/OnPanel.png
+    - name: Melody
+      url: https://github.com/KevinBonnoron/tern/tree/main/plugins/melody
+      kind: plugin
+      description: Player for Melody Manager with the playing track and cover, controls, volume, output device, queue and library search, where Tern itself becomes a playback device.
+      repo: KevinBonnoron/tern
   - title: Fun
     entries:
     - name: tern-pets
@@ -1234,6 +1276,10 @@ sections:
       url: https://github.com/cronfox/maternix
       kind: app
       description: Native Matrix client for Tern built with matrix-rust-sdk.
+    - name: tern (anatoli-tsinovoy)
+      url: https://github.com/anatoli-tsinovoy/tern
+      kind: config
+      description: Unofficial downstream Tern builds for Apple Silicon, x86_64 Linux and ARM64 Android, with an installer and updater that verify a signed manifest.
 - title: Building for Tern
   blurb: Documentation, SDKs and starting points for writing your own Tern plugins and apps.
   sections:
