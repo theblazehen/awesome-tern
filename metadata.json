@@ -229,6 +229,14 @@
     "stars": 1,
     "status": null
   },
+  "KevinBonnoron/tern": {
+    "pushed": "2026-12-19",
+    "screenshots": {
+      "plugins/melody": "https://github.com/KevinBonnoron/tern/raw/main/docs/melody.webp"
+    },
+    "stars": 0,
+    "status": null
+  },
   "KinseyD/LastFry": {
     "pushed": "2026-11-30",
     "screenshots": {
@@ -415,7 +423,7 @@
     "screenshots": {
       "": "https://github.com/Seljuke/tern-glab-tui/raw/main/screenshots/merge-request-diff.png"
     },
-    "stars": 1,
+    "stars": 2,
     "status": null
   },
   "Sipty/tern-agent-progress": {
@@ -483,6 +491,14 @@
     "stars": 4,
     "status": null
   },
+  "acrogenesis/tern-omarchy": {
+    "pushed": "2026-12-20",
+    "screenshots": {
+      "": "https://github.com/acrogenesis/tern-omarchy/raw/main/screenshots/tokyo-night.webp"
+    },
+    "stars": 1,
+    "status": null
+  },
   "ajaxdude/tern-clock": {
     "pushed": "2026-11-12",
     "stars": 1,
@@ -530,6 +546,14 @@
   },
   "anagnorisis2peripeteia/tern-openrouter-free-requests": {
     "pushed": "2026-11-16",
+    "stars": 0,
+    "status": null
+  },
+  "anatoli-tsinovoy/tern": {
+    "pushed": "2026-12-21",
+    "screenshots": {
+      "": "https://stencil.so/og/tern.jpg"
+    },
     "stars": 0,
     "status": null
   },
@@ -646,6 +670,14 @@
     "stars": 0,
     "status": null
   },
+  "boot-industries/tom": {
+    "pushed": "2026-12-21",
+    "screenshots": {
+      "": "https://github.com/boot-industries/tom/raw/main/docs/images/files.png"
+    },
+    "stars": 3,
+    "status": null
+  },
   "breathi3552/tern-workspaces": {
     "pushed": "2026-12-20",
     "stars": 0,
@@ -661,7 +693,7 @@
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 41639,
+    "stars": 41653,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -675,6 +707,22 @@
   "cgasgarth/tern-tab-search": {
     "pushed": "2026-10-21",
     "stars": 2,
+    "status": null
+  },
+  "charlielin/tern-agent-panel": {
+    "pushed": "2026-12-21",
+    "screenshots": {
+      "": "https://github.com/charlielin/tern-agent-panel/raw/main/assets/agent-panel-en.png"
+    },
+    "stars": 1,
+    "status": null
+  },
+  "charlielin/tern-plugins": {
+    "pushed": "2026-12-21",
+    "screenshots": {
+      "": "https://raw.githubusercontent.com/charlielin/tern-agent-panel/main/assets/agent-panel-en.png"
+    },
+    "stars": 0,
     "status": null
   },
   "contrafy/tern-cat": {
@@ -1085,12 +1133,25 @@
     "stars": 1,
     "status": null
   },
+  "linuxmobile/tern-opencode-usage": {
+    "pushed": "2026-12-17",
+    "screenshots": {
+      "": "https://github.com/linuxmobile/tern-opencode-usage/raw/main/docs/images/usage-canvas.png"
+    },
+    "stars": 0,
+    "status": null
+  },
   "maicent/tern-zh-cn": {
     "pushed": "2026-10-14",
     "screenshots": {
       "": "https://github.com/maicent/tern-zh-cn/raw/main/docs/screenshot.png"
     },
     "stars": 17,
+    "status": null
+  },
+  "manusajith/tern-jj": {
+    "pushed": "2026-12-20",
+    "stars": 0,
     "status": null
   },
   "maosasagawa/tern-chinese-plugin": {
@@ -1106,7 +1167,7 @@
     "screenshots": {
       "": "https://github.com/materemias/omp-stretch/raw/master/docs/stretch.gif"
     },
-    "stars": 20,
+    "stars": 21,
     "status": null
   },
   "materemias/sterna": {
@@ -1242,7 +1303,7 @@
   },
   "ninthcj/tern-wingman": {
     "pushed": "2026-11-25",
-    "stars": 3,
+    "stars": 4,
     "status": null
   },
   "ocasazza/tern-balatro": {
@@ -1476,6 +1537,11 @@
     "stars": 0,
     "status": null
   },
+  "solforged/mneme": {
+    "pushed": "2026-12-20",
+    "stars": 0,
+    "status": null
+  },
   "spiwar/tern-orchestration": {
     "pushed": "2026-12-20",
     "screenshots": {
@@ -1603,6 +1669,11 @@
     "stars": 1,
     "status": null
   },
+  "vulturetone/tern-close-empty-window": {
+    "pushed": "2026-12-18",
+    "stars": 0,
+    "status": null
+  },
   "wangm23456/tern-plugin-beads": {
     "pushed": "2026-10-29",
     "stars": 0,
@@ -1672,7 +1743,7 @@
     "status": null
   },
   "yourconscience/tackroom": {
-    "pushed": "2026-12-20",
+    "pushed": "2026-12-21",
     "stars": 12,
     "status": null
   },
