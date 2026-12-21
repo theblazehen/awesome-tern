@@ -1248,6 +1248,10 @@ sections:
       url: https://github.com/ocasazza/tern-balatro
       kind: plugin
       description: Balatro jokers wander a card table, shop or blind and pop +Mult when clicked, with sprites cut from your own copy of the game, in the style of tern-pokemon.
+    - name: tern-zip
+      url: https://github.com/reecedoescoding/tern-zip
+      kind: plugin
+      description: Sits a pixel-art comet on the omp composer that reacts when the agent works, waits, finishes or fails, with a tail that grows the longer a turn runs.
   - title: Other
     blurb: Plugins and apps that don't fit another section yet.
     entries:
