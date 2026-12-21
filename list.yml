@@ -481,7 +481,7 @@ sections:
       kind: plugin
       description: Canvas that gathers Claude Code, Antigravity, Pi and omp session histories into one searchable list, with tags, aliases, hidden sessions and one-click resume in a new tab.
       repo: duzui300/tern-plugins
-      screenshot: https://raw.githubusercontent.com/duzui300/tern-plugins/main/plugins/agent-sessions/docs/session-manager.png
+      screenshot: https://raw.githubusercontent.com/duzui300/tern-plugins/main/plugins/agent-sessions/docs/full-preview.png
     - name: Agent Deck
       url: https://github.com/matteoantoci/tern-agent-deck
       kind: plugin
