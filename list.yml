@@ -1221,6 +1221,10 @@ sections:
       url: https://github.com/d3d0n/terngram
       kind: app
       description: Unofficial keyboard-driven Telegram client built on TDLib and omp's UI toolkit, also installable as a Tern plugin.
+    - name: Maternix
+      url: https://github.com/cronfox/maternix
+      kind: app
+      description: Native Matrix client for Tern built with matrix-rust-sdk.
 - title: Building for Tern
   blurb: Documentation, SDKs and starting points for writing your own Tern plugins and apps.
   sections:
