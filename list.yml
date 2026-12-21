@@ -526,6 +526,11 @@ sections:
       description: Adds a project home tab for searching and resuming omp chats on desktop and mobile, with tabs grouped by color and an optional extension for asking side questions or branching from a reply.
   - title: Navigation, layout and input
     entries:
+    - name: tern-focus-widen
+      url: https://github.com/materemias/tern-focus-widen
+      kind: plugin
+      description: Gives the focused column twice the width of the others in tabs with four or more side-by-side columns, follows focus with Tern's glide and resizes only the two columns trading width, with a widget-bar card to set the threshold and width.
+      screenshot: https://github.com/materemias/tern-focus-widen/raw/main/docs/focus-widen.gif
     - name: tern-intellij-layout
       url: https://github.com/andreiverdes/tern-intellij-layout
       kind: plugin
