@@ -718,6 +718,10 @@ sections:
       url: https://github.com/dbydd/tern-colab
       kind: plugin
       description: Starts Google Colab CPU, GPU and TPU runtimes from a popup panel and opens each in an SSH split, with the Compute Units balance and a `~/.ssh/config` ProxyCommand generator.
+    - name: FTP Pane
+      url: https://github.com/unlocomqx/tern-ftp-pane
+      kind: plugin
+      description: Side panel for SFTP, FTP and FTPS with saved hosts and Keychain passwords, remote-to-local folder mapping, upload on save, transfer progress, diffs against local copies and an SSH session in the current folder.
   - title: Companion apps
     blurb: Apps that reach Tern's sessions or agents from outside Tern, on the web, a phone or the desktop.
     entries:
