@@ -60,6 +60,10 @@ sections:
       url: https://github.com/saanuregh/t3-tern
       kind: app
       description: Native TSP frontend and companion Luau plugin for T3 Code with a multi-host Inbox sidebar, unified thread and command hub, which-key leader overlay, model and effort picker, checkpoints, subagents, workflows and rate-limit views.
+    - name: tern-ask
+      url: https://github.com/codingxxm/tern-ask
+      kind: plugin
+      description: Opens a native chat for local and SSH terminals using Carly's configured model and local omp, with command approvals, streamed background output and no remote agent installation.
   - title: Agent extensions
     blurb: These run inside your coding agent rather than inside Tern.
     entries:
@@ -722,6 +726,10 @@ sections:
       url: https://github.com/unlocomqx/tern-ftp-pane
       kind: plugin
       description: Side panel for SFTP, FTP and FTPS with saved hosts and Keychain passwords, remote-to-local folder mapping, upload on save, transfer progress, diffs against local copies and an SSH session in the current folder.
+    - name: tern-ssh-hosts
+      url: https://github.com/codingxxm/tern-ssh-hosts
+      kind: plugin
+      description: Opens named terminal tabs from a searchable, keyboard-driven SSH host manager with groups, direct and chained jump-host connections, and connection tests.
   - title: Companion apps
     blurb: Apps that reach Tern's sessions or agents from outside Tern, on the web, a phone or the desktop.
     entries:
