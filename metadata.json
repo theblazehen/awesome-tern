@@ -533,7 +533,7 @@
     "screenshots": {
       "": "https://github.com/alt-glitch/hermes-tern/raw/main/docs/images/transcript.png"
     },
-    "stars": 10,
+    "stars": 11,
     "status": null
   },
   "alt-glitch/tern-plugins": {
@@ -701,7 +701,7 @@
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 41756,
+    "stars": 41765,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -730,6 +730,16 @@
     "screenshots": {
       "": "https://raw.githubusercontent.com/charlielin/tern-agent-panel/main/assets/agent-panel-en.png"
     },
+    "stars": 0,
+    "status": null
+  },
+  "codingxxm/tern-ask": {
+    "pushed": "2026-12-22",
+    "stars": 0,
+    "status": null
+  },
+  "codingxxm/tern-ssh-hosts": {
+    "pushed": "2026-12-22",
     "stars": 0,
     "status": null
   },
@@ -900,7 +910,7 @@
     "screenshots": {
       "": "https://github.com/etnperlong/pinentry-tern/raw/main/docs/dialog-light.png"
     },
-    "stars": 0,
+    "stars": 1,
     "status": null
   },
   "f81/tern-remote-ports": {
@@ -1188,7 +1198,7 @@
     "screenshots": {
       "": "https://github.com/materemias/omp-stretch/raw/master/docs/stretch.gif"
     },
-    "stars": 22,
+    "stars": 23,
     "status": null
   },
   "materemias/sterna": {
@@ -1388,7 +1398,7 @@
     "status": null
   },
   "plumj-am/nixos": {
-    "pushed": "2026-12-20",
+    "pushed": "2026-12-22",
     "stars": 6,
     "status": null
   },
@@ -1562,7 +1572,7 @@
   },
   "skaft-software/octet": {
     "pushed": "2026-12-21",
-    "stars": 268,
+    "stars": 267,
     "status": null
   },
   "sneaky-bulgarian/tern-plugins": {
@@ -1592,7 +1602,7 @@
     "screenshots": {
       "": "https://github.com/stabey/tern-ssh-manager/raw/main/docs/images/manager-en.png"
     },
-    "stars": 0,
+    "stars": 1,
     "status": null
   },
   "starkedev/jumpr": {
@@ -1625,7 +1635,7 @@
     "status": null
   },
   "tdortman/tern-plugins": {
-    "pushed": "2026-11-24",
+    "pushed": "2026-12-22",
     "stars": 0,
     "status": null
   },
