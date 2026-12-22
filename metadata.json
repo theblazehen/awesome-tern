@@ -1172,7 +1172,7 @@
     "screenshots": {
       "": "https://github.com/materemias/omp-stretch/raw/master/docs/stretch.gif"
     },
-    "stars": 21,
+    "stars": 22,
     "status": null
   },
   "materemias/sterna": {
@@ -1477,6 +1477,14 @@
     "pushed": "2026-12-01",
     "screenshots": {
       "": "https://github.com/s4ff0x/tern-sidebar/raw/main/docs/demo.gif"
+    },
+    "stars": 0,
+    "status": null
+  },
+  "saanuregh/t3-tern": {
+    "pushed": "2026-12-22",
+    "screenshots": {
+      "": "https://github.com/saanuregh/t3-tern/raw/main/docs/screenshot.png"
     },
     "stars": 0,
     "status": null
