@@ -314,7 +314,7 @@
     "status": null
   },
   "MrsKugla/custom-script-buttons": {
-    "pushed": "2026-12-10",
+    "pushed": "2026-12-22",
     "screenshots": {
       "": "https://github.com/MrsKugla/custom-script-buttons/raw/main/docs/overview.png"
     },
@@ -701,7 +701,7 @@
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 41753,
+    "stars": 41756,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -1677,6 +1677,14 @@
     "pushed": "2026-12-02",
     "screenshots": {
       "": "https://github.com/trespassmk/2026-dark-Tern/raw/master/assets/2026-dark-window.png"
+    },
+    "stars": 0,
+    "status": null
+  },
+  "unlocomqx/tern-ftp-pane": {
+    "pushed": "2026-12-22",
+    "screenshots": {
+      "": "https://github.com/unlocomqx/tern-ftp-pane/raw/main/docs/browse.png"
     },
     "stars": 0,
     "status": null
