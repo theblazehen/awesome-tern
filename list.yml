@@ -1335,9 +1335,9 @@ sections:
     sort: manual
     entries:
     - name: tern-sdk
-      url: https://github.com/stencil-hq/tern-sdk
+      url: https://github.com/stencil-hq/tern/tree/main/sdk
       kind: library
-      description: Official repository of Surface Protocol SDKs for Rust, Python, Go and TypeScript, plus the Luau type definitions (`tern.d.luau`) and example plugins.
+      description: Official Surface Protocol SDKs for Rust, Python, Go and TypeScript and example Luau plugins, in the `sdk` folder of Tern's repository.
     - name: '@oh-my-pi/pi-wire'
       url: https://github.com/can1357/oh-my-pi/tree/main/packages/wire
       kind: library
