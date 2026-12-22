@@ -115,7 +115,7 @@
     "status": null
   },
   "Emirfs/tern-plugins": {
-    "pushed": "2026-12-18",
+    "pushed": "2026-12-22",
     "screenshots": {
       "hermes-bridge": "https://github.com/Emirfs/tern-plugins/raw/feat/tern-eklentisi/hermes-bridge/docs/screenshot.webp",
       "mods": "https://github.com/Emirfs/tern-plugins/raw/feat/tern-eklentisi/mods/docs/screenshot.webp",
@@ -198,7 +198,7 @@
   },
   "ITSyndicate25/tern-mizu": {
     "pushed": "2026-11-26",
-    "stars": 5,
+    "stars": 6,
     "status": null
   },
   "ITSyndicate25/tern-pokemon": {
@@ -221,12 +221,12 @@
     "screenshots": {
       "": "https://github.com/JakobMusik/tern-objectives/raw/main/docs/graph.png"
     },
-    "stars": 2,
+    "stars": 3,
     "status": null
   },
   "Justar96/tern-agent-resume": {
     "pushed": "2026-12-06",
-    "stars": 1,
+    "stars": 2,
     "status": null
   },
   "KevinBonnoron/tern": {
@@ -260,7 +260,7 @@
   },
   "LoneExile/tern-remote-open": {
     "pushed": "2026-11-09",
-    "stars": 5,
+    "stars": 6,
     "status": null
   },
   "Luchinkin/tern-github-assignments": {
@@ -472,7 +472,7 @@
     "screenshots": {
       "": "https://github.com/WyrmKeep/tern-usage-rings/raw/main/screenshots/card.png"
     },
-    "stars": 0,
+    "stars": 1,
     "status": null
   },
   "XYZ1024-alt/tern-agy": {
@@ -660,6 +660,14 @@
     "stars": 25,
     "status": null
   },
+  "bmanturner/tern-puppet-league": {
+    "pushed": "2026-12-22",
+    "screenshots": {
+      "": "https://github.com/bmanturner/tern-puppet-league/raw/main/docs/match.gif"
+    },
+    "stars": 0,
+    "status": null
+  },
   "bmanturner/tern-rss": {
     "pushed": "2026-12-21",
     "screenshots": {
@@ -701,7 +709,7 @@
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 41765,
+    "stars": 41795,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -777,7 +785,7 @@
   },
   "cronfox/maternix": {
     "pushed": "2026-12-21",
-    "stars": 0,
+    "stars": 1,
     "status": null
   },
   "cxnmai/tern-pdf": {
@@ -914,7 +922,7 @@
     "status": null
   },
   "f81/tern-remote-ports": {
-    "pushed": "2026-12-18",
+    "pushed": "2026-12-22",
     "screenshots": {
       "": "https://i.ibb.co/YTRLsNcz/port-stream-topology.png"
     },
@@ -1218,7 +1226,7 @@
     "status": null
   },
   "materemias/tern-focus-widen": {
-    "pushed": "2026-12-21",
+    "pushed": "2026-12-22",
     "stars": 1,
     "status": null
   },
@@ -1282,7 +1290,7 @@
     "screenshots": {
       "": "https://github.com/mmnavarr/overseer/raw/main/docs/images/tour.png"
     },
-    "stars": 128,
+    "stars": 129,
     "status": null
   },
   "mreishus/tern-plugins": {
@@ -1425,7 +1433,7 @@
     "screenshots": {
       "": "https://github.com/reecedoescoding/tern-zip/raw/main/assets/zip.gif"
     },
-    "stars": 0,
+    "stars": 1,
     "status": null
   },
   "resYuto/tern-jj": {
@@ -1459,7 +1467,7 @@
     "screenshots": {
       "": "https://github.com/riicodespretty/tern-worktrees/raw/main/docs/assets/branch-picker.png"
     },
-    "stars": 3,
+    "stars": 4,
     "status": null
   },
   "robfeldmann/swift-tern-sdk": {
@@ -1661,11 +1669,11 @@
     "status": null
   },
   "thegeneralist01/tern-projects": {
-    "pushed": "2026-12-21",
+    "pushed": "2026-12-22",
     "screenshots": {
       "": "https://github.com/thegeneralist01/tern-projects/raw/main/docs/showcase/open-chats.png"
     },
-    "stars": 36,
+    "stars": 44,
     "status": null
   },
   "theoparis/nix-tern": {
@@ -1684,7 +1692,7 @@
     "status": null
   },
   "trespassmk/2026-dark-Tern": {
-    "pushed": "2026-12-02",
+    "pushed": "2026-12-22",
     "screenshots": {
       "": "https://github.com/trespassmk/2026-dark-Tern/raw/master/assets/2026-dark-window.png"
     },
