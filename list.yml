@@ -548,6 +548,11 @@ sections:
       kind: plugin
       description: Gives the focused column twice the width of the others in tabs with four or more side-by-side columns, follows focus with Tern's glide and resizes only the two columns trading width, with a widget-bar card to set the threshold and width.
       screenshot: https://github.com/materemias/tern-focus-widen/raw/main/docs/focus-widen.gif
+    - name: tern-dwm
+      url: https://github.com/mao-dongyang/tern-dwm
+      kind: plugin
+      description: Master/stack tiling in the style of dwm that makes each new block the master, stacks the rest on the right at equal heights, re-tiles when a block closes, and sends blocks to tabs 1–9 like dwm tags.
+      screenshot: https://github.com/mao-dongyang/tern-dwm/raw/main/assets/layout.png
     - name: tern-intellij-layout
       url: https://github.com/andreiverdes/tern-intellij-layout
       kind: plugin
