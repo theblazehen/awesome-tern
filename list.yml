@@ -438,6 +438,10 @@ sections:
   sections:
   - title: Sessions and sidebars
     entries:
+    - name: Project Switcher
+      url: https://github.com/LeuciRemi/tern-project-switcher
+      kind: plugin
+      description: Opens or resumes a dedicated Tern session for each project or Git worktree across connected hosts, with recent projects and agent counts in the picker.
     - name: tern-workspaces
       url: https://github.com/breathi3552/tern-workspaces
       kind: plugin
