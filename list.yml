@@ -56,6 +56,10 @@ sections:
       url: https://github.com/LinhDangDev/agy-omp
       kind: app
       description: OMP-style TSP frontend and transparent ACP stdio proxy for Google Antigravity (`agy acp`), with Orchestrator planner and worker controls, skill deduplication, clipboard image paste and a Luau launcher plugin.
+    - name: t3-tern
+      url: https://github.com/saanuregh/t3-tern
+      kind: app
+      description: Native TSP frontend and companion Luau plugin for T3 Code with a multi-host Inbox sidebar, unified thread and command hub, which-key leader overlay, model and effort picker, checkpoints, subagents, workflows and rate-limit views.
   - title: Agent extensions
     blurb: These run inside your coding agent rather than inside Tern.
     entries:
