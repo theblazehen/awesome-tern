@@ -731,6 +731,10 @@ sections:
       description: Shows omp agent activity, usage and pending questions in the MacBook notch, which opens on hover into a prompt box for messages, slash commands and model and effort changes; macOS 14 or later.
   - title: Themes and appearance
     entries:
+    - name: Composite
+      url: https://github.com/dopplerDistortion/composite-tern-theme
+      kind: config
+      description: Brutalist dark theme in bone and near-black with one red, square corners, crop marks and stepped motion.
     - name: 2026 Dark
       url: https://github.com/trespassmk/2026-dark-Tern
       kind: config
