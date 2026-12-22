@@ -701,7 +701,7 @@
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 41751,
+    "stars": 41753,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -828,6 +828,14 @@
       "": "https://raw.githubusercontent.com/deLiseLINO/tern-todo/341b91aa29ca420e63a285d29772d490217e2672/shots/tasks-dark.png"
     },
     "stars": 4,
+    "status": null
+  },
+  "dopplerDistortion/composite-tern-theme": {
+    "pushed": "2026-12-22",
+    "screenshots": {
+      "": "https://github.com/dopplerDistortion/composite-tern-theme/raw/main/docs/screenshots/window.png"
+    },
+    "stars": 0,
     "status": null
   },
   "doyouing/tern-wide-autocomplete": {
