@@ -167,7 +167,7 @@ sections:
     - name: tern-plugin-omp-usage
       url: https://github.com/jmazzola/tern-plugin-omp-usage
       kind: plugin
-      description: Shows omp usage limits above the composer's context bar, with a hover card of reset times, pace and plans, a widget-bar warning when a window runs ahead of its pace, opt-in low-quota toasts, combined multi-account pools and CLIProxyAPI and Keeper quotas.
+      description: Shows omp usage limits by the composer's context bar, following your model, with a hover card and full view of reset times, pace and plans, a usage widget and pace warning for the widget bar, opt-in low-quota toasts, combined multi-account pools, CLIProxyAPI and Keeper quotas and one-click updates.
     - name: tern-minimax-quota
       url: https://github.com/meisijiya/tern-minimax-quota
       kind: plugin
