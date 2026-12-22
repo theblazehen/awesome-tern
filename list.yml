@@ -1281,6 +1281,10 @@ sections:
       url: https://github.com/reecedoescoding/tern-zip
       kind: plugin
       description: Sits a pixel-art comet on the omp composer that reacts when the agent works, waits, finishes or fails, with a tail that grows the longer a turn runs.
+    - name: Puppet League
+      url: https://github.com/bmanturner/tern-puppet-league
+      kind: plugin
+      description: A one-lane MOBA you play by coaching an AI agent, which writes the bot for a team of three puppets and takes it up a ladder of eight bots with hidden code.
   - title: Other
     blurb: Plugins and apps that don't fit another section yet.
     entries:
