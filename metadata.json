@@ -115,7 +115,7 @@
     "status": null
   },
   "Emirfs/tern-plugins": {
-    "pushed": "2026-12-22",
+    "pushed": "2026-12-23",
     "screenshots": {
       "hermes-bridge": "https://github.com/Emirfs/tern-plugins/raw/feat/tern-eklentisi/hermes-bridge/docs/screenshot.webp",
       "mods": "https://github.com/Emirfs/tern-plugins/raw/feat/tern-eklentisi/mods/docs/screenshot.webp",
@@ -309,7 +309,7 @@
     "status": null
   },
   "Mouriya-Emma/omp-thinking-translator": {
-    "pushed": "2026-12-20",
+    "pushed": "2026-12-23",
     "stars": 2,
     "status": null
   },
@@ -709,7 +709,7 @@
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 41833,
+    "stars": 41841,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -726,7 +726,7 @@
     "status": null
   },
   "charlielin/tern-agent-panel": {
-    "pushed": "2026-12-22",
+    "pushed": "2026-12-23",
     "screenshots": {
       "": "https://github.com/charlielin/tern-agent-panel/raw/main/assets/agent-panel-en.png"
     },
@@ -1034,7 +1034,7 @@
     "status": null
   },
   "jinhyeok694/omp-tern-korean": {
-    "pushed": "2026-12-22",
+    "pushed": "2026-12-23",
     "stars": 2,
     "status": null
   },
@@ -1296,7 +1296,7 @@
     "screenshots": {
       "": "https://github.com/mmnavarr/overseer/raw/main/docs/images/tour.png"
     },
-    "stars": 130,
+    "stars": 131,
     "status": null
   },
   "mreishus/tern-plugins": {
@@ -1392,7 +1392,7 @@
     "screenshots": {
       "": "https://github.com/peterrauscher/tern-flashcards/raw/main/assets/flashcards.png"
     },
-    "stars": 0,
+    "stars": 1,
     "status": null
   },
   "peterrauscher/tern-linear": {
@@ -1434,6 +1434,14 @@
   },
   "plxzy/agents-hub": {
     "pushed": "2026-10-19",
+    "stars": 1,
+    "status": null
+  },
+  "puppyapple/tern-delegate": {
+    "pushed": "2026-12-23",
+    "screenshots": {
+      "": "https://github.com/puppyapple/tern-delegate/raw/main/docs/assets/picker.png"
+    },
     "stars": 1,
     "status": null
   },
@@ -1485,7 +1493,7 @@
     "status": null
   },
   "riicodespretty/tern-worktrees": {
-    "pushed": "2026-12-21",
+    "pushed": "2026-12-23",
     "screenshots": {
       "": "https://github.com/riicodespretty/tern-worktrees/raw/main/docs/assets/branch-picker.png"
     },
@@ -1546,7 +1554,7 @@
     "status": null
   },
   "saanuregh/t3-tern": {
-    "pushed": "2026-12-22",
+    "pushed": "2026-12-23",
     "screenshots": {
       "": "https://github.com/saanuregh/t3-tern/raw/main/docs/screenshot.png"
     },
@@ -1699,11 +1707,11 @@
     "status": null
   },
   "thegeneralist01/tern-projects": {
-    "pushed": "2026-12-22",
+    "pushed": "2026-12-23",
     "screenshots": {
       "": "https://github.com/thegeneralist01/tern-projects/raw/main/docs/showcase/open-chats.png"
     },
-    "stars": 57,
+    "stars": 58,
     "status": null
   },
   "theoparis/nix-tern": {
@@ -1831,7 +1839,7 @@
     "status": null
   },
   "yourconscience/tackroom": {
-    "pushed": "2026-12-22",
+    "pushed": "2026-12-23",
     "stars": 12,
     "status": null
   },
