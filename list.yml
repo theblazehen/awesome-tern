@@ -1190,6 +1190,10 @@ sections:
       kind: plugin
       description: JetBrains-style run configurations defined in `.tern/run.json`, with an editor block, a picker and a reused run pane.
       repo: ThomasLewis1028/tern-tools
+    - name: Postboy
+      url: https://github.com/peterrauscher/tern-postboy
+      kind: plugin
+      description: Sends HTTP requests with curl in a pane beside the terminal, with a colored status badge, highlighted JSON, HTML and XML bodies, and a paste-a-curl-command import.
     - name: pinentry-tern
       url: https://github.com/etnperlong/pinentry-tern
       kind: app
