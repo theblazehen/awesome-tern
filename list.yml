@@ -854,6 +854,10 @@ sections:
       url: https://github.com/acrogenesis/tern-omarchy
       kind: plugin
       description: Follows Omarchy's colors and light or dark appearance, including tabs, sidebar, cursor, selection and all 16 ANSI colors, while Tern keeps control of transparency.
+    - name: Tern Color Palette
+      url: https://github.com/ali6parmak/tern-color-palette
+      kind: plugin
+      description: Adds 51 OpenCode and character-inspired themes to Appearance while enabled, each with a matching 16-color terminal palette.
   - title: Localization
     entries:
     - name: tern-zh
