@@ -520,6 +520,11 @@
     "stars": 0,
     "status": "archived"
   },
+  "ali6parmak/tern-color-palette": {
+    "pushed": "2026-12-23",
+    "stars": 0,
+    "status": null
+  },
   "alphastorm/tern-sidepulse": {
     "pushed": "2026-12-12",
     "screenshots": {
@@ -709,7 +714,7 @@
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 41859,
+    "stars": 41868,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -1617,7 +1622,7 @@
     "status": null
   },
   "skaft-software/octet": {
-    "pushed": "2026-12-21",
+    "pushed": "2026-12-23",
     "stars": 267,
     "status": null
   },
@@ -1636,7 +1641,7 @@
     "status": null
   },
   "spiwar/tern-orchestration": {
-    "pushed": "2026-12-21",
+    "pushed": "2026-12-23",
     "screenshots": {
       "": "https://github.com/spiwar/tern-orchestration/raw/main/docs/screenshots/orchestration-tray.png"
     },
@@ -1676,7 +1681,7 @@
     "status": null
   },
   "tdortman/dotfiles": {
-    "pushed": "2026-12-22",
+    "pushed": "2026-12-23",
     "stars": 1,
     "status": null
   },
@@ -1711,7 +1716,7 @@
     "screenshots": {
       "": "https://github.com/thegeneralist01/tern-projects/raw/main/docs/showcase/open-chats.png"
     },
-    "stars": 62,
+    "stars": 61,
     "status": null
   },
   "theoparis/nix-tern": {
