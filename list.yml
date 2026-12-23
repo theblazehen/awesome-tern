@@ -363,6 +363,10 @@ sections:
       url: https://github.com/spiwar/tern-orchestration
       kind: plugin
       description: Runs native multi-agent orchestration and hands sessions off between omp and ACP agents such as Codex, Claude, Copilot and Antigravity.
+    - name: tern-delegate
+      url: https://github.com/puppyapple/tern-delegate
+      kind: plugin
+      description: Delegates tasks from your main session to persistent Codex, omp, Pi and ACP warm workers in nested sub-tabs or a shared split, with a Picker, dockable Live Panel, status-bar widget, agent-to-agent CLI and Carly integration.
   - title: Worktrees
     entries:
     - name: tern-worktrees
