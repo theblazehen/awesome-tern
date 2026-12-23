@@ -23,7 +23,7 @@
     "status": null
   },
   "Aft1n/switchboard": {
-    "pushed": "2026-12-18",
+    "pushed": "2026-12-22",
     "stars": 6,
     "status": null
   },
@@ -178,7 +178,7 @@
   },
   "Ghost-9/pi-tern": {
     "pushed": "2026-10-31",
-    "stars": 19,
+    "stars": 18,
     "status": null
   },
   "H4vC/tern-CDP-tidal": {
@@ -642,7 +642,7 @@
     "status": null
   },
   "blastworksai/tools": {
-    "pushed": "2026-12-22",
+    "pushed": "2026-12-23",
     "screenshots": {
       "plugins/tern/SPAWN": "https://github.com/blastworksai/tools/raw/main/plugins/tern/SPAWN/assets/screenshots/guided-setup.webp",
       "plugins/tern/TODO": "https://github.com/blastworksai/tools/raw/main/plugins/tern/TODO/assets/screenshots/todo.png",
@@ -665,7 +665,7 @@
     "screenshots": {
       "": "https://github.com/bmanturner/tern-puppet-league/raw/main/docs/match.gif"
     },
-    "stars": 0,
+    "stars": 2,
     "status": null
   },
   "bmanturner/tern-rss": {
@@ -709,7 +709,7 @@
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 41795,
+    "stars": 41813,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -734,7 +734,7 @@
     "status": null
   },
   "charlielin/tern-plugins": {
-    "pushed": "2026-12-21",
+    "pushed": "2026-12-22",
     "screenshots": {
       "": "https://raw.githubusercontent.com/charlielin/tern-agent-panel/main/assets/agent-panel-en.png"
     },
@@ -1033,7 +1033,7 @@
     "status": null
   },
   "jmazzola/tern-plugin-omp-usage": {
-    "pushed": "2026-12-21",
+    "pushed": "2026-12-23",
     "screenshots": {
       "": "https://github.com/jmazzola/tern-plugin-omp-usage/raw/main/docs/images/line-overview.png"
     },
@@ -1515,6 +1515,14 @@
     "stars": 0,
     "status": null
   },
+  "sa413x/better-tern": {
+    "pushed": "2026-12-23",
+    "screenshots": {
+      "": "https://github.com/sa413x/better-tern/raw/main/docs/commit.webp"
+    },
+    "stars": 3,
+    "status": null
+  },
   "saanuregh/t3-tern": {
     "pushed": "2026-12-22",
     "screenshots": {
@@ -1657,7 +1665,7 @@
   },
   "theblazehen/tern-omp-bridge": {
     "pushed": "2026-10-24",
-    "stars": 9,
+    "stars": 10,
     "status": null
   },
   "thefullctx/hermes-for-tern": {
@@ -1673,7 +1681,7 @@
     "screenshots": {
       "": "https://github.com/thegeneralist01/tern-projects/raw/main/docs/showcase/open-chats.png"
     },
-    "stars": 44,
+    "stars": 49,
     "status": null
   },
   "theoparis/nix-tern": {
