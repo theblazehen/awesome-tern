@@ -115,6 +115,11 @@ sections:
       repo: Emirfs/tern-plugins
   - title: Usage and quotas
     entries:
+    - name: Tokscale for Tern
+      url: https://github.com/xLillium/tern-tokscale
+      kind: plugin
+      description: Forecasts which AI limit runs out first, and breaks down cost by project, model, agent and session with an hourly and yearly history, from the tokscale CLI, in a block with its own phone layout.
+      screenshot: https://raw.githubusercontent.com/xLillium/tern-tokscale/media/now-dark.webp
     - name: tern-ascengate-balance
       url: https://github.com/ascengate/tern-ascengate-balance
       kind: plugin
