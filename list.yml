@@ -1321,6 +1321,10 @@ sections:
       url: https://github.com/anatoli-tsinovoy/tern
       kind: config
       description: Unofficial downstream Tern builds for Apple Silicon, x86_64 Linux and ARM64 Android, with an installer and updater that verify a signed manifest.
+    - name: Flashcards for Tern
+      url: https://github.com/peterrauscher/tern-flashcards
+      kind: plugin
+      description: Schedules flashcard reviews with spaced repetition in a native pane, syncs Markdown notes and Obsidian vaults, and reads and exports Anki decks.
 - title: Building for Tern
   blurb: Documentation, SDKs and starting points for writing your own Tern plugins and apps.
   sections:
