@@ -70,7 +70,7 @@
     "status": null
   },
   "Dangerboi/tern-kata": {
-    "pushed": "2026-12-22",
+    "pushed": "2026-12-23",
     "screenshots": {
       "": "https://github.com/Dangerboi/tern-kata/raw/main/docs/images/tern-kata.png"
     },
@@ -305,7 +305,7 @@
       "meetings": "https://github.com/Moti-Velz/tern-forge/raw/main/meetings/docs/screenshot.png",
       "projects": "https://github.com/Moti-Velz/tern-forge/raw/main/projects/docs/images/panel.png"
     },
-    "stars": 2,
+    "stars": 3,
     "status": null
   },
   "Mouriya-Emma/omp-thinking-translator": {
@@ -665,7 +665,7 @@
     "screenshots": {
       "": "https://github.com/bmanturner/tern-puppet-league/raw/main/docs/match.gif"
     },
-    "stars": 2,
+    "stars": 3,
     "status": null
   },
   "bmanturner/tern-rss": {
@@ -709,7 +709,7 @@
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 41845,
+    "stars": 41859,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -941,7 +941,7 @@
     "status": null
   },
   "gabrielmoreira/dev-tern-plugin": {
-    "pushed": "2026-12-20",
+    "pushed": "2026-12-23",
     "screenshots": {
       "": "https://github.com/gabrielmoreira/dev-tern-plugin/raw/main/docs/screenshot.png"
     },
@@ -1267,7 +1267,7 @@
     "screenshots": {
       "": "https://github.com/meisijiya/tern-dsh-web/raw/master/docs/status-bar.png"
     },
-    "stars": 1,
+    "stars": 2,
     "status": null
   },
   "meisijiya/tern-minimax-quota": {
@@ -1442,7 +1442,7 @@
     "screenshots": {
       "": "https://github.com/puppyapple/tern-delegate/raw/main/docs/assets/picker.png"
     },
-    "stars": 2,
+    "stars": 5,
     "status": null
   },
   "qiaoqinyu/tern-bell": {
@@ -1558,7 +1558,7 @@
     "screenshots": {
       "": "https://github.com/saanuregh/t3-tern/raw/main/docs/screenshot.png"
     },
-    "stars": 0,
+    "stars": 1,
     "status": null
   },
   "saanuregh/tern-agents-ui": {
@@ -1644,7 +1644,7 @@
     "status": null
   },
   "stabey/tern-ssh-manager": {
-    "pushed": "2026-12-21",
+    "pushed": "2026-12-23",
     "screenshots": {
       "": "https://github.com/stabey/tern-ssh-manager/raw/main/docs/images/manager-en.png"
     },
@@ -1711,7 +1711,7 @@
     "screenshots": {
       "": "https://github.com/thegeneralist01/tern-projects/raw/main/docs/showcase/open-chats.png"
     },
-    "stars": 60,
+    "stars": 62,
     "status": null
   },
   "theoparis/nix-tern": {
@@ -1738,7 +1738,7 @@
     "status": null
   },
   "unlocomqx/tern-ftp-pane": {
-    "pushed": "2026-12-22",
+    "pushed": "2026-12-23",
     "screenshots": {
       "": "https://github.com/unlocomqx/tern-ftp-pane/raw/main/docs/browse.png"
     },
@@ -1819,6 +1819,11 @@
   },
   "wolfiesch/tern-omp-usage-dashboard": {
     "pushed": "2026-10-31",
+    "stars": 0,
+    "status": null
+  },
+  "xLillium/tern-tokscale": {
+    "pushed": "2026-12-23",
     "stars": 0,
     "status": null
   },
@@ -1904,7 +1909,7 @@
     "status": null
   },
   "zhenyu-cpu/tern-wsl": {
-    "pushed": "2026-12-06",
+    "pushed": "2026-12-23",
     "stars": 1,
     "status": null
   },
