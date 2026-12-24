@@ -954,6 +954,10 @@ sections:
       description: Browses, reviews, and manages Forgejo pull requests, Actions runs, and issues across self-hosted instances and Codeberg in a native pane over the host daemon's network, with split diffs, inline reviews, streaming job logs, and host-gated link routing.
   - title: Issues and tasks
     entries:
+    - name: Git Tasks
+      url: https://github.com/meviusisback/git-tasks-tern
+      kind: plugin
+      description: Collects GitHub issues and pull requests from multiple repositories in one Tern block, with review actions, worktree creation, PR review prompts and a native diff viewer.
     - name: Flow Board
       url: https://github.com/duzui300/tern-plugins/tree/main/plugins/flowboard
       kind: plugin
