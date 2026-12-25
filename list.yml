@@ -525,6 +525,10 @@ sections:
       url: https://github.com/mk-wang/tern-workspaces
       kind: plugin
       description: Project sidebar with separate sessions, root-locked new tabs, case-insensitive name or path filtering, live omp status, and agent chat resume.
+    - name: Codex Sessions
+      url: https://github.com/RedMiS7/tern-codex-sessions
+      kind: plugin
+      description: Lists Codex sessions across projects and lets you select and archive several at once.
     - name: Agent Sessions
       url: https://github.com/duzui300/tern-plugins/tree/main/plugins/agent-sessions
       kind: plugin
