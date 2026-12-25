@@ -769,6 +769,11 @@ sections:
       url: https://github.com/codingxxm/tern-ssh-hosts
       kind: plugin
       description: Opens named terminal tabs from a searchable, keyboard-driven SSH host manager with groups, direct and chained jump-host connections, and connection tests.
+    - name: tern-remote-servers
+      url: https://github.com/jwl93/tern-related/tree/HEAD/plugins/remote-servers
+      kind: plugin
+      description: Manages an SSH server inventory with connection health checks, diagnostics and log search, and binds a native omp pane to each SSH terminal.
+      repo: jwl93/tern-related
   - title: Companion apps
     blurb: Apps that reach Tern's sessions or agents from outside Tern, on the web, a phone or the desktop.
     entries:
