@@ -259,6 +259,11 @@ sections:
       url: https://github.com/kenXengineering/tern-periscope
       kind: plugin
       description: Lists the subagents of an omp session with live status, tool counts and cost, and opens any transcript as it is written.
+    - name: tern-omp-new-session
+      url: https://github.com/jwl93/tern-related/tree/HEAD/plugins/omp-new-session
+      kind: plugin
+      description: Adds a New Session button beside omp's send button that forks the current conversation into a new tab and sends the current draft there, leaving the original chat untouched.
+      repo: jwl93/tern-related
     - name: tern-software-factory
       url: https://github.com/junaidrahim/tern-software-factory
       kind: plugin
