@@ -568,6 +568,11 @@ sections:
       url: https://github.com/Error2148/omp-desktop-plugin
       kind: plugin
       description: Adds a project home tab for searching and resuming omp chats on desktop and mobile, with tabs grouped by color and an optional extension for asking side questions or branching from a reply.
+    - name: tern-omp-sessions
+      url: https://github.com/jwl93/tern-related/tree/HEAD/plugins/omp-sessions
+      kind: plugin
+      description: Adds a history entry beside the tab bar that lists recent omp sessions with project and time, resumes closed ones in a new tab and focuses sessions already open.
+      repo: jwl93/tern-related
     - name: Tern Agent Panel
       url: https://github.com/charlielin/tern-agent-panel
       kind: plugin
