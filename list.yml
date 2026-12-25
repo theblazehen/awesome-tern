@@ -679,6 +679,11 @@ sections:
   - title: Integrations
     blurb: Plugins that make Tern fit a setup you already work in, such as a multiplexer, editor, window manager or browser.
     entries:
+    - name: tern-wechat-bridge
+      url: https://github.com/jwl93/tern-related/tree/HEAD/plugins/wechat-bridge
+      kind: plugin
+      description: Shows a WeChat ClawBot account's binding to the current omp session, bridge process health and message stats in the widget bar.
+      repo: jwl93/tern-related
     - name: tern-wsl
       url: https://github.com/zhenyu-cpu/tern-wsl
       kind: plugin
