@@ -1020,7 +1020,7 @@ sections:
     - name: Git Tasks
       url: https://github.com/meviusisback/git-tasks-tern
       kind: plugin
-      description: Collects GitHub issues and pull requests from multiple repositories in one Tern block, with review actions, worktree creation, PR review prompts and a native diff viewer.
+      description: Tracks GitHub issues and pull requests across repositories in Tern with review actions, worktree creation, PR review prompts, a T3-style thread sidebar with settled-thread cleanup, a native diff viewer, and a branch panel for commit, push, pull, merge and agent-written PR descriptions.
     - name: Flow Board
       url: https://github.com/duzui300/tern-plugins/tree/main/plugins/flowboard
       kind: plugin
