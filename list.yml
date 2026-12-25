@@ -637,6 +637,11 @@ sections:
       url: https://github.com/charlielin/tern-plugins
       kind: plugin
       description: Collection of three plugins, Tab Enhancer for numbered sidebar tabs with program icons, Markdown Colors, and Space Shortcuts.
+    - name: tern-file-open
+      url: https://github.com/jwl93/tern-related/tree/HEAD/plugins/file-open
+      kind: plugin
+      description: Opens files in a new tab by default instead of replacing the current tab or splitting beside it, while keeping explicit placement requests intact.
+      repo: jwl93/tern-related
   - title: Integrations
     blurb: Plugins that make Tern fit a setup you already work in, such as a multiplexer, editor, window manager or browser.
     entries:
