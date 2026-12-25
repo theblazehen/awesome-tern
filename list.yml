@@ -250,6 +250,11 @@ sections:
       url: https://github.com/MrsKugla/omp-tiles-plugin
       kind: plugin
       description: Block with one colored tile per open omp session across all Tern sessions, showing the session title and whether it is working, waiting for you or idle.
+    - name: tern-omp-commands
+      url: https://github.com/jwl93/tern-related/tree/HEAD/plugins/omp-commands
+      kind: plugin
+      description: Docked execution panel for the focused omp session that lists recent shell and eval commands newest first with start times, durations, active todo task badges and the session's phased todo checklist.
+      repo: jwl93/tern-related
     - name: tern-periscope
       url: https://github.com/kenXengineering/tern-periscope
       kind: plugin
