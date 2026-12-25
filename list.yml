@@ -380,10 +380,6 @@ sections:
       url: https://github.com/ninthcj/tern-wingman
       kind: plugin
       description: Lets a coding agent hand work to omp or other Tern agents in side panes or picture-in-picture through a skill and CLI, with editable queues, callbacks to the lead agent and a live panel of the agent tree.
-    - name: Sterna
-      url: https://github.com/materemias/sterna
-      kind: plugin
-      description: Sets a session aside until its pull request, CI run, command or timer comes through, watches it without spending tokens and sends the follow-up prompt, with a searchable dashboard of every agent session and usage meters.
     - name: tern-orchestration
       url: https://github.com/spiwar/tern-orchestration
       kind: plugin
@@ -596,6 +592,11 @@ sections:
       kind: plugin
       description: Docked left sidebar panel that tracks the coding agents of the current tab with live state and recent reply previews, and starts, switches, interrupts or closes them.
       repo: jwl93/tern-related
+    - name: Sterna
+      url: https://github.com/materemias/sterna
+      kind: plugin
+      description: Sidebar of every omp, Claude Code, Codex, OpenCode and pi session that shows where each one left off and jumps to it in a click, with search across closed sessions, usage meters, and omp sessions you can set aside until a PR, CI run or timer needs them.
+      screenshot: https://github.com/materemias/sterna/raw/master/docs/tern/agents.png
   - title: Navigation, layout and input
     entries:
     - name: tern-focus-widen
