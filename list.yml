@@ -1421,6 +1421,11 @@ sections:
       url: https://github.com/olegpulatov/tern-plugin-base
       kind: plugin
       description: Minimal starting point for a Tern plugin to copy, with package, config and dev commands and an example that logs a greeting on load.
+    - name: tern-marketplace
+      url: https://github.com/jwl93/tern-related/tree/HEAD/plugins/marketplace
+      kind: plugin
+      description: In-Tern marketplace that browses the Awesome Tern catalog with search and filters, and installs, updates or removes plugins through the tern plugin CLI.
+      repo: jwl93/tern-related
 - title: Packaging and dotfiles
   blurb: Nix packages, modules and dotfiles for installing and configuring Tern.
   entries:
