@@ -152,7 +152,7 @@
     "status": null
   },
   "Explorer-cc/tern-doc-zh": {
-    "pushed": "2026-12-20",
+    "pushed": "2026-12-25",
     "stars": 0,
     "status": null
   },
@@ -244,7 +244,7 @@
     "status": null
   },
   "LeuciRemi/tern-project-switcher": {
-    "pushed": "2026-12-23",
+    "pushed": "2026-12-25",
     "screenshots": {
       "": "https://github.com/LeuciRemi/tern-project-switcher/raw/main/docs/picker.png"
     },
@@ -396,7 +396,7 @@
     "status": null
   },
   "Qualflare/qualflare-tern": {
-    "pushed": "2026-12-08",
+    "pushed": "2026-12-25",
     "stars": 2,
     "status": null
   },
@@ -532,7 +532,7 @@
     "status": null
   },
   "alphastorm/tern-sidepulse": {
-    "pushed": "2026-12-24",
+    "pushed": "2026-12-25",
     "screenshots": {
       "": "https://github.com/alphastorm/tern-sidepulse/raw/main/docs/media/tern-sidepulse-demo.gif"
     },
@@ -649,7 +649,7 @@
     "status": null
   },
   "blastworksai/tools": {
-    "pushed": "2026-12-23",
+    "pushed": "2026-12-25",
     "screenshots": {
       "plugins/tern/SPAWN": "https://github.com/blastworksai/tools/raw/main/plugins/tern/SPAWN/assets/screenshots/guided-setup.webp",
       "plugins/tern/TODO": "https://github.com/blastworksai/tools/raw/main/plugins/tern/TODO/assets/screenshots/todo.png",
@@ -716,7 +716,7 @@
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 41965,
+    "stars": 41984,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -778,7 +778,7 @@
     "status": null
   },
   "contrafy/tern-grafana": {
-    "pushed": "2026-12-18",
+    "pushed": "2026-12-25",
     "screenshots": {
       "": "https://github.com/contrafy/tern-grafana/raw/master/docs/screenshots/dashboard.png"
     },
@@ -1234,9 +1234,6 @@
   },
   "materemias/sterna": {
     "pushed": "2026-12-25",
-    "screenshots": {
-      "": "https://github.com/materemias/sterna/raw/master/docs/sterna.png"
-    },
     "stars": 6,
     "status": null
   },
@@ -1453,13 +1450,13 @@
     "status": null
   },
   "plumj-am/nixos": {
-    "pushed": "2026-12-23",
+    "pushed": "2026-12-25",
     "stars": 6,
     "status": null
   },
   "plxzy/agents-hub": {
-    "pushed": "2026-10-19",
-    "stars": 1,
+    "pushed": "2026-12-25",
+    "stars": 0,
     "status": null
   },
   "puppyapple/tern-delegate": {
@@ -1497,12 +1494,12 @@
     "status": null
   },
   "rezhajulio/workspaces-sidebar": {
-    "pushed": "2026-12-19",
+    "pushed": "2026-12-25",
     "screenshots": {
       "": "https://github.com/rezhajulio/workspaces-sidebar/raw/main/docs/demo.png"
     },
     "stars": 9,
-    "status": null
+    "status": "archived"
   },
   "rico-vz/tern-spotify": {
     "pushed": "2026-10-10",
@@ -1518,7 +1515,7 @@
     "status": null
   },
   "riicodespretty/tern-worktrees": {
-    "pushed": "2026-12-23",
+    "pushed": "2026-12-25",
     "screenshots": {
       "": "https://github.com/riicodespretty/tern-worktrees/raw/main/docs/assets/branch-picker.png"
     },
@@ -1571,7 +1568,7 @@
     "status": null
   },
   "sa413x/better-tern": {
-    "pushed": "2026-12-23",
+    "pushed": "2026-12-25",
     "screenshots": {
       "": "https://github.com/sa413x/better-tern/raw/main/docs/commit.webp"
     },
@@ -1701,7 +1698,7 @@
     "status": null
   },
   "tdortman/dotfiles": {
-    "pushed": "2026-12-24",
+    "pushed": "2026-12-25",
     "stars": 1,
     "status": null
   },
