@@ -222,6 +222,11 @@ sections:
       url: https://github.com/linuxmobile/tern-opencode-usage
       kind: plugin
       description: Shows prompt-cache state for every native OpenCode pane, OpenCode Go usage windows and a local usage report.
+    - name: tern-deepseek-usage
+      url: https://github.com/jwl93/tern-related/tree/HEAD/plugins/deepseek-usage
+      kind: plugin
+      description: Widget showing the DeepSeek API balance and today's estimated omp token usage while a DeepSeek model is focused.
+      repo: jwl93/tern-related
   - title: Status and dashboards
     entries:
     - name: tern-yuri-plugins
