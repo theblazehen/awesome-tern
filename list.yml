@@ -562,7 +562,7 @@ sections:
       url: https://github.com/charlielin/tern-agent-panel
       kind: plugin
       description: Resizable sidebar panel with one row per coding-agent pane across every session in the window, kept in session and tab order, written entirely in Luau.
-    - name: tern-agent-panel
+    - name: Agent Panel
       url: https://github.com/jwl93/tern-related/tree/HEAD/plugins/agent-panel
       kind: plugin
       description: Docked left sidebar panel that tracks the coding agents of the current tab with live state and recent reply previews, and starts, switches, interrupts or closes them.
