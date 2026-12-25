@@ -402,6 +402,14 @@
     "stars": 2,
     "status": null
   },
+  "RedMiS7/tern-codex-sessions": {
+    "pushed": "2026-12-25",
+    "screenshots": {
+      "": "https://github.com/RedMiS7/tern-codex-sessions/raw/main/preview.png"
+    },
+    "stars": 0,
+    "status": null
+  },
   "Roflochinsky/beads-tern": {
     "pushed": "2026-11-06",
     "screenshots": {
@@ -658,7 +666,7 @@
     "screenshots": {
       "": "https://github.com/bmanturner/tern-agent-scheduler/raw/main/docs/screenshots/manager-light.png"
     },
-    "stars": 25,
+    "stars": 26,
     "status": null
   },
   "bmanturner/tern-puppet-league": {
@@ -710,7 +718,7 @@
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 41956,
+    "stars": 41958,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
