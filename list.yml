@@ -640,7 +640,7 @@ sections:
     - name: tern-file-open
       url: https://github.com/jwl93/tern-related/tree/HEAD/plugins/file-open
       kind: plugin
-      description: Opens files in a new tab by default instead of replacing the current tab or splitting beside it, while keeping explicit placement requests intact.
+      description: Opens files in a new tab by default instead of replacing the current tab or splitting beside it, while keeping explicit placement requests intact; most of the README is in Chinese.
       repo: jwl93/tern-related
   - title: Integrations
     blurb: Plugins that make Tern fit a setup you already work in, such as a multiplexer, editor, window manager or browser.
