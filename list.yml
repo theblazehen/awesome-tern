@@ -314,6 +314,10 @@ sections:
       kind: plugin
       description: Docked thinking panel that streams the focused omp session's latest reasoning steps newest first with start times and durations, while hiding inline thought blocks in the chat stream.
       repo: jwl93/tern-related
+    - name: Agent Switch
+      url: https://github.com/meviusisback/agent-switch
+      kind: plugin
+      description: Shows whether the focused omp agent runs plain `omp` or `omp-sandboxed` in the widget bar and switches between them while keeping its session and thread.
     - name: omp-session-board
       url: https://github.com/ParticleG/omp-session-board/tree/main/tern-plugin
       kind: plugin
