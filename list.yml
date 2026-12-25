@@ -1386,6 +1386,11 @@ sections:
       url: https://github.com/peterrauscher/tern-flashcards
       kind: plugin
       description: Schedules flashcard reviews with spaced repetition in a native pane, syncs Markdown notes and Obsidian vaults, and reads and exports Anki decks.
+    - name: tern-quote-watch
+      url: https://github.com/jwl93/tern-related/tree/HEAD/plugins/quote-watch
+      kind: plugin
+      description: Widget-bar watchlist for A-share, Hong Kong and US stocks with prices, percentage moves, intraday charts and searchable symbol picking.
+      repo: jwl93/tern-related
 - title: Building for Tern
   blurb: Documentation, SDKs and starting points for writing your own Tern plugins and apps.
   sections:
