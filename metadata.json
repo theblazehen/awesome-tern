@@ -115,11 +115,9 @@
     "status": null
   },
   "Emirfs/tern-plugins": {
-    "pushed": "2026-12-23",
+    "pushed": "2026-12-25",
     "screenshots": {
-      "hermes-bridge": "https://github.com/Emirfs/tern-plugins/raw/feat/tern-eklentisi/hermes-bridge/docs/screenshot.webp",
-      "mods": "https://github.com/Emirfs/tern-plugins/raw/feat/tern-eklentisi/mods/docs/screenshot.webp",
-      "omp-usage": "https://github.com/Emirfs/tern-plugins/raw/feat/tern-eklentisi/omp-usage/docs/screenshot.webp"
+      "omp-usage": "https://github.com/Emirfs/tern-plugins/raw/main/omp-usage/docs/screenshot.webp"
     },
     "stars": 3,
     "status": null
@@ -439,7 +437,7 @@
     "screenshots": {
       "": "https://github.com/Seljuke/tern-glab-tui/raw/main/screenshots/merge-request-diff.png"
     },
-    "stars": 2,
+    "stars": 3,
     "status": null
   },
   "Sipty/tern-agent-progress": {
@@ -718,7 +716,7 @@
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 41958,
+    "stars": 41962,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -1306,7 +1304,7 @@
     "status": null
   },
   "meviusisback/git-tasks-tern": {
-    "pushed": "2026-12-24",
+    "pushed": "2026-12-25",
     "screenshots": {
       "": "https://github.com/meviusisback/git-tasks-tern/raw/main/docs/tasks.png"
     },
@@ -1738,7 +1736,7 @@
     "screenshots": {
       "": "https://github.com/thegeneralist01/tern-projects/raw/main/docs/showcase/open-chats.png"
     },
-    "stars": 68,
+    "stars": 69,
     "status": null
   },
   "theoparis/nix-tern": {
