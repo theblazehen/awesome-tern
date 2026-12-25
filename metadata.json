@@ -70,7 +70,7 @@
     "status": null
   },
   "Dangerboi/tern-kata": {
-    "pushed": "2026-12-24",
+    "pushed": "2026-12-25",
     "screenshots": {
       "": "https://github.com/Dangerboi/tern-kata/raw/main/docs/images/tern-kata.png"
     },
@@ -117,7 +117,7 @@
   "Emirfs/tern-plugins": {
     "pushed": "2026-12-25",
     "screenshots": {
-      "omp-usage": "https://github.com/Emirfs/tern-plugins/raw/main/omp-usage/docs/screenshot.webp"
+      "omp-usage": "https://github.com/Emirfs/tern-plugins/raw/main/omp-usage/docs/screenshot.png"
     },
     "stars": 3,
     "status": null
@@ -716,7 +716,7 @@
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 41962,
+    "stars": 41965,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -750,7 +750,7 @@
   },
   "cmd8/tern-tab-design": {
     "pushed": "2026-12-25",
-    "stars": 0,
+    "stars": 1,
     "status": null
   },
   "codingxxm/tern-ask": {
@@ -1233,7 +1233,7 @@
     "status": null
   },
   "materemias/sterna": {
-    "pushed": "2026-12-24",
+    "pushed": "2026-12-25",
     "screenshots": {
       "": "https://github.com/materemias/sterna/raw/master/docs/sterna.png"
     },
@@ -1736,7 +1736,7 @@
     "screenshots": {
       "": "https://github.com/thegeneralist01/tern-projects/raw/main/docs/showcase/open-chats.png"
     },
-    "stars": 69,
+    "stars": 70,
     "status": null
   },
   "theoparis/nix-tern": {
