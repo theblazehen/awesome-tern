@@ -304,6 +304,11 @@ sections:
       url: https://github.com/joaodutra88/tern-omp-todo
       kind: plugin
       description: Docks omp's todo list above its status line as a short list, a segmented progress bar or a card, instead of keeping it in a popover behind the pill.
+    - name: tern-omp-thinking
+      url: https://github.com/jwl93/tern-related/tree/HEAD/plugins/omp-thinking
+      kind: plugin
+      description: Docked thinking panel that streams the focused omp session's latest reasoning steps newest first with start times and durations, while hiding inline thought blocks in the chat stream.
+      repo: jwl93/tern-related
     - name: omp-session-board
       url: https://github.com/ParticleG/omp-session-board/tree/main/tern-plugin
       kind: plugin
