@@ -1309,7 +1309,7 @@
     "status": null
   },
   "mk-wang/tern-workspaces": {
-    "pushed": "2026-12-08",
+    "pushed": "2026-12-25",
     "stars": 1,
     "status": null
   },
@@ -1680,6 +1680,14 @@
     },
     "stars": 0,
     "status": "archived"
+  },
+  "striderZA/tern-wingman": {
+    "pushed": "2026-12-25",
+    "screenshots": {
+      "": "https://github.com/striderZA/tern-wingman/raw/main/assets/tern-wingman-launch.gif"
+    },
+    "stars": 4,
+    "status": null
   },
   "taooceros/tern-csv": {
     "pushed": "2026-10-13",
