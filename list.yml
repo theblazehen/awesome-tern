@@ -229,6 +229,11 @@ sections:
       repo: jwl93/tern-related
   - title: Status and dashboards
     entries:
+    - name: tern-wechat-bridge
+      url: https://github.com/jwl93/tern-related/tree/HEAD/plugins/wechat-bridge
+      kind: plugin
+      description: Shows a WeChat ClawBot account's binding to the current omp session, bridge process health and message stats in the widget bar.
+      repo: jwl93/tern-related
     - name: tern-yuri-plugins
       url: https://github.com/yurifrl/tern-yuri-plugins
       kind: plugin
