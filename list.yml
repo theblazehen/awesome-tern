@@ -380,6 +380,10 @@ sections:
       url: https://github.com/ninthcj/tern-wingman
       kind: plugin
       description: Lets a coding agent hand work to omp or other Tern agents in side panes or picture-in-picture through a skill and CLI, with editable queues, callbacks to the lead agent and a live panel of the agent tree.
+    - name: tern-wingman
+      url: https://github.com/striderZA/tern-wingman
+      kind: plugin
+      description: Task board in a Tern block that turns a request into omp agent tasks, each in its own tab and git worktree, reviewed before anything merges.
     - name: tern-orchestration
       url: https://github.com/spiwar/tern-orchestration
       kind: plugin
