@@ -64,6 +64,10 @@ sections:
       url: https://github.com/codingxxm/tern-ask
       kind: plugin
       description: Opens a native chat for local and SSH terminals using Carly's configured model and local omp, with command approvals, streamed background output and no remote agent installation.
+    - name: Agent Switch
+      url: https://github.com/meviusisback/agent-switch
+      kind: plugin
+      description: Shows whether the focused omp agent runs plain `omp` or `omp-sandboxed` in the widget bar and switches between them while keeping its session and thread.
   - title: Agent extensions
     blurb: These run inside your coding agent rather than inside Tern.
     entries:
