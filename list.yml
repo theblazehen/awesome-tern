@@ -858,6 +858,11 @@ sections:
       url: https://github.com/ali6parmak/tern-color-palette
       kind: plugin
       description: Adds 51 OpenCode and character-inspired themes to Appearance while enabled, each with a matching 16-color terminal palette.
+    - name: Tab Design
+      url: https://github.com/cmd8/tern-tab-design
+      kind: plugin
+      description: Gives each tab its own icon and background in the sidebar and horizontal tab bar, with a native macOS editor and Carly support.
+      screenshot: https://raw.githubusercontent.com/cmd8/tern-tab-design/main/docs/screenshots/vertical.png
   - title: Localization
     entries:
     - name: tern-zh
