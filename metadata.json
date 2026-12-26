@@ -70,7 +70,7 @@
     "status": null
   },
   "Dangerboi/tern-kata": {
-    "pushed": "2026-12-25",
+    "pushed": "2026-12-26",
     "screenshots": {
       "": "https://github.com/Dangerboi/tern-kata/raw/main/docs/images/tern-kata.png"
     },
@@ -258,7 +258,7 @@
   },
   "LoneExile/tern-remote-open": {
     "pushed": "2026-11-09",
-    "stars": 6,
+    "stars": 7,
     "status": null
   },
   "Luchinkin/tern-github-assignments": {
@@ -355,7 +355,7 @@
     "screenshots": {
       "": "https://github.com/Noctivoro/tern-chirp/raw/main/.github/assets/sounds.jpg"
     },
-    "stars": 3,
+    "stars": 4,
     "status": null
   },
   "Noctivoro/tern-margin": {
@@ -712,11 +712,11 @@
     "status": null
   },
   "can1357/oh-my-pi": {
-    "pushed": "2026-12-25",
+    "pushed": "2026-12-26",
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 41990,
+    "stars": 42012,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -885,7 +885,7 @@
     "status": null
   },
   "duzui300/tern-plugins": {
-    "pushed": "2026-12-25",
+    "pushed": "2026-12-26",
     "stars": 9,
     "status": null
   },
@@ -944,7 +944,7 @@
     "screenshots": {
       "": "https://i.ibb.co/YTRLsNcz/port-stream-topology.png"
     },
-    "stars": 5,
+    "stars": 6,
     "status": null
   },
   "foxzool/tern-tracker": {
@@ -1140,7 +1140,7 @@
     "status": null
   },
   "jwl93/tern-related": {
-    "pushed": "2026-12-25",
+    "pushed": "2026-12-26",
     "stars": 0,
     "status": null
   },
@@ -1229,7 +1229,7 @@
     "screenshots": {
       "": "https://github.com/materemias/omp-stretch/raw/master/docs/stretch.gif"
     },
-    "stars": 23,
+    "stars": 24,
     "status": null
   },
   "materemias/sterna": {
@@ -1520,7 +1520,7 @@
     "status": null
   },
   "riicodespretty/tern-worktrees": {
-    "pushed": "2026-12-25",
+    "pushed": "2026-12-26",
     "screenshots": {
       "": "https://github.com/riicodespretty/tern-worktrees/raw/main/docs/assets/branch-picker.png"
     },
@@ -1687,7 +1687,7 @@
     "status": "archived"
   },
   "striderZA/tern-wingman": {
-    "pushed": "2026-12-25",
+    "pushed": "2026-12-26",
     "screenshots": {
       "": "https://github.com/striderZA/tern-wingman/raw/main/assets/tern-wingman-launch.gif"
     },
@@ -1711,7 +1711,7 @@
     "status": null
   },
   "tdortman/dotfiles": {
-    "pushed": "2026-12-25",
+    "pushed": "2026-12-26",
     "stars": 1,
     "status": null
   },
