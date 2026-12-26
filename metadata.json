@@ -253,7 +253,7 @@
   },
   "LinhDangDev/agy-omp": {
     "pushed": "2026-12-23",
-    "stars": 2,
+    "stars": 3,
     "status": null
   },
   "LoneExile/tern-remote-open": {
@@ -307,7 +307,7 @@
     "status": null
   },
   "Mouriya-Emma/omp-thinking-translator": {
-    "pushed": "2026-12-23",
+    "pushed": "2026-12-26",
     "stars": 2,
     "status": null
   },
@@ -716,7 +716,7 @@
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 42012,
+    "stars": 42024,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -1198,6 +1198,11 @@
     "stars": 0,
     "status": null
   },
+  "lumiarna/tern-mdboard": {
+    "pushed": "2026-12-26",
+    "stars": 0,
+    "status": null
+  },
   "maicent/tern-zh-cn": {
     "pushed": "2026-10-14",
     "screenshots": {
@@ -1293,7 +1298,7 @@
     "status": null
   },
   "meisijiya/tern-ports": {
-    "pushed": "2026-12-20",
+    "pushed": "2026-12-26",
     "screenshots": {
       "": "https://github.com/meisijiya/tern-ports/raw/master/docs/ports.png"
     },
@@ -1384,7 +1389,7 @@
     "status": null
   },
   "ohmy-july/tern-agent-quota": {
-    "pushed": "2026-12-18",
+    "pushed": "2026-12-26",
     "screenshots": {
       "": "https://github.com/ohmy-july/tern-agent-quota/raw/main/docs/screenshot.png"
     },
