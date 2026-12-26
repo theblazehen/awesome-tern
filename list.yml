@@ -1017,6 +1017,11 @@ sections:
       description: Browses, reviews, and manages Forgejo pull requests, Actions runs, and issues across self-hosted instances and Codeberg in a native pane over the host daemon's network, with split diffs, inline reviews, streaming job logs, and host-gated link routing.
   - title: Issues and tasks
     entries:
+    - name: tern-mdboard
+      url: https://github.com/lumiarna/tern-mdboard
+      kind: plugin
+      description: Multi-view native board for Markdown task files with Obsidian Tasks emoji syntax, live omp agent session linking, scheduled auto-dispatch, and atomic Git worktree landing on completion; the interface is in Chinese.
+      screenshot: https://raw.githubusercontent.com/lumiarna/tern-mdboard/main/assets/readme/board-overview.png
     - name: Git Tasks
       url: https://github.com/meviusisback/git-tasks-tern
       kind: plugin
