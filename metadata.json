@@ -732,7 +732,7 @@
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 42053,
+    "stars": 42060,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -901,7 +901,7 @@
     "status": null
   },
   "duzui300/tern-plugins": {
-    "pushed": "2026-12-26",
+    "pushed": "2026-12-27",
     "stars": 9,
     "status": null
   },
@@ -1334,6 +1334,14 @@
     "stars": 0,
     "status": null
   },
+  "mihunia/tern-backlog": {
+    "pushed": "2026-12-27",
+    "screenshots": {
+      "": "https://github.com/mihunia/tern-backlog/raw/main/assets/board.png"
+    },
+    "stars": 0,
+    "status": null
+  },
   "mk-wang/tern-workspaces": {
     "pushed": "2026-12-25",
     "stars": 1,
@@ -1344,7 +1352,7 @@
     "screenshots": {
       "": "https://github.com/mmnavarr/overseer/raw/main/docs/images/tour.png"
     },
-    "stars": 131,
+    "stars": 132,
     "status": null
   },
   "moose-app/tern-claude-sessions": {
