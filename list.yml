@@ -331,6 +331,12 @@ sections:
       url: https://github.com/nanyuantingfeng/tern-trajectory
       kind: plugin
       description: Read-only live view of agent trajectories as an interactive DAG with the execution plan, key decision points and files changed.
+    - name: whodo
+      url: https://github.com/ahmetenesdur/whodo/tree/main/plugins/tern
+      kind: plugin
+      description: Widget that lights up when an agent outside Tern needs you, in Paseo, another terminal or on a machine reached over SSH, with who, where and since when on its card; needs its command-line program installed.
+      repo: ahmetenesdur/whodo
+      screenshot: https://raw.githubusercontent.com/ahmetenesdur/whodo/main/docs/tern-dark.png
   - title: Orchestration
     entries:
     - name: tern-dsh-web
