@@ -1498,6 +1498,10 @@ sections:
       kind: plugin
       description: In-Tern marketplace that browses the Awesome Tern catalog with search and filters, and installs, updates or removes plugins through the tern plugin CLI.
       repo: jwl93/tern-related
+    - name: tern-plugin-store
+      url: https://github.com/J4ck1e2000/tern-plugin-store
+      kind: plugin
+      description: Browses Awesome Tern inside Tern with search, categories, sorting by stars and plugin screenshots, then installs, updates or removes plugins through the official `tern plugin` CLI.
 - title: Packaging and dotfiles
   blurb: Nix packages, modules and dotfiles for installing and configuring Tern.
   entries:
