@@ -1025,6 +1025,10 @@ sections:
       description: Browses, reviews, and manages Forgejo pull requests, Actions runs, and issues across self-hosted instances and Codeberg in a native pane over the host daemon's network, with split diffs, inline reviews, streaming job logs, and host-gated link routing.
   - title: Issues and tasks
     entries:
+    - name: Backlog Board
+      url: https://github.com/mihunia/tern-backlog
+      kind: plugin
+      description: Native pane for Backlog.md projects with List, Board, Flow, and Milestones views, search and filters, safe serialized writes, conflict merging, and dependency tracking.
     - name: tern-mdboard
       url: https://github.com/lumiarna/tern-mdboard
       kind: plugin
