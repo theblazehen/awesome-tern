@@ -70,7 +70,7 @@
     "status": null
   },
   "Dangerboi/tern-kata": {
-    "pushed": "2026-12-26",
+    "pushed": "2026-12-27",
     "screenshots": {
       "": "https://github.com/Dangerboi/tern-kata/raw/main/docs/images/tern-kata.png"
     },
@@ -257,7 +257,7 @@
     "status": null
   },
   "LoneExile/tern-remote-open": {
-    "pushed": "2026-11-09",
+    "pushed": "2026-12-27",
     "stars": 7,
     "status": null
   },
@@ -544,7 +544,7 @@
     "screenshots": {
       "": "https://github.com/alt-glitch/hermes-tern/raw/main/docs/images/transcript.png"
     },
-    "stars": 12,
+    "stars": 13,
     "status": null
   },
   "alt-glitch/tern-plugins": {
@@ -672,7 +672,7 @@
     "screenshots": {
       "": "https://github.com/bmanturner/tern-puppet-league/raw/main/docs/match.gif"
     },
-    "stars": 5,
+    "stars": 4,
     "status": null
   },
   "bmanturner/tern-rss": {
@@ -712,11 +712,11 @@
     "status": null
   },
   "can1357/oh-my-pi": {
-    "pushed": "2026-12-26",
+    "pushed": "2026-12-27",
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 42024,
+    "stars": 42045,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -1199,7 +1199,7 @@
     "status": null
   },
   "lumiarna/tern-mdboard": {
-    "pushed": "2026-12-26",
+    "pushed": "2026-12-27",
     "stars": 0,
     "status": null
   },
@@ -1324,11 +1324,19 @@
     "status": null
   },
   "mmnavarr/overseer": {
-    "pushed": "2026-12-14",
+    "pushed": "2026-12-26",
     "screenshots": {
       "": "https://github.com/mmnavarr/overseer/raw/main/docs/images/tour.png"
     },
-    "stars": 132,
+    "stars": 131,
+    "status": null
+  },
+  "moose-app/tern-claude-sessions": {
+    "pushed": "2026-12-27",
+    "screenshots": {
+      "": "https://github.com/moose-app/tern-claude-sessions/raw/main/docs/file-tree-panel.png"
+    },
+    "stars": 0,
     "status": null
   },
   "mreishus/tern-plugins": {
@@ -1389,7 +1397,7 @@
     "status": null
   },
   "ohmy-july/tern-agent-quota": {
-    "pushed": "2026-12-26",
+    "pushed": "2026-12-27",
     "screenshots": {
       "": "https://github.com/ohmy-july/tern-agent-quota/raw/main/docs/screenshot.png"
     },
@@ -1460,7 +1468,7 @@
     "status": null
   },
   "plumj-am/nixos": {
-    "pushed": "2026-12-25",
+    "pushed": "2026-12-26",
     "stars": 6,
     "status": null
   },
@@ -1578,7 +1586,7 @@
     "status": null
   },
   "sa413x/better-tern": {
-    "pushed": "2026-12-25",
+    "pushed": "2026-12-27",
     "screenshots": {
       "": "https://github.com/sa413x/better-tern/raw/main/docs/git.webp"
     },
@@ -1692,7 +1700,7 @@
     "status": "archived"
   },
   "striderZA/tern-wingman": {
-    "pushed": "2026-12-26",
+    "pushed": "2026-12-27",
     "screenshots": {
       "": "https://github.com/striderZA/tern-wingman/raw/main/assets/tern-wingman-launch.gif"
     },
@@ -1747,11 +1755,11 @@
     "status": null
   },
   "thegeneralist01/tern-projects": {
-    "pushed": "2026-12-24",
+    "pushed": "2026-12-26",
     "screenshots": {
       "": "https://github.com/thegeneralist01/tern-projects/raw/main/docs/showcase/open-chats.png"
     },
-    "stars": 70,
+    "stars": 69,
     "status": null
   },
   "theoparis/nix-tern": {
