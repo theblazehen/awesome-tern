@@ -475,6 +475,10 @@ sections:
   sections:
   - title: Sessions and sidebars
     entries:
+    - name: claude-sessions
+      url: https://github.com/moose-app/tern-claude-sessions
+      kind: plugin
+      description: Shows which Claude Code sessions are blocked, working or idle in a floating block or a list under the file tree, with a click to jump to each one, resumable history and plan usage alerts.
     - name: Project Switcher
       url: https://github.com/LeuciRemi/tern-project-switcher
       kind: plugin
