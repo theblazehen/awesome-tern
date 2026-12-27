@@ -517,7 +517,7 @@ Each entry shows what kind of project it is, its GitHub stars and how long ago i
 |---|---|
 | **[tern-plugin-base](https://github.com/olegpulatov/tern-plugin-base)**<br><a href="#legend"><img src="assets/kinds/plugin.svg" alt="plugin" align="absmiddle"></a><br>`★ 1` `2mo` | Minimal starting point for a Tern plugin to copy, with package, config and dev commands and an example that logs a greeting on load. |
 | **[tern-marketplace](https://github.com/jwl93/tern-related/tree/HEAD/plugins/marketplace)**<br><a href="#legend"><img src="assets/kinds/plugin.svg" alt="plugin" align="absmiddle"></a><br>`★ 0` `1d` | In-Tern marketplace that browses the Awesome Tern catalog with search and filters, and installs, updates or removes plugins through the tern plugin CLI. |
-| **[tern-plugin-store](https://github.com/J4ck1e2000/tern-plugin-store)**<br><a href="#legend"><img src="assets/kinds/plugin.svg" alt="plugin" align="absmiddle"></a> | Browses Awesome Tern inside Tern with search, categories, sorting by stars and plugin screenshots, then installs, updates or removes plugins through the official `tern plugin` CLI. |
+| **[tern-plugin-store](https://github.com/J4ck1e2000/tern-plugin-store)**<br><a href="#legend"><img src="assets/kinds/plugin.svg" alt="plugin" align="absmiddle"></a><br>`★ 0` `today` | Browses Awesome Tern inside Tern with search, categories, sorting by stars and plugin screenshots, then installs, updates or removes plugins through the official `tern plugin` CLI.<details><summary>Screenshot</summary><img src="https://github.com/J4ck1e2000/tern-plugin-store/raw/main/images/store-light.webp" width="520" alt="tern-plugin-store screenshot"></details> |
 
 ## Packaging and dotfiles
 
