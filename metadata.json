@@ -529,6 +529,11 @@
     "stars": 1,
     "status": null
   },
+  "ahmetenesdur/whodo": {
+    "pushed": "2026-12-27",
+    "stars": 0,
+    "status": null
+  },
   "ajaxdude/tern-clock": {
     "pushed": "2026-11-12",
     "stars": 1,
@@ -732,7 +737,7 @@
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 42059,
+    "stars": 42074,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -1216,7 +1221,7 @@
   },
   "lumiarna/tern-mdboard": {
     "pushed": "2026-12-27",
-    "stars": 0,
+    "stars": 1,
     "status": null
   },
   "maicent/tern-zh-cn": {
@@ -1254,7 +1259,7 @@
     "status": null
   },
   "materemias/sterna": {
-    "pushed": "2026-12-25",
+    "pushed": "2026-12-27",
     "stars": 6,
     "status": null
   },
@@ -1267,7 +1272,7 @@
     "status": null
   },
   "materemias/tern-focus-widen": {
-    "pushed": "2026-12-22",
+    "pushed": "2026-12-27",
     "stars": 2,
     "status": null
   },
@@ -1681,8 +1686,8 @@
     "status": null
   },
   "skaft-software/octet": {
-    "pushed": "2026-12-24",
-    "stars": 268,
+    "pushed": "2026-12-27",
+    "stars": 267,
     "status": null
   },
   "sneaky-bulgarian/tern-plugins": {
@@ -1748,7 +1753,7 @@
     "status": null
   },
   "tdortman/dotfiles": {
-    "pushed": "2026-12-26",
+    "pushed": "2026-12-27",
     "stars": 1,
     "status": null
   },
@@ -1779,11 +1784,11 @@
     "status": null
   },
   "thegeneralist01/tern-projects": {
-    "pushed": "2026-12-26",
+    "pushed": "2026-12-27",
     "screenshots": {
       "": "https://github.com/thegeneralist01/tern-projects/raw/main/docs/showcase/open-chats.png"
     },
-    "stars": 69,
+    "stars": 70,
     "status": null
   },
   "theoparis/nix-tern": {
@@ -1870,7 +1875,7 @@
   },
   "wolfiesch/tern-control": {
     "pushed": "2026-10-01",
-    "stars": 8,
+    "stars": 9,
     "status": null
   },
   "wolfiesch/tern-grafana": {
