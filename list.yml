@@ -1007,6 +1007,10 @@ sections:
       url: https://github.com/semihalev/tern-github
       kind: plugin
       description: Shows a GitHub repository the way github.com does, with its code and README, issues, pull requests, Actions runs, releases and notifications, and lets you review, merge, comment, re-run jobs and publish releases in place through the GitHub CLI.
+    - name: GitHub Inbox
+      url: https://github.com/J4ck1e2000/tern-github-inbox
+      kind: plugin
+      description: Shows issues and pull requests across repositories in one inbox, with review requests, failing checks and conflicts, a preview of each item, and shortcuts to open it in Tern or copy its link.
     - name: PR Viewer
       url: https://github.com/davidlcarrascal/tern-pr-viewer
       kind: plugin
