@@ -227,7 +227,7 @@
     "screenshots": {
       "": "https://github.com/J4ck1e2000/tern-plugin-store/raw/main/images/store-light.webp"
     },
-    "stars": 0,
+    "stars": 1,
     "status": null
   },
   "JakobMusik/tern-objectives": {
@@ -745,7 +745,7 @@
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 42089,
+    "stars": 42102,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -778,7 +778,7 @@
     "status": null
   },
   "cmd8/tern-tab-design": {
-    "pushed": "2026-12-25",
+    "pushed": "2026-12-28",
     "stars": 1,
     "status": null
   },
@@ -961,7 +961,7 @@
     "status": null
   },
   "etnperlong/pinentry-tern": {
-    "pushed": "2026-12-09",
+    "pushed": "2026-12-28",
     "screenshots": {
       "": "https://github.com/etnperlong/pinentry-tern/raw/main/docs/dialog-light.png"
     },
@@ -1365,7 +1365,7 @@
     "screenshots": {
       "": "https://github.com/mmnavarr/overseer/raw/main/docs/images/tour.png"
     },
-    "stars": 132,
+    "stars": 133,
     "status": null
   },
   "moose-app/tern-claude-sessions": {
@@ -1788,7 +1788,7 @@
     "screenshots": {
       "": "https://github.com/thegeneralist01/tern-projects/raw/main/docs/showcase/open-chats.png"
     },
-    "stars": 70,
+    "stars": 71,
     "status": null
   },
   "theoparis/nix-tern": {
