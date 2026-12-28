@@ -332,6 +332,11 @@ sections:
       description: Widget that lights up when an agent outside Tern needs you, in Paseo, another terminal or on a machine reached over SSH, with who, where and since when on its card; needs its command-line program installed.
       repo: ahmetenesdur/whodo
       screenshot: https://raw.githubusercontent.com/ahmetenesdur/whodo/main/docs/tern-dark.png
+    - name: Conspectus
+      url: https://github.com/MatteoSerina/conspectus
+      kind: plugin
+      description: Shows your OpenSpec changes and specs in a native Tern panel.
+      screenshot: https://github.com/MatteoSerina/conspectus/blob/c37128ecca8ef6f6153c1e7c3aee95704d363046/docs/social-preview.png
   - title: Orchestration
     entries:
     - name: tern-dsh-web
