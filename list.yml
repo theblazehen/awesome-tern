@@ -230,7 +230,7 @@ sections:
     - name: tern-minimax-usage
       url: https://github.com/jwl93/tern-related/tree/HEAD/plugins/minimax-usage
       kind: plugin
-      description: Widget-bar quota for the MiniMax Token Plan with current and weekly remaining percentages, meters, reset countdowns, weekly boost and excluded models, read from the MiniMax credential omp already registered.
+      description: Widget-bar quota for the MiniMax Token Plan with current and weekly remaining percentages, reset countdowns and a per-model hover card, using the credential omp already has.
       repo: jwl93/tern-related
   - title: Status and dashboards
     entries:
