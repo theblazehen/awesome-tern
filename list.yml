@@ -975,6 +975,10 @@ sections:
       url: https://github.com/aparty1337/better-tern
       kind: plugin
       description: Commits and pushes from a toolbar button with a message written by the tab's agent, shows changes, history and branches in a panel like GitHub Desktop's, runs saved commands per repository from a play button, sorts tabs into sessions by project, and can move the Files pane to the right, in 43 languages.
+    - name: pinentry-tern
+      url: https://github.com/etnperlong/pinentry-tern
+      kind: plugin
+      description: GnuPG pinentry that asks for your passphrase in a pane beside the one that needed it, and falls back to your previous pinentry outside Tern.
   - title: Review and feedback
     entries:
     - name: Tern Reviewr
@@ -1302,10 +1306,6 @@ sections:
       url: https://github.com/peterrauscher/tern-postboy
       kind: plugin
       description: Sends HTTP requests with curl in a pane beside the terminal, with a colored status badge, highlighted JSON, HTML and XML bodies, and a paste-a-curl-command import.
-    - name: pinentry-tern
-      url: https://github.com/etnperlong/pinentry-tern
-      kind: app
-      description: GnuPG pinentry that asks for your passphrase in a pane beside the one that needed it, and falls back to your previous pinentry outside Tern.
     - name: tern-adb
       url: https://github.com/andreiverdes/tern-adb
       kind: plugin
