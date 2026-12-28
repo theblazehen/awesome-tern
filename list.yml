@@ -345,9 +345,9 @@ sections:
     - name: whodo
       url: https://github.com/ahmetenesdur/whodo/tree/main/plugins/tern
       kind: plugin
-      description: Widget that lights up when an agent outside Tern needs you, in Paseo, another terminal or on a machine reached over SSH, with who, where and since when on its card; needs its command-line program installed.
+      description: Cat in the widget bar that turns amber when an agent outside Tern needs you, with a card that shows who it is and what the others are doing; needs its command-line program installed.
       repo: ahmetenesdur/whodo
-      screenshot: https://raw.githubusercontent.com/ahmetenesdur/whodo/main/docs/tern-dark.png
+      screenshot: https://raw.githubusercontent.com/ahmetenesdur/whodo/main/docs/tern.webp
   - title: Orchestration
     entries:
     - name: Prism
