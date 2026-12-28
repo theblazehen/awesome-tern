@@ -506,7 +506,7 @@
     "status": null
   },
   "Yupmoh/tern-plugins": {
-    "pushed": "2026-12-15",
+    "pushed": "2026-12-28",
     "screenshots": {
       "kai": "https://github.com/Yupmoh/tern-plugins/raw/main/kai/docs/images/sidebar.png"
     },
@@ -588,10 +588,6 @@
     "pushed": "2026-11-16",
     "stars": 0,
     "status": null
-  },
-  "anatoli-tsinovoy/tern": {
-    "stars": 0,
-    "status": "unavailable"
   },
   "andreiverdes/omp-cache-meter": {
     "pushed": "2026-12-01",
@@ -745,7 +741,7 @@
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 42118,
+    "stars": 42126,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -1228,7 +1224,7 @@
     "status": null
   },
   "lumiarna/tern-mdboard": {
-    "pushed": "2026-12-27",
+    "pushed": "2026-12-28",
     "stars": 1,
     "status": null
   },
@@ -1267,12 +1263,12 @@
     "status": null
   },
   "materemias/sterna": {
-    "pushed": "2026-12-27",
+    "pushed": "2026-12-28",
     "stars": 6,
     "status": null
   },
   "materemias/tern-awui": {
-    "pushed": "2026-12-24",
+    "pushed": "2026-12-28",
     "screenshots": {
       "": "https://github.com/materemias/tern-awui/raw/main/docs/tern-awui.png"
     },
@@ -1687,7 +1683,7 @@
   },
   "skaft-software/octet": {
     "pushed": "2026-12-28",
-    "stars": 267,
+    "stars": 268,
     "status": null
   },
   "sneaky-bulgarian/tern-plugins": {
