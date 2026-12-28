@@ -227,6 +227,11 @@ sections:
       kind: plugin
       description: Widget showing the DeepSeek API balance and today's estimated omp token usage while a DeepSeek model is focused.
       repo: jwl93/tern-related
+    - name: tern-minimax-usage
+      url: https://github.com/jwl93/tern-related/tree/HEAD/plugins/minimax-usage
+      kind: plugin
+      description: Widget-bar quota for the MiniMax Token Plan with current and weekly remaining percentages, meters, reset countdowns, weekly boost and excluded models, read from the MiniMax credential omp already registered.
+      repo: jwl93/tern-related
   - title: Status and dashboards
     entries:
     - name: tern-wechat-bridge
