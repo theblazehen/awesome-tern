@@ -19,6 +19,10 @@ sections:
   sections:
   - title: Coding agents
     entries:
+    - name: tern-eukhe
+      url: https://github.com/gildrb/tern-eukhe
+      kind: app
+      description: Native Tern interface for the Eukhe coding agent with an editable composer, image previews, live tool results and a model picker, talking to `eukhe --mode rpc`.
     - name: codex-tern
       url: https://github.com/juniorxxue/codex-tern
       kind: app
@@ -67,6 +71,10 @@ sections:
   - title: Agent extensions
     blurb: These run inside your coding agent rather than inside Tern.
     entries:
+    - name: tern-plugins (saman-taghavi)
+      url: https://github.com/saman-taghavi/tern-plugins
+      kind: plugin
+      description: Plugins for running Claude Code in Tern, with drop-to-attach pictures, a floating panel of running agents, and a right-to-left reader pane for Persian and Arabic replies.
     - name: hermes-tern
       url: https://github.com/alt-glitch/hermes-tern
       kind: extension
@@ -105,6 +113,14 @@ sections:
       description: Shows each omp reply in Tern as its gist, with linked phrases that grow their detail in place when clicked, and tells the model which parts you opened.
   - title: Usage and quotas
     entries:
+    - name: tern-omp-quotas
+      url: https://github.com/LeuciRemi/tern-omp-quotas
+      kind: plugin
+      description: Shows the usage limits omp reports for Claude, Codex, Copilot and other providers in the widget bar, with a per-provider hover card, pace warnings and saved resets.
+    - name: tern-usage-compact
+      url: https://github.com/hypn4/tern-usage-compact
+      kind: plugin
+      description: Shrinks AI usage widgets to a logo, a gauge and a percentage when the widget bar is narrow.
     - name: Tokscale for Tern
       url: https://github.com/xLillium/tern-tokscale
       kind: plugin
@@ -334,6 +350,18 @@ sections:
       screenshot: https://raw.githubusercontent.com/ahmetenesdur/whodo/main/docs/tern-dark.png
   - title: Orchestration
     entries:
+    - name: Prism
+      url: https://github.com/IceCubesYo/prism
+      kind: plugin
+      description: Routes work between models for omp agents, shows running agents in a 3D swarm view, keeps a Markdown vault per project and includes a disassembler page.
+    - name: chief-mate
+      url: https://github.com/seenark/chief-mate
+      kind: extension
+      description: Lets you talk to one omp chat that sends each task to agent chats in Rex, Tern or Orca, one worktree per task, with a gate where you answer and approve.
+    - name: ompa
+      url: https://github.com/realjesset/ompa
+      kind: plugin
+      description: Team of bots that hand your work to coding agents in Tern tabs, check what they did and ask only what is yours to decide, running on omp.
     - name: tern-dsh-web
       url: https://github.com/meisijiya/tern-dsh-web
       kind: plugin
@@ -476,6 +504,10 @@ sections:
   sections:
   - title: Sessions and sidebars
     entries:
+    - name: tern-sidebar-status
+      url: https://github.com/erikfrish/tern-sidebar-status
+      kind: plugin
+      description: Theme-aware full-row status highlights and activity-based tab ordering for Tern's Side Tabs.
     - name: claude-sessions
       url: https://github.com/moose-app/tern-claude-sessions
       kind: plugin
@@ -607,6 +639,10 @@ sections:
       screenshot: https://github.com/materemias/sterna/raw/master/docs/tern/agents.png
   - title: Navigation, layout and input
     entries:
+    - name: tern-gestures
+      url: https://github.com/zhsks311/tern-gestures
+      kind: plugin
+      description: Mouse gestures that switch, open and close tabs when you hold the right button and draw, with strokes mappable to any command and jumps between the messages you sent to omp.
     - name: tern-focus-widen
       url: https://github.com/materemias/tern-focus-widen
       kind: plugin
@@ -800,6 +836,22 @@ sections:
       description: Shows omp agent activity, usage and pending questions in the MacBook notch, which opens on hover into a prompt box for messages, slash commands and model and effort changes; macOS 14 or later.
   - title: Themes and appearance
     entries:
+    - name: tern-themes
+      url: https://github.com/illustriousdevelopment/tern-themes
+      kind: plugin
+      description: Slateline theme with dark slate colors, hairline borders, one monospace face and a chevron status bar, plus widgets for Spotify, Kubernetes context, CPU, date, clock and hostname.
+    - name: tern-tinted-icons
+      url: https://github.com/hypn4/tern-tinted-icons
+      kind: plugin
+      description: Colors the file and folder icons in the Files pane using Material Icon Theme's colors.
+    - name: tern-claude-paper
+      url: https://github.com/Fanghj256/tern-claude-paper
+      kind: plugin
+      description: Warm Paper and Warm Night themes, 455 Paper Fold file icons and four bundled font families, ported from the Claude Paper theme.
+    - name: tern-windows
+      url: https://github.com/bpbp-boop/tern-windows
+      kind: plugin
+      description: Fluent Light and Dark themes, a project sidebar with recent chats and compact tabs for Tern on Windows.
     - name: Composite
       url: https://github.com/dopplerDistortion/composite-tern-theme
       kind: config
@@ -1326,6 +1378,10 @@ sections:
       repo: KevinBonnoron/tern
   - title: Fun
     entries:
+    - name: tern-segfight
+      url: https://github.com/bmanturner/tern-segfight
+      kind: plugin
+      description: Core War in a Tern pane, where your AI agent writes a Redcode warrior, you coach it, and it fights on a ladder whose rules change every week.
     - name: tern-pets
       url: https://github.com/juanangelaalma/tern-pets
       kind: plugin
@@ -1374,6 +1430,14 @@ sections:
   - title: Other
     blurb: Plugins and apps that don't fit another section yet.
     entries:
+    - name: Oku
+      url: https://github.com/c4kar/oku
+      kind: app
+      description: Learning harness driven by omp that runs a structured study loop with a persistent knowledge graph, drawn natively over TSP.
+    - name: tern-plugins (rk-2k)
+      url: https://github.com/rk-2k/tern-plugins
+      kind: plugin
+      description: Collection of Luau plugins for usage tracking, pane focus borders, sidebar styling, tab names, opening files in splits or Zed and a task manager.
     - name: tern-rss
       url: https://github.com/bmanturner/tern-rss
       kind: plugin
@@ -1446,6 +1510,10 @@ sections:
       url: https://github.com/gitUser0215/tern
       kind: docs
       description: Unofficial mirror of the Tern plugin SDK documentation in English and Simplified Chinese, built with VitePress and published to GitHub Pages.
+    - name: Tern + OMP Quickstart
+      url: https://github.com/ali6parmak/tern-omp-quickstart
+      kind: docs
+      description: Unofficial practical guide to setting up Tern with omp, with shortcuts, file viewing, remote hosts and gotchas.
   - title: SDKs and protocol libraries
     sort: manual
     entries:
