@@ -103,16 +103,6 @@ sections:
       url: https://github.com/materemias/omp-stretch
       kind: extension
       description: Shows each omp reply in Tern as its gist, with linked phrases that grow their detail in place when clicked, and tells the model which parts you opened.
-    - name: omp-account
-      url: https://github.com/Emirfs/tern-plugins/tree/HEAD/omp-account
-      kind: extension
-      description: Adds an `/account` command to choose an OAuth account for the current model provider, remember the choice when the conversation resumes and show it in the status line.
-      repo: Emirfs/tern-plugins
-    - name: omp-artifacts
-      url: https://github.com/Emirfs/tern-plugins/tree/HEAD/omp-artifacts
-      kind: extension
-      description: Gives omp a versioned artifact tool for pages, diagrams, documents and code, with a browser pane docked beside the conversation in Tern.
-      repo: Emirfs/tern-plugins
   - title: Usage and quotas
     entries:
     - name: Tokscale for Tern
@@ -502,11 +492,6 @@ sections:
       url: https://github.com/rezhajulio/workspaces-sidebar
       kind: plugin
       description: Pins a workspace sidebar to every tab that lists sessions and their tabs as a tree, with live badges for waiting agents, running and failed commands, one-click switching, tab color tags, and attention-jump keybindings.
-    - name: omp-profile
-      url: https://github.com/Emirfs/tern-plugins/tree/HEAD/omp-profile
-      kind: plugin
-      description: Shows which omp profile each pane runs in the tab title and status line, and in every split's header through a bundled omp extension.
-      repo: Emirfs/tern-plugins
     - name: tern-projects
       url: https://github.com/thegeneralist01/tern-projects
       kind: plugin
@@ -645,11 +630,6 @@ sections:
       kind: plugin
       description: Window plugin with an IDE-style four-pane layout, set split ratios, and an omp pane, packaged with Nix inside a NixOS config.
       repo: plumj-am/nixos
-    - name: split-columns
-      url: https://github.com/Emirfs/tern-plugins/tree/HEAD/split-columns
-      kind: plugin
-      description: Rebuilds a grid of split rows as columns, keeping programs running, so each column's horizontal divider moves on its own.
-      repo: Emirfs/tern-plugins
     - name: tern-tab-search
       url: https://github.com/cgasgarth/tern-tab-search
       kind: plugin
@@ -742,11 +722,6 @@ sections:
       kind: plugin
       description: Watches and steers herdr-core terminals and agents in a block, with a status tree, needs-you filters, an activity inbox, logs, toasts and confirmed send and interrupt actions.
       repo: DarkoKuzmanovic/tern-herd
-    - name: hermes-bridge
-      url: https://github.com/Emirfs/tern-plugins/tree/HEAD/hermes-bridge
-      kind: plugin
-      description: Connects Carly, Hermes and omp so they can hand off tasks, open agent tabs and jump to live per-device Hermes conversations.
-      repo: Emirfs/tern-plugins
     - name: tern-open-in-nvim
       url: https://github.com/torquemad/tern-open-in-nvim
       kind: plugin
@@ -849,11 +824,6 @@ sections:
       url: https://github.com/hamayreh/tern-hide-tabbar
       kind: plugin
       description: Toggles the top tab bar to give its height back to the panes, and slides it back over them when the pointer reaches the top edge.
-    - name: Mods (Emirfs)
-      url: https://github.com/Emirfs/tern-plugins/tree/HEAD/mods
-      kind: plugin
-      description: Adds a native settings panel for eleven switchable Tern UI tweaks, including tab styles, profile colors, wallpaper, focus and privacy modes, plus custom CSS.
-      repo: Emirfs/tern-plugins
     - name: tern-wide-autocomplete
       url: https://github.com/doyouing/tern-wide-autocomplete
       kind: plugin
@@ -1429,10 +1399,6 @@ sections:
       url: https://github.com/cronfox/maternix
       kind: app
       description: Native Matrix client for Tern built with matrix-rust-sdk.
-    - name: tern (anatoli-tsinovoy)
-      url: https://github.com/anatoli-tsinovoy/tern
-      kind: config
-      description: Unofficial downstream Tern builds for Apple Silicon, x86_64 Linux and ARM64 Android, with an installer and updater that verify a signed manifest.
     - name: Flashcards for Tern
       url: https://github.com/peterrauscher/tern-flashcards
       kind: plugin
