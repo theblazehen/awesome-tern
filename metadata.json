@@ -24,7 +24,7 @@
   },
   "Aft1n/switchboard": {
     "pushed": "2026-12-22",
-    "stars": 7,
+    "stars": 8,
     "status": null
   },
   "Ahaxzh/tern-omp-trajectory": {
@@ -70,11 +70,11 @@
     "status": null
   },
   "Dangerboi/tern-kata": {
-    "pushed": "2026-12-27",
+    "pushed": "2026-12-28",
     "screenshots": {
       "": "https://github.com/Dangerboi/tern-kata/raw/main/docs/images/tern-kata.png"
     },
-    "stars": 13,
+    "stars": 14,
     "status": null
   },
   "DarkoKuzmanovic/tern-herd": {
@@ -215,7 +215,7 @@
     "status": null
   },
   "J4ck1e2000/tern-github-inbox": {
-    "pushed": "2026-12-27",
+    "pushed": "2026-12-28",
     "screenshots": {
       "": "https://github.com/J4ck1e2000/tern-github-inbox/raw/main/images/inbox-light.webp"
     },
@@ -223,7 +223,7 @@
     "status": null
   },
   "J4ck1e2000/tern-plugin-store": {
-    "pushed": "2026-12-27",
+    "pushed": "2026-12-28",
     "screenshots": {
       "": "https://github.com/J4ck1e2000/tern-plugin-store/raw/main/images/store-light.webp"
     },
@@ -269,7 +269,7 @@
   },
   "LinhDangDev/agy-omp": {
     "pushed": "2026-12-23",
-    "stars": 3,
+    "stars": 4,
     "status": null
   },
   "LoneExile/tern-remote-open": {
@@ -301,7 +301,7 @@
     "status": null
   },
   "MicroProofs/tern-difftastic": {
-    "pushed": "2026-12-06",
+    "pushed": "2026-12-27",
     "screenshots": {
       "": "https://github.com/MicroProofs/tern-difftastic/raw/main/docs/screenshot.png"
     },
@@ -530,7 +530,7 @@
     "status": null
   },
   "ahmetenesdur/whodo": {
-    "pushed": "2026-12-27",
+    "pushed": "2026-12-28",
     "stars": 0,
     "status": null
   },
@@ -612,6 +612,14 @@
       "": "https://github.com/andreiverdes/tern-intellij-layout/raw/main/screenshots/layout.png"
     },
     "stars": 1,
+    "status": null
+  },
+  "aparty1337/better-tern": {
+    "pushed": "2026-12-28",
+    "screenshots": {
+      "": "https://github.com/aparty1337/better-tern/raw/main/docs/git.webp"
+    },
+    "stars": 6,
     "status": null
   },
   "arg3t/neotern": {
@@ -733,11 +741,11 @@
     "status": null
   },
   "can1357/oh-my-pi": {
-    "pushed": "2026-12-27",
+    "pushed": "2026-12-28",
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 42074,
+    "stars": 42089,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -1067,7 +1075,7 @@
     "status": null
   },
   "jinhyeok694/omp-tern-korean": {
-    "pushed": "2026-12-24",
+    "pushed": "2026-12-27",
     "stars": 2,
     "status": null
   },
@@ -1161,7 +1169,7 @@
     "status": null
   },
   "jwl93/tern-related": {
-    "pushed": "2026-12-26",
+    "pushed": "2026-12-28",
     "stars": 0,
     "status": null
   },
@@ -1497,7 +1505,7 @@
     "status": null
   },
   "plumj-am/nixos": {
-    "pushed": "2026-12-26",
+    "pushed": "2026-12-27",
     "stars": 6,
     "status": null
   },
@@ -1614,14 +1622,6 @@
     "stars": 0,
     "status": null
   },
-  "sa413x/better-tern": {
-    "pushed": "2026-12-27",
-    "screenshots": {
-      "": "https://github.com/sa413x/better-tern/raw/main/docs/git.webp"
-    },
-    "stars": 5,
-    "status": null
-  },
   "saanuregh/t3-tern": {
     "pushed": "2026-12-24",
     "screenshots": {
@@ -1705,7 +1705,7 @@
     "status": null
   },
   "spiwar/tern-orchestration": {
-    "pushed": "2026-12-26",
+    "pushed": "2026-12-27",
     "screenshots": {
       "": "https://github.com/spiwar/tern-orchestration/raw/main/docs/screenshots/orchestration-tray.png"
     },
@@ -1729,7 +1729,7 @@
     "status": "archived"
   },
   "striderZA/tern-wingman": {
-    "pushed": "2026-12-27",
+    "pushed": "2026-12-28",
     "screenshots": {
       "": "https://github.com/striderZA/tern-wingman/raw/main/assets/tern-wingman-launch.gif"
     },
@@ -1753,7 +1753,7 @@
     "status": null
   },
   "tdortman/dotfiles": {
-    "pushed": "2026-12-27",
+    "pushed": "2026-12-28",
     "stars": 1,
     "status": null
   },
@@ -1776,7 +1776,7 @@
     "status": null
   },
   "thefullctx/hermes-for-tern": {
-    "pushed": "2026-12-20",
+    "pushed": "2026-12-28",
     "screenshots": {
       "": "https://github.com/thefullctx/hermes-for-tern/raw/main/assets/screenshot.png"
     },
@@ -1921,7 +1921,7 @@
     "status": null
   },
   "yourconscience/tackroom": {
-    "pushed": "2026-12-25",
+    "pushed": "2026-12-27",
     "stars": 13,
     "status": null
   },
