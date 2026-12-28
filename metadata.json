@@ -296,7 +296,7 @@
     "status": null
   },
   "MaxYuan-max/oh-my-tern": {
-    "pushed": "2026-12-11",
+    "pushed": "2026-12-28",
     "stars": 0,
     "status": null
   },
@@ -745,7 +745,7 @@
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 42103,
+    "stars": 42118,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -762,7 +762,7 @@
     "status": null
   },
   "charlielin/tern-agent-panel": {
-    "pushed": "2026-12-23",
+    "pushed": "2026-12-28",
     "screenshots": {
       "": "https://github.com/charlielin/tern-agent-panel/raw/main/assets/agent-panel-en.png"
     },
@@ -1084,7 +1084,7 @@
     "screenshots": {
       "": "https://github.com/jmazzola/tern-plugin-omp-usage/raw/main/docs/images/line-overview.png"
     },
-    "stars": 17,
+    "stars": 18,
     "status": null
   },
   "jmilldotdev/tern-find-in-files": {
@@ -1348,7 +1348,7 @@
     "status": null
   },
   "mihunia/tern-backlog": {
-    "pushed": "2026-12-27",
+    "pushed": "2026-12-28",
     "screenshots": {
       "": "https://github.com/mihunia/tern-backlog/raw/main/assets/board.png"
     },
@@ -1365,7 +1365,7 @@
     "screenshots": {
       "": "https://github.com/mmnavarr/overseer/raw/main/docs/images/tour.png"
     },
-    "stars": 133,
+    "stars": 134,
     "status": null
   },
   "moose-app/tern-claude-sessions": {
@@ -1623,7 +1623,7 @@
     "status": null
   },
   "saanuregh/t3-tern": {
-    "pushed": "2026-12-24",
+    "pushed": "2026-12-28",
     "screenshots": {
       "": "https://github.com/saanuregh/t3-tern/raw/main/docs/screenshot.png"
     },
@@ -1686,7 +1686,7 @@
     "status": null
   },
   "skaft-software/octet": {
-    "pushed": "2026-12-27",
+    "pushed": "2026-12-28",
     "stars": 267,
     "status": null
   },
