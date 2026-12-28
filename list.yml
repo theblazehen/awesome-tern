@@ -967,9 +967,9 @@ sections:
       kind: plugin
       description: Draws every branch as colored lanes beside the commit table, in a quick look or a left sidebar, with the selected commit's files and diffs beside it.
     - name: Better Tern
-      url: https://github.com/sa413x/better-tern
+      url: https://github.com/aparty1337/better-tern
       kind: plugin
-      description: Commits and pushes from a toolbar button with a message written by the tab's agent, sorts tabs into sessions by project, and can move the Files pane to the right, in 43 languages.
+      description: Commits and pushes from a toolbar button with a message written by the tab's agent, shows changes, history and branches in a panel like GitHub Desktop's, runs saved commands per repository from a play button, sorts tabs into sessions by project, and can move the Files pane to the right, in 43 languages.
   - title: Review and feedback
     entries:
     - name: Tern Reviewr
