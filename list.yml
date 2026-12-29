@@ -1337,6 +1337,10 @@ sections:
       url: https://github.com/andreiverdes/tern-adb
       kind: plugin
       description: Uninstalls, kills, starts, restarts and clears the data of your Android app with ADB from the palette or a popup, in the style of ADB Idea.
+    - name: tern-sim-preview
+      url: https://github.com/kodlian/tern-sim-preview
+      kind: plugin
+      description: Shows Apple simulators you can tap and type in, and SwiftUI previews that redraw every time you save; needs macOS, Xcode 27 and Node.
     - name: tom
       url: https://github.com/boot-industries/tom
       kind: plugin
