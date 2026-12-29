@@ -70,7 +70,7 @@
     "status": null
   },
   "Dangerboi/tern-kata": {
-    "pushed": "2026-12-28",
+    "pushed": "2026-12-29",
     "screenshots": {
       "": "https://github.com/Dangerboi/tern-kata/raw/main/docs/images/tern-kata.png"
     },
@@ -350,7 +350,7 @@
     "status": null
   },
   "Mouriya-Emma/omp-thinking-translator": {
-    "pushed": "2026-12-26",
+    "pushed": "2026-12-29",
     "stars": 2,
     "status": null
   },
@@ -794,7 +794,7 @@
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 42179,
+    "stars": 42197,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -1274,6 +1274,14 @@
     "stars": 0,
     "status": null
   },
+  "kodlian/tern-sim-preview": {
+    "pushed": "2026-12-28",
+    "screenshots": {
+      "": "https://github.com/kodlian/tern-sim-preview/raw/main/images/simulator.png"
+    },
+    "stars": 0,
+    "status": null
+  },
   "kyle-elliott/tern-spotify": {
     "pushed": "2026-10-09",
     "stars": 1,
@@ -1314,7 +1322,7 @@
     "status": null
   },
   "lumiarna/tern-mdboard": {
-    "pushed": "2026-12-28",
+    "pushed": "2026-12-29",
     "stars": 1,
     "status": null
   },
@@ -1353,7 +1361,7 @@
     "status": null
   },
   "materemias/sterna": {
-    "pushed": "2026-12-28",
+    "pushed": "2026-12-29",
     "stars": 7,
     "status": null
   },
@@ -1898,7 +1906,7 @@
     "status": null
   },
   "thegeneralist01/tern-projects": {
-    "pushed": "2026-12-27",
+    "pushed": "2026-12-29",
     "screenshots": {
       "": "https://github.com/thegeneralist01/tern-projects/raw/main/docs/showcase/open-chats.png"
     },
@@ -1983,7 +1991,7 @@
     "status": null
   },
   "wolfiesch/omp-side": {
-    "pushed": "2026-10-22",
+    "pushed": "2026-12-29",
     "stars": 12,
     "status": null
   },
