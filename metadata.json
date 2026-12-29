@@ -557,7 +557,7 @@
     "status": null
   },
   "ahmetenesdur/whodo": {
-    "pushed": "2026-12-28",
+    "pushed": "2026-12-29",
     "stars": 0,
     "status": null
   },
@@ -790,11 +790,11 @@
     "status": null
   },
   "can1357/oh-my-pi": {
-    "pushed": "2026-12-28",
+    "pushed": "2026-12-29",
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 42135,
+    "stars": 42161,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -1135,7 +1135,7 @@
     "status": null
   },
   "illustriousdevelopment/tern-themes": {
-    "pushed": "2026-12-25",
+    "pushed": "2026-12-29",
     "screenshots": {
       "": "https://github.com/illustriousdevelopment/tern-themes/raw/main/slateline/screenshots/slateline.png"
     },
@@ -1147,7 +1147,7 @@
     "screenshots": {
       "": "https://github.com/itsjxck/flightdeck/raw/main/docs/images/mission-now-light.png"
     },
-    "stars": 3,
+    "stars": 4,
     "status": null
   },
   "ivansnow02/tern-acp-fold": {
@@ -1166,7 +1166,7 @@
     "status": null
   },
   "jmazzola/tern-plugin-omp-usage": {
-    "pushed": "2026-12-24",
+    "pushed": "2026-12-29",
     "screenshots": {
       "": "https://github.com/jmazzola/tern-plugin-omp-usage/raw/main/docs/images/line-overview.png"
     },
@@ -1255,7 +1255,7 @@
     "status": null
   },
   "jwl93/tern-related": {
-    "pushed": "2026-12-28",
+    "pushed": "2026-12-29",
     "stars": 0,
     "status": null
   },
@@ -1591,7 +1591,7 @@
     "status": null
   },
   "plumj-am/nixos": {
-    "pushed": "2026-12-27",
+    "pushed": "2026-12-28",
     "stars": 6,
     "status": null
   },
@@ -1626,7 +1626,7 @@
     "screenshots": {
       "": "https://github.com/realjesset/ompa/raw/main/site/media/hand-off.gif"
     },
-    "stars": 0,
+    "stars": 1,
     "status": null
   },
   "reecedoescoding/tern-zip": {
@@ -1815,9 +1815,8 @@
     "status": null
   },
   "solforged/mneme": {
-    "pushed": "2026-12-20",
     "stars": 0,
-    "status": null
+    "status": "unavailable"
   },
   "spiwar/tern-orchestration": {
     "pushed": "2026-12-27",
@@ -1868,12 +1867,12 @@
     "status": null
   },
   "tdortman/dotfiles": {
-    "pushed": "2026-12-28",
+    "pushed": "2026-12-29",
     "stars": 1,
     "status": null
   },
   "tdortman/tern-plugins": {
-    "pushed": "2026-12-22",
+    "pushed": "2026-12-29",
     "stars": 0,
     "status": null
   },
@@ -1903,7 +1902,7 @@
     "screenshots": {
       "": "https://github.com/thegeneralist01/tern-projects/raw/main/docs/showcase/open-chats.png"
     },
-    "stars": 72,
+    "stars": 74,
     "status": null
   },
   "theoparis/nix-tern": {
@@ -2114,7 +2113,7 @@
     "status": null
   },
   "zhsks311/tern-gestures": {
-    "pushed": "2026-12-28",
+    "pushed": "2026-12-29",
     "screenshots": {
       "": "https://github.com/zhsks311/tern-gestures/raw/main/demo.gif"
     },
