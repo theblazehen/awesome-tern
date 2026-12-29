@@ -238,6 +238,11 @@ sections:
       kind: plugin
       description: Widget-bar quota for the MiniMax Token Plan with current and weekly remaining percentages, reset countdowns and a per-model hover card, using the credential omp already has.
       repo: jwl93/tern-related
+    - name: tern-bailian-usage
+      url: https://github.com/jwl93/tern-related/tree/HEAD/plugins/bailian-usage
+      kind: plugin
+      description: Widget-bar quota for the Alibaba Cloud Bailian / Qianwen Token Plan with monthly, 7-day and 5-hour remaining Credits, reset countdowns and a hover card, using the Qianwen CLI device-login token or a console Cookie.
+      repo: jwl93/tern-related
   - title: Status and dashboards
     entries:
     - name: tern-wechat-bridge
