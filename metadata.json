@@ -32,6 +32,11 @@
     "stars": 2,
     "status": null
   },
+  "Akshay-patel7/tern-omp-sessions": {
+    "pushed": "2026-12-29",
+    "stars": 0,
+    "status": null
+  },
   "AlessioBolpagni98/tern-git-graph": {
     "pushed": "2026-11-20",
     "screenshots": {
@@ -597,7 +602,7 @@
     "screenshots": {
       "": "https://github.com/alt-glitch/hermes-tern/raw/main/docs/images/transcript.png"
     },
-    "stars": 13,
+    "stars": 12,
     "status": null
   },
   "alt-glitch/tern-plugins": {
@@ -676,7 +681,7 @@
     "screenshots": {
       "": "https://github.com/avcton/tern-backdrop/raw/main/docs/images/settings-light.webp"
     },
-    "stars": 2,
+    "stars": 1,
     "status": null
   },
   "azmifarih/tern-model-usage": {
@@ -794,7 +799,7 @@
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 42197,
+    "stars": 42207,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -1672,7 +1677,7 @@
     "status": null
   },
   "riicodespretty/tern-worktrees": {
-    "pushed": "2026-12-26",
+    "pushed": "2026-12-29",
     "screenshots": {
       "": "https://github.com/riicodespretty/tern-worktrees/raw/main/docs/assets/branch-picker.png"
     },
