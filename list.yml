@@ -642,6 +642,11 @@ sections:
       kind: plugin
       description: Sidebar of every omp, Claude Code, Codex, OpenCode and pi session that shows where each one left off and jumps to it in a click, with search across closed sessions, usage meters, and omp sessions you can set aside until a PR, CI run or timer needs them.
       screenshot: https://github.com/materemias/sterna/raw/master/docs/tern/agents.png
+    - name: omp Sessions (Akshay-patel7)
+      url: https://github.com/Akshay-patel7/tern-omp-sessions
+      kind: plugin
+      description: Sidebar that follows you between tabs and groups omp sessions into needs you, working, idle, later and closed, with a click to jump to or reopen one, search by title or folder, and a way to save sessions for later; macOS only.
+      screenshot: https://github.com/Akshay-patel7/tern-omp-sessions/raw/main/docs/hero.png
   - title: Navigation, layout and input
     entries:
     - name: tern-gestures
