@@ -1092,6 +1092,14 @@
     "stars": 0,
     "status": null
   },
+  "greenbla/tern-markup": {
+    "pushed": "2026-12-30",
+    "screenshots": {
+      "": "https://github.com/greenbla/tern-markup/raw/main/screenshot.png"
+    },
+    "stars": 0,
+    "status": null
+  },
   "hamayreh/tern-hide-tabbar": {
     "pushed": "2026-12-04",
     "stars": 0,
@@ -1850,7 +1858,7 @@
     "status": null
   },
   "stabey/tern-ssh-manager": {
-    "pushed": "2026-12-23",
+    "pushed": "2026-12-30",
     "screenshots": {
       "": "https://github.com/stabey/tern-ssh-manager/raw/main/docs/images/manager-en.png"
     },
