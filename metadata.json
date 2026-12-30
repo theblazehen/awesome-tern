@@ -562,7 +562,7 @@
     "status": null
   },
   "ahmetenesdur/whodo": {
-    "pushed": "2026-12-29",
+    "pushed": "2026-12-30",
     "stars": 0,
     "status": null
   },
@@ -711,7 +711,7 @@
     "status": null
   },
   "blastworksai/tools": {
-    "pushed": "2026-12-25",
+    "pushed": "2026-12-30",
     "screenshots": {
       "plugins/tern/SPAWN": "https://github.com/blastworksai/tools/raw/main/plugins/tern/SPAWN/assets/screenshots/guided-setup.webp",
       "plugins/tern/TODO": "https://github.com/blastworksai/tools/raw/main/plugins/tern/TODO/assets/screenshots/todo.png",
@@ -795,11 +795,11 @@
     "status": null
   },
   "can1357/oh-my-pi": {
-    "pushed": "2026-12-29",
+    "pushed": "2026-12-30",
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 42207,
+    "stars": 42216,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -1064,6 +1064,11 @@
     "stars": 0,
     "status": null
   },
+  "gaenrique/tern-up-plugin": {
+    "pushed": "2026-12-29",
+    "stars": 0,
+    "status": null
+  },
   "getpipher/font-default": {
     "pushed": "2026-10-06",
     "stars": 1,
@@ -1260,7 +1265,7 @@
     "status": null
   },
   "jwl93/tern-related": {
-    "pushed": "2026-12-29",
+    "pushed": "2026-12-30",
     "stars": 0,
     "status": null
   },
@@ -1464,7 +1469,7 @@
     "screenshots": {
       "": "https://github.com/mmnavarr/overseer/raw/main/docs/images/tour.png"
     },
-    "stars": 135,
+    "stars": 136,
     "status": null
   },
   "moose-app/tern-claude-sessions": {
@@ -1604,7 +1609,7 @@
     "status": null
   },
   "plumj-am/nixos": {
-    "pushed": "2026-12-28",
+    "pushed": "2026-12-30",
     "stars": 6,
     "status": null
   },
@@ -1915,7 +1920,7 @@
     "screenshots": {
       "": "https://github.com/thegeneralist01/tern-projects/raw/main/docs/showcase/open-chats.png"
     },
-    "stars": 74,
+    "stars": 73,
     "status": null
   },
   "theoparis/nix-tern": {
