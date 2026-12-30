@@ -353,6 +353,11 @@ sections:
       description: Cat in the widget bar that turns amber when an agent outside Tern needs you, with a card that shows who it is and what the others are doing; needs its command-line program installed.
       repo: ahmetenesdur/whodo
       screenshot: https://raw.githubusercontent.com/ahmetenesdur/whodo/main/docs/tern.webp
+    - name: tern-omp-bindings
+      url: https://github.com/jwl93/tern-related/tree/HEAD/plugins/omp-bindings
+      kind: plugin
+      description: Shows each omp session's GitHub notification, SSH terminal and WeChat ClawBot bindings in the widget bar and opens a configuration block to bind, pause, rebind or remove them.
+      repo: jwl93/tern-related
   - title: Orchestration
     entries:
     - name: Prism
