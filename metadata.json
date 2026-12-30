@@ -79,7 +79,7 @@
     "screenshots": {
       "": "https://github.com/Dangerboi/tern-kata/raw/main/docs/images/tern-kata.png"
     },
-    "stars": 14,
+    "stars": 15,
     "status": null
   },
   "DarkoKuzmanovic/tern-herd": {
@@ -248,7 +248,7 @@
     "screenshots": {
       "": "https://github.com/J4ck1e2000/tern-plugin-store/raw/main/images/store-light.webp"
     },
-    "stars": 1,
+    "stars": 2,
     "status": null
   },
   "JakobMusik/tern-objectives": {
@@ -301,7 +301,7 @@
     "screenshots": {
       "": "https://github.com/LinhDangDev/agy-omp/raw/main/docs/screenshots/welcome.png"
     },
-    "stars": 5,
+    "stars": 6,
     "status": null
   },
   "LoneExile/tern-remote-open": {
@@ -799,7 +799,7 @@
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 42216,
+    "stars": 42240,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -1080,7 +1080,7 @@
     "status": null
   },
   "gildrb/tern-eukhe": {
-    "pushed": "2026-12-28",
+    "pushed": "2026-12-30",
     "screenshots": {
       "": "https://github.com/gildrb/tern-eukhe/raw/main/docs/screenshots/light-quote.png"
     },
@@ -1171,7 +1171,7 @@
     "status": null
   },
   "jinhyeok694/omp-tern-korean": {
-    "pushed": "2026-12-29",
+    "pushed": "2026-12-30",
     "stars": 2,
     "status": null
   },
@@ -1473,7 +1473,7 @@
     "status": null
   },
   "moose-app/tern-claude-sessions": {
-    "pushed": "2026-12-27",
+    "pushed": "2026-12-30",
     "screenshots": {
       "": "https://github.com/moose-app/tern-claude-sessions/raw/main/docs/file-tree-panel.png"
     },
@@ -1538,7 +1538,7 @@
     "status": null
   },
   "ohmy-july/tern-agent-quota": {
-    "pushed": "2026-12-27",
+    "pushed": "2026-12-30",
     "screenshots": {
       "": "https://github.com/ohmy-july/tern-agent-quota/raw/main/docs/screenshot.png"
     },
@@ -1778,7 +1778,7 @@
   },
   "seenark/chief-mate": {
     "pushed": "2026-12-22",
-    "stars": 0,
+    "stars": 1,
     "status": null
   },
   "segmentationf4u1t/Tern-Me-On": {
@@ -1819,7 +1819,7 @@
     "status": null
   },
   "skaft-software/octet": {
-    "pushed": "2026-12-28",
+    "pushed": "2026-12-30",
     "stars": 268,
     "status": null
   },
@@ -1841,7 +1841,7 @@
     "screenshots": {
       "": "https://github.com/spiwar/tern-orchestration/raw/main/docs/screenshots/orchestration-tray.png"
     },
-    "stars": 4,
+    "stars": 5,
     "status": null
   },
   "stabey/tern-ssh-manager": {
@@ -1920,7 +1920,7 @@
     "screenshots": {
       "": "https://github.com/thegeneralist01/tern-projects/raw/main/docs/showcase/open-chats.png"
     },
-    "stars": 73,
+    "stars": 74,
     "status": null
   },
   "theoparis/nix-tern": {
