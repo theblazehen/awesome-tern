@@ -1093,6 +1093,11 @@ sections:
       url: https://github.com/Seljuke/tern-forgejo-tui
       kind: plugin
       description: Browses, reviews, and manages Forgejo pull requests, Actions runs, and issues across self-hosted instances and Codeberg in a native pane over the host daemon's network, with split diffs, inline reviews, streaming job logs, and host-gated link routing.
+    - name: tern-base-diff
+      url: https://github.com/aliefe04/tern-base-diff
+      kind: plugin
+      description: Opens a live diff of a branch and its uncommitted changes against any base branch in a named background tab, from one shell command or the palette.
+      screenshot: none
   - title: Issues and tasks
     entries:
     - name: Backlog Board
