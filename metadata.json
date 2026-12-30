@@ -75,7 +75,7 @@
     "status": null
   },
   "Dangerboi/tern-kata": {
-    "pushed": "2026-12-29",
+    "pushed": "2026-12-30",
     "screenshots": {
       "": "https://github.com/Dangerboi/tern-kata/raw/main/docs/images/tern-kata.png"
     },
@@ -598,7 +598,7 @@
     "status": null
   },
   "alt-glitch/hermes-tern": {
-    "pushed": "2026-12-22",
+    "pushed": "2026-12-30",
     "screenshots": {
       "": "https://github.com/alt-glitch/hermes-tern/raw/main/docs/images/transcript.png"
     },
@@ -799,7 +799,7 @@
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 42241,
+    "stars": 42242,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -1448,6 +1448,11 @@
     "screenshots": {
       "": "https://github.com/meviusisback/git-tasks-tern/raw/main/docs/tasks.png"
     },
+    "stars": 0,
+    "status": null
+  },
+  "meviusisback/task-manager-tern": {
+    "pushed": "2026-12-30",
     "stars": 0,
     "status": null
   },
