@@ -1097,7 +1097,6 @@ sections:
       url: https://github.com/aliefe04/tern-base-diff
       kind: plugin
       description: Opens a live diff of a branch and its uncommitted changes against any base branch in a named background tab, from one shell command or the palette.
-      screenshot: none
   - title: Issues and tasks
     entries:
     - name: Backlog Board
