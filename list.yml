@@ -1269,6 +1269,11 @@ sections:
       url: https://github.com/PyroFlareX/tern-sysstat
       kind: plugin
       description: Shows Linux CPU, memory, disk, GPU and network usage in a floating or docked panel with a calendar and optional LLM quota gauges.
+    - name: task-manager-tern
+      url: https://github.com/meviusisback/task-manager-tern
+      kind: plugin
+      description: Shows open tasks and the CPU and memory used by Tern's own processes in the widget bar, with a hover card for each task.
+      screenshot: https://raw.githubusercontent.com/meviusisback/task-manager-tern/main/docs/screenshot.png
     - name: tern-plugins (shoucandanghehe)
       url: https://github.com/shoucandanghehe/tern-plugins
       kind: plugin
