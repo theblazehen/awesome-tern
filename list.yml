@@ -1013,6 +1013,10 @@ sections:
       description: GnuPG pinentry that asks for your passphrase in a pane beside the one that needed it, and falls back to your previous pinentry outside Tern.
   - title: Review and feedback
     entries:
+    - name: Markup
+      url: https://github.com/greenbla/tern-markup
+      kind: plugin
+      description: Pins short typed notes in the margin of a chat transcript, beside the passage each one is about, and brings them back when the chat is reopened.
     - name: Tern Reviewr
       url: https://github.com/AxelMrak/tern-reviewr
       kind: plugin
