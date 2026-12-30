@@ -71,6 +71,11 @@ sections:
   - title: Agent extensions
     blurb: These run inside your coding agent rather than inside Tern.
     entries:
+    - name: tern-skill-market
+      url: https://github.com/jwl93/tern-related/tree/HEAD/plugins/skill-market
+      kind: plugin
+      description: Browses, searches, installs, updates and uninstalls agent skills from a self-hosted catalog in a native block, resolving dependencies and recording each skill's origin.
+      repo: jwl93/tern-related
     - name: tern-plugins (saman-taghavi)
       url: https://github.com/saman-taghavi/tern-plugins
       kind: plugin
