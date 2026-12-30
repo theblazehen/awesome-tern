@@ -870,6 +870,10 @@ sections:
       url: https://github.com/trespassmk/2026-dark-Tern
       kind: config
       description: Dark theme porting VS Code's palette to Tern, with a flat steel-blue accent, matching ANSI colors, and styled omp chat, diff and status colors.
+    - name: tern-up-plugin
+      url: https://github.com/gaenrique/tern-up-plugin
+      kind: plugin
+      description: Lets you share your theme in the tern-up.dev gallery and install themes shared by others.
     - name: tern-wallpaper
       url: https://github.com/duwanqiebi/tern-wallpaper
       kind: plugin
