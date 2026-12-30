@@ -265,7 +265,7 @@
     "status": null
   },
   "KevinBonnoron/tern": {
-    "pushed": "2026-12-19",
+    "pushed": "2026-12-30",
     "screenshots": {
       "plugins/melody": "https://github.com/KevinBonnoron/tern/raw/main/docs/melody.webp"
     },
@@ -355,7 +355,7 @@
     "status": null
   },
   "Mouriya-Emma/omp-thinking-translator": {
-    "pushed": "2026-12-29",
+    "pushed": "2026-12-30",
     "stars": 2,
     "status": null
   },
@@ -589,6 +589,11 @@
     "stars": 0,
     "status": null
   },
+  "aliefe04/tern-base-diff": {
+    "pushed": "2026-12-30",
+    "stars": 0,
+    "status": null
+  },
   "alphastorm/tern-sidepulse": {
     "pushed": "2026-12-25",
     "screenshots": {
@@ -799,7 +804,7 @@
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 42242,
+    "stars": 42246,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -1452,7 +1457,7 @@
     "status": null
   },
   "meviusisback/git-tasks-tern": {
-    "pushed": "2026-12-26",
+    "pushed": "2026-12-30",
     "screenshots": {
       "": "https://github.com/meviusisback/git-tasks-tern/raw/main/docs/tasks.png"
     },
