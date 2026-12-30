@@ -514,6 +514,11 @@ sections:
       url: https://github.com/Luchinkin/tern-github-assignments
       kind: plugin
       description: Raises a Notification Center alert when a new GitHub issue is assigned to you, for the repositories you choose to watch.
+    - name: tern-github-activity
+      url: https://github.com/jwl93/tern-related/tree/HEAD/plugins/github-activity
+      kind: plugin
+      description: Shows unread GitHub pull request and issue notifications in the widget bar with the latest reply excerpts, marks threads read, and sends new notifications to a bound omp session for interpretation.
+      repo: jwl93/tern-related
 - title: Workspace
   blurb: Sessions, navigation and layout, remote hosts, and how Tern looks.
   sections:
