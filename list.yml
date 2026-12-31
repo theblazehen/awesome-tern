@@ -118,6 +118,10 @@ sections:
       description: Shows each omp reply in Tern as its gist, with linked phrases that grow their detail in place when clicked, and tells the model which parts you opened.
   - title: Usage and quotas
     entries:
+    - name: tern-magpie
+      url: https://github.com/xiaowine/tern-magpie
+      kind: plugin
+      description: Shows remaining quotas, balances and reset countdowns for Magpie accounts in the Tern sidebar, with a choice of which accounts and quota periods to display.
     - name: tern-omp-quotas
       url: https://github.com/LeuciRemi/tern-omp-quotas
       kind: plugin
