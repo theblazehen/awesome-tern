@@ -1301,6 +1301,11 @@ sections:
       url: https://github.com/PyroFlareX/tern-sysstat
       kind: plugin
       description: Shows Linux CPU, memory, disk, GPU and network usage in a floating or docked panel with a calendar and optional LLM quota gauges.
+    - name: MoniTern
+      url: https://github.com/jesustrig/monitern
+      kind: plugin
+      description: Monitors up to 32 Linux servers over SSH with live dashboards, historical metrics, desktop alerts and Carly AI integration.
+      screenshot: https://raw.githubusercontent.com/jesustrig/monitern/main/assets/screenshots/preview.webp
     - name: task-manager-tern
       url: https://github.com/meviusisback/task-manager-tern
       kind: plugin
