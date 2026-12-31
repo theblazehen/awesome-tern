@@ -1625,6 +1625,10 @@ sections:
       url: https://github.com/J4ck1e2000/tern-plugin-store
       kind: plugin
       description: Browses Awesome Tern inside Tern with search, categories, sorting by stars and plugin screenshots, then installs, updates or removes plugins through the official `tern plugin` CLI.
+    - name: good-tern
+      url: https://github.com/Emirfs/good-tern
+      kind: plugin
+      description: Plugin store for Tern's Awesome Tern list with screenshot cards, a README page for each plugin, and a preview of the plugin running in a hidden Tern with your own theme before you install it.
 - title: Packaging and dotfiles
   blurb: Nix packages, modules and dotfiles for installing and configuring Tern.
   entries:
