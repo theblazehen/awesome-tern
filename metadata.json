@@ -119,6 +119,14 @@
     "stars": 1,
     "status": null
   },
+  "Emirfs/good-tern": {
+    "pushed": "2026-12-31",
+    "screenshots": {
+      "": "https://github.com/Emirfs/good-tern/raw/main/images/store-light.webp"
+    },
+    "stars": 0,
+    "status": null
+  },
   "Emirfs/tern-plugins": {
     "pushed": "2026-12-31",
     "screenshots": {
@@ -810,7 +818,7 @@
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 42295,
+    "stars": 42298,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -1633,7 +1641,7 @@
     "status": null
   },
   "plumj-am/nixos": {
-    "pushed": "2026-12-30",
+    "pushed": "2026-12-31",
     "stars": 6,
     "status": null
   },
