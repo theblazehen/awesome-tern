@@ -255,6 +255,11 @@ sections:
       kind: plugin
       description: Shows a WeChat ClawBot account's binding to the current omp session, bridge process health and message stats in the widget bar.
       repo: jwl93/tern-related
+    - name: tern-lark-bridge
+      url: https://github.com/jwl93/tern-related/tree/HEAD/plugins/lark-bridge
+      kind: plugin
+      description: Bridges Lark/Feishu bot chats to omp sessions, replying with Markdown, interactive cards (charts, forms, images) or files and echoing card callbacks.
+      repo: jwl93/tern-related
     - name: tern-yuri-plugins
       url: https://github.com/yurifrl/tern-yuri-plugins
       kind: plugin
@@ -796,11 +801,6 @@ sections:
       url: https://github.com/vulturetone/tern-close-empty-window
       kind: plugin
       description: Closes a window when its last tab closes by asking Hyprland to close it, leaving programs running in the session daemon.
-    - name: tern-lark-bridge
-      url: https://github.com/jwl93/tern-related/tree/HEAD/plugins/lark-bridge
-      kind: plugin
-      description: Bridges Lark/Feishu bot chats to omp sessions, replying with Markdown, interactive cards (charts, forms, images) or files and echoing card callbacks.
-      repo: jwl93/tern-related
   - title: Remote hosts
     blurb: 'Working across machines: connecting to hosts, and moving files, clipboard images and links between local and remote panes.'
     entries:
