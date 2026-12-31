@@ -255,6 +255,11 @@ sections:
       kind: plugin
       description: Shows a WeChat ClawBot account's binding to the current omp session, bridge process health and message stats in the widget bar.
       repo: jwl93/tern-related
+    - name: tern-lark-bridge
+      url: https://github.com/jwl93/tern-related/tree/HEAD/plugins/lark-bridge
+      kind: plugin
+      description: Bridges Lark/Feishu bot chats to omp sessions, replying with Markdown, interactive cards (charts, forms, images) or files and echoing card callbacks.
+      repo: jwl93/tern-related
     - name: tern-yuri-plugins
       url: https://github.com/yurifrl/tern-yuri-plugins
       kind: plugin
