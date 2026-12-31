@@ -75,7 +75,7 @@
     "status": null
   },
   "Dangerboi/tern-kata": {
-    "pushed": "2026-12-30",
+    "pushed": "2026-12-31",
     "screenshots": {
       "": "https://github.com/Dangerboi/tern-kata/raw/main/docs/images/tern-kata.png"
     },
@@ -741,7 +741,7 @@
     "status": null
   },
   "bmanturner/tern-agent-scheduler": {
-    "pushed": "2026-12-30",
+    "pushed": "2026-12-31",
     "screenshots": {
       "": "https://github.com/bmanturner/tern-agent-scheduler/raw/main/docs/screenshots/manager-light.png"
     },
@@ -783,7 +783,7 @@
     "status": null
   },
   "boot-industries/tom": {
-    "pushed": "2026-12-21",
+    "pushed": "2026-12-31",
     "screenshots": {
       "": "https://github.com/boot-industries/tom/raw/main/docs/images/files.png"
     },
@@ -818,7 +818,7 @@
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 42298,
+    "stars": 42317,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -835,7 +835,7 @@
     "status": null
   },
   "charlielin/tern-agent-panel": {
-    "pushed": "2026-12-28",
+    "pushed": "2026-12-31",
     "screenshots": {
       "": "https://github.com/charlielin/tern-agent-panel/raw/main/assets/agent-panel-en.png"
     },
@@ -843,7 +843,7 @@
     "status": null
   },
   "charlielin/tern-plugins": {
-    "pushed": "2026-12-24",
+    "pushed": "2026-12-31",
     "screenshots": {
       "": "https://raw.githubusercontent.com/charlielin/tern-agent-panel/main/assets/agent-panel-en.png"
     },
@@ -1176,7 +1176,7 @@
     "screenshots": {
       "": "https://github.com/illustriousdevelopment/tern-themes/raw/main/slateline/screenshots/slateline.png"
     },
-    "stars": 6,
+    "stars": 8,
     "status": null
   },
   "itsjxck/flightdeck": {
@@ -1194,6 +1194,11 @@
   },
   "jesi-rgb/tern-unikraft": {
     "pushed": "2026-12-02",
+    "stars": 0,
+    "status": null
+  },
+  "jesustrig/monitern": {
+    "pushed": "2026-12-31",
     "stars": 0,
     "status": null
   },
@@ -1407,7 +1412,7 @@
     "screenshots": {
       "": "https://github.com/materemias/tern-awui/raw/main/docs/tern-awui.png"
     },
-    "stars": 18,
+    "stars": 19,
     "status": null
   },
   "materemias/tern-focus-widen": {
@@ -1501,7 +1506,7 @@
     "screenshots": {
       "": "https://github.com/mmnavarr/overseer/raw/main/docs/images/tour.png"
     },
-    "stars": 136,
+    "stars": 137,
     "status": null
   },
   "moose-app/tern-claude-sessions": {
@@ -1613,7 +1618,7 @@
     "screenshots": {
       "": "https://github.com/peterrauscher/tern-linear/raw/main/docs/images/board.png"
     },
-    "stars": 4,
+    "stars": 5,
     "status": null
   },
   "peterrauscher/tern-postboy": {
@@ -1846,7 +1851,7 @@
     "status": null
   },
   "shoucandanghehe/tern-plugins": {
-    "pushed": "2026-12-18",
+    "pushed": "2026-12-31",
     "stars": 1,
     "status": null
   },
@@ -1873,7 +1878,7 @@
     "screenshots": {
       "": "https://github.com/spiwar/tern-orchestration/raw/main/docs/screenshots/orchestration-tray.png"
     },
-    "stars": 5,
+    "stars": 6,
     "status": null
   },
   "stabey/tern-ssh-manager": {
@@ -1893,7 +1898,7 @@
     "status": "archived"
   },
   "striderZA/tern-wingman": {
-    "pushed": "2026-12-28",
+    "pushed": "2026-12-31",
     "screenshots": {
       "": "https://github.com/striderZA/tern-wingman/raw/main/assets/tern-wingman-launch.gif"
     },
@@ -1948,7 +1953,7 @@
     "status": null
   },
   "thegeneralist01/tern-projects": {
-    "pushed": "2026-12-30",
+    "pushed": "2026-12-31",
     "screenshots": {
       "": "https://github.com/thegeneralist01/tern-projects/raw/main/docs/showcase/open-chats.png"
     },
