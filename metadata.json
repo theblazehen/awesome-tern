@@ -803,11 +803,11 @@
     "status": null
   },
   "can1357/oh-my-pi": {
-    "pushed": "2026-12-30",
+    "pushed": "2026-12-31",
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 42268,
+    "stars": 42274,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -845,7 +845,7 @@
     "status": null
   },
   "codingxxm/tern-ask": {
-    "pushed": "2026-12-30",
+    "pushed": "2026-12-31",
     "screenshots": {
       "": "https://github.com/codingxxm/tern-ask/raw/main/docs/screenshots/local-command-results.png"
     },
@@ -1320,7 +1320,7 @@
   },
   "lederniermagicien/omp-tabs": {
     "pushed": "2026-11-22",
-    "stars": 1,
+    "stars": 2,
     "status": null
   },
   "lfsmoura/tern-haptic-alert": {
@@ -1906,7 +1906,7 @@
     "status": null
   },
   "tdortman/dotfiles": {
-    "pushed": "2026-12-29",
+    "pushed": "2026-12-31",
     "stars": 1,
     "status": null
   },
@@ -1941,7 +1941,7 @@
     "screenshots": {
       "": "https://github.com/thegeneralist01/tern-projects/raw/main/docs/showcase/open-chats.png"
     },
-    "stars": 75,
+    "stars": 76,
     "status": null
   },
   "theoparis/nix-tern": {
@@ -2057,6 +2057,14 @@
     "stars": 0,
     "status": null
   },
+  "xiaowine/tern-magpie": {
+    "pushed": "2026-12-31",
+    "screenshots": {
+      "": "https://github.com/xiaowine/tern-magpie/raw/main/screenshots/en.png"
+    },
+    "stars": 0,
+    "status": null
+  },
   "yesmeck/tern-task-plugin": {
     "pushed": "2026-10-13",
     "screenshots": {
@@ -2074,7 +2082,7 @@
     "status": null
   },
   "yourconscience/tackroom": {
-    "pushed": "2026-12-30",
+    "pushed": "2026-12-31",
     "stars": 13,
     "status": null
   },
