@@ -158,7 +158,7 @@ sections:
     - name: omp-usage
       url: https://github.com/Emirfs/tern-plugins/tree/HEAD/omp-usage
       kind: plugin
-      description: Shows remaining quota and reset times for every account across omp profiles in one Turkish or English pane, counting accounts shared by multiple profiles only once.
+      description: Shows remaining quota and reset times for every account across omp profiles in one pane, counting accounts shared by multiple profiles only once.
       repo: Emirfs/tern-plugins
     - name: omp-cache-meter
       url: https://github.com/andreiverdes/omp-cache-meter
@@ -374,6 +374,16 @@ sections:
       repo: jwl93/tern-related
   - title: Orchestration
     entries:
+    - name: Bots (Emirfs)
+      url: https://github.com/Emirfs/tern-plugins/tree/HEAD/bots
+      kind: plugin
+      description: Gives agents a name, a job and one kept conversation, wakes them for your messages, schedules or a check that reports something, and collects their questions in one pane.
+      repo: Emirfs/tern-plugins
+    - name: Talk (Emirfs)
+      url: https://github.com/Emirfs/tern-plugins/tree/HEAD/talk
+      kind: plugin
+      description: Lets agents in different panes message each other by handle over MCP, with a pane of their threads and a loop guard that holds a pair until you let it continue.
+      repo: Emirfs/tern-plugins
     - name: Prism
       url: https://github.com/IceCubesYo/prism
       kind: plugin
@@ -1108,6 +1118,11 @@ sections:
       description: Opens a live diff of a branch and its uncommitted changes against any base branch in a named background tab, from one shell command or the palette.
   - title: Issues and tasks
     entries:
+    - name: todo-jira
+      url: https://github.com/Emirfs/tern-plugins/tree/HEAD/todo-jira
+      kind: plugin
+      description: Shows the Jira issues assigned to you as a board with drag-and-drop transitions and comments, hands an issue to an agent, and logs every write with an undo.
+      repo: Emirfs/tern-plugins
     - name: Backlog Board
       url: https://github.com/mihunia/tern-backlog
       kind: plugin
