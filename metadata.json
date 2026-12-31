@@ -122,7 +122,10 @@
   "Emirfs/tern-plugins": {
     "pushed": "2026-12-25",
     "screenshots": {
-      "omp-usage": "https://github.com/Emirfs/tern-plugins/raw/main/omp-usage/docs/screenshot.png"
+      "bots": "https://github.com/Emirfs/tern-plugins/raw/main/bots/docs/screenshot.png",
+      "omp-usage": "https://github.com/Emirfs/tern-plugins/raw/main/omp-usage/docs/screenshot.png",
+      "talk": "https://github.com/Emirfs/tern-plugins/raw/main/talk/docs/screenshot.png",
+      "todo-jira": "https://github.com/Emirfs/tern-plugins/raw/main/todo-jira/docs/screenshot.png"
     },
     "stars": 3,
     "status": null
@@ -399,7 +402,7 @@
     "status": null
   },
   "Noctivoro/tern-chirp": {
-    "pushed": "2026-10-08",
+    "pushed": "2026-12-31",
     "screenshots": {
       "": "https://github.com/Noctivoro/tern-chirp/raw/main/.github/assets/sounds.jpg"
     },
@@ -807,7 +810,7 @@
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 42274,
+    "stars": 42289,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -1161,11 +1164,11 @@
     "status": null
   },
   "illustriousdevelopment/tern-themes": {
-    "pushed": "2026-12-29",
+    "pushed": "2026-12-31",
     "screenshots": {
       "": "https://github.com/illustriousdevelopment/tern-themes/raw/main/slateline/screenshots/slateline.png"
     },
-    "stars": 4,
+    "stars": 5,
     "status": null
   },
   "itsjxck/flightdeck": {
@@ -1187,7 +1190,7 @@
     "status": null
   },
   "jinhyeok694/omp-tern-korean": {
-    "pushed": "2026-12-30",
+    "pushed": "2026-12-31",
     "stars": 2,
     "status": null
   },
@@ -1460,7 +1463,7 @@
     "status": null
   },
   "meviusisback/git-tasks-tern": {
-    "pushed": "2026-12-30",
+    "pushed": "2026-12-31",
     "screenshots": {
       "": "https://github.com/meviusisback/git-tasks-tern/raw/main/docs/tasks.png"
     },
@@ -1866,7 +1869,7 @@
     "status": null
   },
   "stabey/tern-ssh-manager": {
-    "pushed": "2026-12-30",
+    "pushed": "2026-12-31",
     "screenshots": {
       "": "https://github.com/stabey/tern-ssh-manager/raw/main/docs/images/manager-en.png"
     },
@@ -2160,7 +2163,7 @@
     "status": null
   },
   "zhsks311/tern-gestures": {
-    "pushed": "2026-12-29",
+    "pushed": "2026-12-31",
     "screenshots": {
       "": "https://github.com/zhsks311/tern-gestures/raw/main/demo.gif"
     },
