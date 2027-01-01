@@ -312,7 +312,7 @@
     "screenshots": {
       "": "https://github.com/LinhDangDev/agy-omp/raw/main/docs/screenshots/welcome.png"
     },
-    "stars": 6,
+    "stars": 7,
     "status": null
   },
   "LoneExile/tern-remote-open": {
@@ -339,7 +339,7 @@
     "status": null
   },
   "MaxYuan-max/oh-my-tern": {
-    "pushed": "2026-12-30",
+    "pushed": "2027-01-01",
     "stars": 0,
     "status": null
   },
@@ -548,6 +548,14 @@
     "stars": 5,
     "status": null
   },
+  "Yasser5711/tern-wakatime": {
+    "pushed": "2027-01-01",
+    "screenshots": {
+      "": "https://github.com/Yasser5711/tern-wakatime/raw/main/docs/card.png"
+    },
+    "stars": 0,
+    "status": null
+  },
   "Yupmoh/tern-plugins": {
     "pushed": "2026-12-28",
     "screenshots": {
@@ -696,7 +704,7 @@
     "status": null
   },
   "avcton/tern-backdrop": {
-    "pushed": "2026-12-23",
+    "pushed": "2027-01-01",
     "screenshots": {
       "": "https://github.com/avcton/tern-backdrop/raw/main/docs/images/settings-light.webp"
     },
@@ -818,7 +826,7 @@
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 42345,
+    "stars": 42362,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -966,7 +974,7 @@
       "": "https://raw.githubusercontent.com/deLiseLINO/tern-todo/341b91aa29ca420e63a285d29772d490217e2672/shots/tasks-dark.png"
     },
     "stars": 4,
-    "status": null
+    "status": "archived"
   },
   "dopplerDistortion/composite-tern-theme": {
     "pushed": "2026-12-22",
@@ -1399,7 +1407,7 @@
     "screenshots": {
       "": "https://github.com/materemias/omp-stretch/raw/master/docs/stretch.gif"
     },
-    "stars": 24,
+    "stars": 25,
     "status": null
   },
   "materemias/sterna": {
@@ -1506,7 +1514,7 @@
     "screenshots": {
       "": "https://github.com/mmnavarr/overseer/raw/main/docs/images/tour.png"
     },
-    "stars": 138,
+    "stars": 139,
     "status": null
   },
   "moose-app/tern-claude-sessions": {
@@ -1702,7 +1710,7 @@
     "screenshots": {
       "": "https://github.com/rezhajulio/workspaces-sidebar/raw/main/docs/demo.png"
     },
-    "stars": 9,
+    "stars": 10,
     "status": "archived"
   },
   "rico-vz/tern-spotify": {
@@ -1856,7 +1864,7 @@
     "status": null
   },
   "shuuul/tern-bioviewer": {
-    "pushed": "2026-12-24",
+    "pushed": "2027-01-01",
     "screenshots": {
       "": "https://github.com/shuuul/tern-bioviewer/raw/master/docs/screenshots/tern-preview.jpeg"
     },
@@ -2188,7 +2196,7 @@
     "screenshots": {
       "": "https://github.com/zhsks311/tern-gestures/raw/main/demo.gif"
     },
-    "stars": 0,
+    "stars": 1,
     "status": null
   },
   "zyzhou-s-lab/carly-switch": {
