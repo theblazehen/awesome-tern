@@ -1415,6 +1415,10 @@ sections:
       url: https://github.com/boot-industries/tom
       kind: plugin
       description: Disk-space explorer with a Finder-style file browser, a space map and cleanup plans that delete nothing until you approve each group, backed by a CLI and an MCP server for agents.
+    - name: tern-wakatime
+      url: https://github.com/Yasser5711/tern-wakatime
+      kind: plugin
+      description: Shows today's WakaTime coding time in the widget bar, with a hover card of time by project and editor and the state of the connection; needs `wakatime-cli`, which many WakaTime plugins install.
 - title: Media and fun
   blurb: Music, games, toys, and whatever doesn't fit anywhere else.
   sections:
