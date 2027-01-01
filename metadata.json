@@ -818,7 +818,7 @@
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 42346,
+    "stars": 42345,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -1646,7 +1646,7 @@
     "status": null
   },
   "plumj-am/nixos": {
-    "pushed": "2026-12-31",
+    "pushed": "2027-01-01",
     "stars": 6,
     "status": null
   },
@@ -1853,6 +1853,14 @@
   "shoucandanghehe/tern-plugins": {
     "pushed": "2026-12-31",
     "stars": 1,
+    "status": null
+  },
+  "shuuul/tern-bioviewer": {
+    "pushed": "2026-12-24",
+    "screenshots": {
+      "": "https://github.com/shuuul/tern-bioviewer/raw/master/docs/screenshots/tern-preview.jpeg"
+    },
+    "stars": 0,
     "status": null
   },
   "skaft-software/octet": {
