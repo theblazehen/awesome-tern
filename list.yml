@@ -1252,6 +1252,10 @@ sections:
       url: https://github.com/Artimunor/tern-js-lib-versions
       kind: plugin
       description: Opens `package.json` as a dependency table with the newest minor and major versions your package manager's minimum release age allows, workspace catalogs resolved, and per-package or update-all buttons.
+    - name: BioViewer
+      url: https://github.com/shuuul/tern-bioviewer
+      kind: plugin
+      description: Previews structures, cryo-EM density maps, crystallography, small molecules, Chimera markers and PyMOL sessions in a MolStudio WebView with built-in analysis engines, installed from its release archive.
   - title: Cloud and data
     entries:
     - name: tern-unikraft
