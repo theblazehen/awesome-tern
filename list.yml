@@ -543,6 +543,10 @@ sections:
   sections:
   - title: Sessions and sidebars
     entries:
+    - name: KyoTern
+      url: https://github.com/kyomel/kyo-tern
+      kind: plugin
+      description: Herdr-style window layout with a resizable sidebar of spaces, task tabs, and agents, plus a Find-only top bar.
     - name: tern-sidebar-status
       url: https://github.com/erikfrish/tern-sidebar-status
       kind: plugin
