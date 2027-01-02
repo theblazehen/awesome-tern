@@ -40,6 +40,17 @@ Sections are grouped by what a project is for, not how it's built, and each entr
 
 CI checks the format of `list.yml` on every pull request. To check locally, run `mise run check`.
 
+## What being listed means
+
+This list is for discovery. An entry is a pointer to a project that works with Stencil's Tern, not an endorsement or a quality guarantee, and we don't test every plugin ourselves. Check a project's open issues and try it out before you rely on it, or before you recommend it to someone else.
+
+We're inclusive on purpose. A project is added if:
+
+- It's related to Tern, and the repository is public and has a README that says what it does.
+- It isn't malicious, spam, or a duplicate of an entry already listed.
+
+Entries aren't graded, so there's no separate "recommended" tier. Stars and the last-push date are the signals the list shows. Entries marked `archived`, `inactive` or `unavailable` are flagged automatically, and we remove projects that are gone for good, are unsafe, or whose maintainers ask us to. If you hit a problem with a listed project, report it to that project first. If it looks serious or the project has been abandoned, open an issue here and we'll look at it.
+
 ## What the automation does
 
 - **CI** validates `list.yml` on pull requests. When changes land on `main`, and again every night, it fetches stars and last-push dates, re-sorts sections, marks entries `archived`, `inactive` (no push in six months) or `unavailable`, and regenerates `README.md`.
