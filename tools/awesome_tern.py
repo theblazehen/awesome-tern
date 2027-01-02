@@ -272,7 +272,7 @@ def render(data: dict, meta: dict, today: dt.date) -> str:
     if data.get("intro"):
         out += [data["intro"].strip(), ""]
     out += [
-        "Each entry shows what kind of project it is, its GitHub stars and how long ago it was last updated; the [legend](#legend) explains the labels.",
+        "Each entry shows what kind of project it is, its GitHub stars and how long ago it was last updated; the [legend](#legend) explains the labels. Listing is for discovery, not an endorsement: check a project's open issues and try it before relying on it (see [what being listed means](CONTRIBUTING.md#what-being-listed-means)).",
         "",
         "## Contents",
         "",

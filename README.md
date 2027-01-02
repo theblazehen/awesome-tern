@@ -10,7 +10,7 @@ Tern is open source under the MIT license at [stencil-hq/tern](https://github.co
 
 Plugins are written in Luau and installed with `tern plugin install github.com/OWNER/REPO` (see the [plugin CLI reference](https://docs.stencil.so/tern/reference/cli.html)). Apps are standalone programs that draw their own UI in a Tern pane over the Tern Surface Protocol (TSP); install them as their README describes.
 
-Each entry shows what kind of project it is, its GitHub stars and how long ago it was last updated; the [legend](#legend) explains the labels.
+Each entry shows what kind of project it is, its GitHub stars and how long ago it was last updated; the [legend](#legend) explains the labels. Listing is for discovery, not an endorsement: check a project's open issues and try it before relying on it (see [what being listed means](CONTRIBUTING.md#what-being-listed-means)).
 
 ## Contents
 
