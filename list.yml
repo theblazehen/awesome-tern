@@ -372,6 +372,11 @@ sections:
       kind: plugin
       description: Shows each omp session's GitHub notification, SSH terminal and WeChat ClawBot bindings in the widget bar and opens a configuration block to bind, pause, rebind or remove them.
       repo: jwl93/tern-related
+    - name: Conspectus
+      url: https://github.com/MatteoSerina/conspectus
+      kind: plugin
+      description: Shows your OpenSpec changes and specs in a native Tern panel.
+      screenshot: https://raw.githubusercontent.com/MatteoSerina/conspectus/refs/heads/main/docs/social-preview.png
   - title: Orchestration
     entries:
     - name: Bots (Emirfs)
