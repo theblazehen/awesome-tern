@@ -75,7 +75,7 @@
     "status": null
   },
   "Dangerboi/tern-kata": {
-    "pushed": "2027-01-01",
+    "pushed": "2027-01-02",
     "screenshots": {
       "": "https://github.com/Dangerboi/tern-kata/raw/main/docs/images/tern-kata.png"
     },
@@ -808,7 +808,7 @@
   },
   "breathi3552/tern-workspaces": {
     "pushed": "2026-12-23",
-    "stars": 0,
+    "stars": 1,
     "status": null
   },
   "brunoti/tern-plugins": {
@@ -822,11 +822,11 @@
     "status": null
   },
   "can1357/oh-my-pi": {
-    "pushed": "2027-01-01",
+    "pushed": "2027-01-02",
     "screenshots": {
       "": "https://github.com/can1357/oh-my-pi/raw/main/assets/python.webp"
     },
-    "stars": 42362,
+    "stars": 42375,
     "status": null
   },
   "cgasgarth/tern-claude-workflows": {
@@ -960,7 +960,7 @@
     "screenshots": {
       "": "https://github.com/dbydd/tern-loglens/raw/main/docs/screenshots/pane.png"
     },
-    "stars": 0,
+    "stars": 1,
     "status": null
   },
   "dbydd/tern-obsidian": {
@@ -1142,7 +1142,7 @@
     "screenshots": {
       "": "https://github.com/hastecraft/tern-sysmon/raw/master/docs/screenshot.png"
     },
-    "stars": 0,
+    "stars": 1,
     "status": null
   },
   "hyper-stition/tern-annotate": {
@@ -1211,7 +1211,7 @@
     "status": null
   },
   "jinhyeok694/omp-tern-korean": {
-    "pushed": "2026-12-31",
+    "pushed": "2027-01-01",
     "stars": 2,
     "status": null
   },
@@ -1238,7 +1238,7 @@
     "screenshots": {
       "": "https://github.com/joaodutra88/tern-omp-todo/raw/main/assets/readme/demo.gif"
     },
-    "stars": 1,
+    "stars": 2,
     "status": null
   },
   "joaodutra88/tern-omp-usage": {
@@ -1335,6 +1335,11 @@
   "kyle-elliott/tern-spotify": {
     "pushed": "2026-10-09",
     "stars": 1,
+    "status": null
+  },
+  "kyomel/kyo-tern": {
+    "pushed": "2027-01-01",
+    "stars": 0,
     "status": null
   },
   "larkinwc/tern-pushover": {
@@ -1514,7 +1519,7 @@
     "screenshots": {
       "": "https://github.com/mmnavarr/overseer/raw/main/docs/images/tour.png"
     },
-    "stars": 139,
+    "stars": 140,
     "status": null
   },
   "moose-app/tern-claude-sessions": {
@@ -1569,7 +1574,7 @@
     "screenshots": {
       "": "https://github.com/ninthcj/tern-agy-cache/raw/main/assets/preview.png"
     },
-    "stars": 0,
+    "stars": 1,
     "status": null
   },
   "ninthcj/tern-wingman": {
@@ -1618,7 +1623,7 @@
     "screenshots": {
       "": "https://github.com/peterrauscher/tern-flashcards/raw/main/assets/flashcards.png"
     },
-    "stars": 5,
+    "stars": 6,
     "status": null
   },
   "peterrauscher/tern-linear": {
@@ -1938,7 +1943,7 @@
     "status": null
   },
   "tdortman/dotfiles": {
-    "pushed": "2026-12-31",
+    "pushed": "2027-01-01",
     "stars": 1,
     "status": null
   },
@@ -2192,7 +2197,7 @@
     "status": null
   },
   "zhsks311/tern-gestures": {
-    "pushed": "2026-12-31",
+    "pushed": "2027-01-02",
     "screenshots": {
       "": "https://github.com/zhsks311/tern-gestures/raw/main/demo.gif"
     },
