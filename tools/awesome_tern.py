@@ -268,11 +268,14 @@ def render(data: dict, meta: dict, today: dt.date) -> str:
         "",
         f"> {data['tagline'].strip()}",
         "",
+        "> [!NOTE]",
+        "> Use this list for discovery, not as an endorsement or a guarantee of quality. We don’t test every plugin. Check the plugin’s open issues and try it in the intended workflow before relying on it or recommending it. See [what being listed means](CONTRIBUTING.md#what-being-listed-means).",
+        "",
     ]
     if data.get("intro"):
         out += [data["intro"].strip(), ""]
     out += [
-        "Each entry shows what kind of project it is, its GitHub stars and how long ago it was last updated; the [legend](#legend) explains the labels. Listing is for discovery, not an endorsement: check a project's open issues and try it before relying on it (see [what being listed means](CONTRIBUTING.md#what-being-listed-means)).",
+        "Each entry shows what kind of project it is, its GitHub stars and how long ago it was last updated; the [legend](#legend) explains the labels.",
         "",
         "## Contents",
         "",

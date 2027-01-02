@@ -4,13 +4,16 @@
 
 > Plugins, apps, tools and resources for [Tern](https://stencil.so/tern), Stencil's terminal.
 
+> [!NOTE]
+> Use this list for discovery, not as an endorsement or a guarantee of quality. We don’t test every plugin. Check the plugin’s open issues and try it in the intended workflow before relying on it or recommending it. See [what being listed means](CONTRIBUTING.md#what-being-listed-means).
+
 Tern is a Rust-native terminal from [Stencil](https://stencil.so). Shells, [omp](https://omp.sh) agents and browser panes keep running in a daemon when the window closes, and come back after a reboot. One session can be open on the desktop app, on iOS and in a WebGPU browser tab at the same time; typing in one shows up in the others. `tern remote serve` serves a remote machine's sessions over QUIC.
 
 Tern is open source under the MIT license at [stencil-hq/tern](https://github.com/stencil-hq/tern) and currently in beta. Install it with the one-line installer in its README or download a build from [build.stencil.so/tern](https://build.stencil.so/tern), and join the discussion in the [omp Discord](https://discord.gg/4NMW9cdXZa).
 
 Plugins are written in Luau and installed with `tern plugin install github.com/OWNER/REPO` (see the [plugin CLI reference](https://docs.stencil.so/tern/reference/cli.html)). Apps are standalone programs that draw their own UI in a Tern pane over the Tern Surface Protocol (TSP); install them as their README describes.
 
-Each entry shows what kind of project it is, its GitHub stars and how long ago it was last updated; the [legend](#legend) explains the labels. Listing is for discovery, not an endorsement: check a project's open issues and try it before relying on it (see [what being listed means](CONTRIBUTING.md#what-being-listed-means)).
+Each entry shows what kind of project it is, its GitHub stars and how long ago it was last updated; the [legend](#legend) explains the labels.
 
 ## Contents
 
